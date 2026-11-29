@@ -1,0 +1,144 @@
+{
+  "date": "2026-11-29",
+  "newsDate": "2026-11-28",
+  "category": "culture",
+  "title": "Neuf jours pour flâner dans une allée du palais impérial de Tokyo",
+  "summary": {
+    "fr": "Le 28 novembre, l'allée Inui du palais impérial de Tokyo a ouvert au public pour neuf jours, en pleine saison des feuilles d'automne. L'entrée se fait par la porte Sakashita, de 9 h à 15 h, jusqu'au 6 décembre.",
+    "en": "On November 28, Tokyo's Imperial Palace opened Inui Street to the public for nine days during autumn foliage season. Visitors enter through Sakashita Gate from 9 a.m. to 3 p.m., through December 6."
+  },
+  "sources": [
+    {
+      "name": "宮内庁 (Agence de la maison impériale), programme officiel de l'automne 2026",
+      "url": "https://www.kunaicho.go.jp/visit/event/inuidori/inui-r08aki.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Photographie de l'allée Inui dans l'enceinte du palais impérial de Tokyo lors de son ouverture au public au printemps 2025",
+      "caption": "L'allée Inui photographiée lors d'une précédente ouverture, au printemps 2025 : une photo d'archive, pas celle de ce 28 novembre.",
+      "credit": "Photo : RuinDig/Yuki Uchida / CC BY 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Japan-Imperial-Palace-Inui-Street---2025-04-05_013.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Japan-Imperial-Palace-Inui-Street---2025-04-05_013.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "RuinDig/Yuki Uchida",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{東京|とうきょう}の {皇居|こうきょ}で {秋|あき}の さんぽ",
+      "paragraphs": [
+        "きのうから、{東京|とうきょう}の {皇居|こうきょ}の みちを {歩|ある}くことが できます。",
+        "あかい はっぱや きいろい はっぱが あります。",
+        "12{月|がつ}6{日|にち}まで、{毎日|まいにち} あさ9{時|じ}から ごご3{時|じ}まで {入|はい}ることが できます。",
+        "{入口|いりぐち}は {坂下門|さかしたもん}です。"
+      ],
+      "vocab": [
+        {"word": "{東京|とうきょう}", "meaning": {"fr": "Tokyo", "en": "Tokyo"}},
+        {"word": "{皇居|こうきょ}", "meaning": {"fr": "palais impérial", "en": "Imperial Palace"}},
+        {"word": "みち", "meaning": {"fr": "chemin", "en": "path"}},
+        {"word": "はっぱ", "meaning": {"fr": "feuille", "en": "leaf"}},
+        {"word": "{歩|ある}く", "meaning": {"fr": "marcher", "en": "to walk"}},
+        {"word": "{入口|いりぐち}", "meaning": {"fr": "entrée", "en": "entrance"}}
+      ],
+      "quiz": [
+        {"question": "どこへ {行|い}きますか。", "choices": ["{東京|とうきょう}の {皇居|こうきょ}", "{大阪|おおさか}の うみ", "{学校|がっこう}"], "answer": 0, "explain": {"fr": "On peut se promener au palais impérial de Tokyo.", "en": "Visitors can walk at Tokyo's Imperial Palace."}},
+        {"question": "いつまで {入|はい}ることが できますか。", "choices": ["11{月|がつ}28{日|にち}まで", "12{月|がつ}6{日|にち}まで", "12{月|がつ}31{日|にち}まで"], "answer": 1, "explain": {"fr": "L'ouverture dure jusqu'au 6 décembre.", "en": "It remains open through December 6."}},
+        {"question": "{入口|いりぐち}は どこですか。", "choices": ["{乾門|いぬいもん}", "{大手門|おおてもん}", "{坂下門|さかしたもん}"], "answer": 2, "explain": {"fr": "On entre par la porte Sakashita.", "en": "Visitors enter through Sakashita Gate."}}
+      ]
+    },
+    "N4": {
+      "title": "{皇居|こうきょ}の {乾通り|いぬいどおり}を {歩|ある}けるように なりました",
+      "paragraphs": [
+        "11{月|がつ}28{日|にち}、{東京|とうきょう}の {皇居|こうきょ}に ある {乾通り|いぬいどおり}が {一般|いっぱん}の {人|ひと}に {開|ひら}かれました。",
+        "{秋|あき}の {紅葉|こうよう}を {見|み}ながら {歩|ある}けます。",
+        "{公開|こうかい}は 12{月|がつ}6{日|にち}までの 9{日間|かかん}です。",
+        "{毎日|まいにち}、{午前|ごぜん}9{時|じ}から {午後|ごご}3{時|じ}まで {入|はい}れます。",
+        "{坂下門|さかしたもん}から {入|はい}って、{約|やく}750メートル {歩|ある}いて {乾門|いぬいもん}から {出|で}ます。",
+        "{入|はい}る {前|まえ}に {荷物|にもつ}を チェックするので、{電車|でんしゃ}で {行|い}くと {便利|べんり}です。"
+      ],
+      "vocab": [
+        {"word": "{皇居|こうきょ}", "meaning": {"fr": "palais impérial", "en": "Imperial Palace"}},
+        {"word": "{乾通り|いぬいどおり}", "meaning": {"fr": "allée Inui", "en": "Inui Street"}},
+        {"word": "{紅葉|こうよう}", "meaning": {"fr": "feuilles rougies en automne", "en": "autumn foliage"}},
+        {"word": "{公開|こうかい}", "meaning": {"fr": "ouverture au public", "en": "public opening"}},
+        {"word": "{荷物|にもつ}", "meaning": {"fr": "bagage", "en": "luggage"}},
+        {"word": "{便利|べんり}", "meaning": {"fr": "pratique", "en": "convenient"}}
+      ],
+      "quiz": [
+        {"question": "{何|なに}を {見|み}ながら {歩|ある}けますか。", "choices": ["{紅葉|こうよう}", "{花火|はなび}", "{海|うみ}"], "answer": 0, "explain": {"fr": "On peut observer les couleurs d'automne.", "en": "Visitors can enjoy the autumn foliage."}},
+        {"question": "{何時|なんじ}まで {入|はい}れますか。", "choices": ["{午後|ごご}6{時|じ}", "{午後|ごご}3{時|じ}", "{午前|ごぜん}8{時|じ}"], "answer": 1, "explain": {"fr": "L'entrée est possible jusqu'à 15 h.", "en": "Admission is open until 3 p.m."}},
+        {"question": "どの {門|もん}から {入|はい}りますか。", "choices": ["{乾門|いぬいもん}", "{大手門|おおてもん}", "{坂下門|さかしたもん}"], "answer": 2, "explain": {"fr": "La promenade commence à la porte Sakashita.", "en": "The walk starts at Sakashita Gate."}}
+      ]
+    },
+    "N3": {
+      "title": "{皇居|こうきょ}の{乾通り|いぬいどおり}、{秋|あき}の{一般公開|いっぱんこうかい}が{始|はじ}まる",
+      "paragraphs": [
+        "11{月|がつ}28{日|にち}、{東京都|とうきょうと}{千代田区|ちよだく}の{皇居|こうきょ}で、{乾通り|いぬいどおり}の{秋|あき}の{一般公開|いっぱんこうかい}が{始|はじ}まりました。{紅葉|こうよう}の{季節|きせつ}に、{普段|ふだん}は{自由|じゆう}に{歩|ある}けない{道|みち}を{通|とお}れる{行事|ぎょうじ}です。{公開|こうかい}は12{月|がつ}6{日|にち}までの9{日間|かかん}で、{入場|にゅうじょう}できるのは{午前|ごぜん}9{時|じ}から{午後|ごご}3{時|じ}までです。",
+        "{宮内庁|くないちょう}によると、{坂下門|さかしたもん}から{入|はい}り、{約|やく}750メートルの{道|みち}を{歩|ある}いて{乾門|いぬいもん}から{出|で}ます。{入口|いりぐち}では{荷物検査|にもつけんさ}があり、{駐車場|ちゅうしゃじょう}はありません。{公共交通機関|こうきょうこうつうきかん}で{向|む}かうのがよさそうです。{雨|あめ}でも、{秋|あき}の{散歩|さんぽ}を{楽|たの}しめそうですね。"
+      ],
+      "vocab": [
+        {"word": "{一般公開|いっぱんこうかい}", "meaning": {"fr": "ouverture au public", "en": "public opening"}},
+        {"word": "{紅葉|こうよう}", "meaning": {"fr": "feuilles d'automne", "en": "autumn foliage"}},
+        {"word": "{普段|ふだん}", "meaning": {"fr": "d'habitude", "en": "normally"}},
+        {"word": "{宮内庁|くないちょう}", "meaning": {"fr": "Agence de la maison impériale", "en": "Imperial Household Agency"}},
+        {"word": "{荷物検査|にもつけんさ}", "meaning": {"fr": "contrôle des bagages", "en": "baggage inspection"}},
+        {"word": "{公共交通機関|こうきょうこうつうきかん}", "meaning": {"fr": "transports en commun", "en": "public transport"}}
+      ],
+      "quiz": [
+        {"question": "{公開|こうかい}はいつまで{続|つづ}きますか。", "choices": ["12{月|がつ}6{日|にち}まで", "11{月|がつ}28{日|にち}だけ", "12{月|がつ}24{日|にち}まで"], "answer": 0, "explain": {"fr": "L'allée est ouverte jusqu'au 6 décembre inclus.", "en": "The street is open through December 6."}},
+        {"question": "{道|みち}の{長|なが}さは{約|やく}どのくらいですか。", "choices": ["75メートル", "750メートル", "7キロメートル"], "answer": 1, "explain": {"fr": "Le parcours de Sakashita à Inui mesure environ 750 mètres.", "en": "The route from Sakashita to Inui is about 750 meters long."}},
+        {"question": "{宮内庁|くないちょう}が{勧|すす}める{行|い}き{方|かた}はどれですか。", "choices": ["{自家用車|じかようしゃ}", "{観光|かんこう}バス", "{公共交通機関|こうきょうこうつうきかん}"], "answer": 2, "explain": {"fr": "Il n'y a pas de parking : mieux vaut prendre les transports en commun.", "en": "There is no parking, so public transport is recommended."}}
+      ]
+    },
+    "N2": {
+      "title": "{皇居|こうきょ}{乾通り|いぬいどおり}の{秋季公開|しゅうきこうかい}、28{日|にち}から9{日間|かかん}",
+      "paragraphs": [
+        "{紅葉|こうよう}の{時期|じき}に{合|あ}わせた{皇居|こうきょ}{乾通り|いぬいどおり}の{一般公開|いっぱんこうかい}が、11{月|がつ}28{日|にち}に{始|はじ}まった。{宮内庁|くないちょう}の{発表|はっぴょう}によれば、{公開期間|こうかいきかん}は12{月|がつ}6{日|にち}までの9{日間|かかん}。{期間中|きかんちゅう}は{毎日|まいにち}{午前|ごぜん}9{時|じ}から{午後|ごご}3{時|じ}まで{入場|にゅうじょう}でき、{退出|たいしゅつ}は3{時半|じはん}までとなっている。",
+        "{来場者|らいじょうしゃ}は{坂下門|さかしたもん}から{入|はい}り、{宮内庁|くないちょう}{庁舎|ちょうしゃ}の{前|まえ}を{通|とお}って{乾門|いぬいもん}へ{向|む}かう。{道|みち}の{長|なが}さは{約|やく}750メートルで、{逆方向|ぎゃくほうこう}から{入|はい}ることはできない。{入門前|にゅうもんまえ}には{手荷物検査|てにもつけんさ}も{行|おこな}われる。{駐車場|ちゅうしゃじょう}がないため、{宮内庁|くないちょう}は{公共交通機関|こうきょうこうつうきかん}の{利用|りよう}を{呼|よ}びかけている。",
+        "この{公開|こうかい}は、2014{年|ねん}に{当時|とうじ}の{天皇陛下|てんのうへいか}の80{歳|さい}を{記念|きねん}して{始|はじ}まり、2015{年|ねん}の{秋|あき}から{恒例|こうれい}となった。{春|はる}と{秋|あき}に{行|おこな}われ、{普段|ふだん}は{立|た}ち{入|い}れない{道|みち}を{季節|きせつ}の{景色|けしき}とともに{楽|たの}しめる。{今年|ことし}も{紅葉|こうよう}を{眺|なが}めながら{歩|ある}ける{短|みじか}い{機会|きかい}だ。"
+      ],
+      "vocab": [
+        {"word": "{秋季|しゅうき}", "meaning": {"fr": "saison d'automne", "en": "autumn season"}},
+        {"word": "{退出|たいしゅつ}", "meaning": {"fr": "sortie, fait de quitter les lieux", "en": "departure, exit"}},
+        {"word": "{逆方向|ぎゃくほうこう}", "meaning": {"fr": "sens inverse", "en": "opposite direction"}},
+        {"word": "{手荷物検査|てにもつけんさ}", "meaning": {"fr": "inspection des bagages", "en": "baggage check"}},
+        {"word": "{呼|よ}びかける", "meaning": {"fr": "inviter, appeler à", "en": "to call on"}},
+        {"word": "{恒例|こうれい}", "meaning": {"fr": "tradition annuelle", "en": "annual tradition"}}
+      ],
+      "quiz": [
+        {"question": "{入場|にゅうじょう}と{退出|たいしゅつ}の{締|し}め{切|き}りはそれぞれ{何時|なんじ}ですか。", "choices": ["{午後|ごご}3{時|じ}、{午後|ごご}3{時半|じはん}", "{午後|ごご}3{時半|じはん}、{午後|ごご}3{時|じ}", "{午後|ごご}5{時|じ}、{午後|ごご}6{時|じ}"], "answer": 0, "explain": {"fr": "L'entrée ferme à 15 h, la sortie se fait au plus tard à 15 h 30.", "en": "Entry closes at 3 p.m.; visitors must leave by 3:30 p.m."}},
+        {"question": "{乾門|いぬいもん}から{入|はい}ることはできますか。", "choices": ["{混雑|こんざつ}がなければできる", "できない。{坂下門|さかしたもん}から{入|はい}る", "{予約|よやく}すればできる"], "answer": 1, "explain": {"fr": "Le trajet est à sens unique, depuis Sakashita vers Inui.", "en": "The route is one-way, from Sakashita Gate to Inui Gate."}},
+        {"question": "この{公開|こうかい}が{恒例|こうれい}になったのはいつからですか。", "choices": ["2000{年|ねん}の{春|はる}", "2014{年|ねん}の{春|はる}", "2015{年|ねん}の{秋|あき}"], "answer": 2, "explain": {"fr": "L'ouverture ponctuelle a débuté en 2014, puis elle est devenue régulière à l'automne 2015.", "en": "It began as a special event in 2014 and became regular in autumn 2015."}}
+      ]
+    },
+    "N1": {
+      "title": "{紅葉|こうよう}の{皇居|こうきょ}{乾通り|いぬいどおり}、{秋季一般公開|しゅうきいっぱんこうかい}{始|はじ}まる",
+      "paragraphs": [
+        "{宮内庁|くないちょう}は11{月|がつ}28{日|にち}、{皇居|こうきょ}{乾通り|いぬいどおり}の{秋季一般公開|しゅうきいっぱんこうかい}を{開始|かいし}した。{紅葉|こうよう}の{見頃|みごろ}に{合|あ}わせた{催|もよお}しで、12{月|がつ}6{日|にち}までの9{日間|かかん}{実施|じっし}する。{入場|にゅうじょう}は{各日|かくじつ}{午前|ごぜん}9{時|じ}から{午後|ごご}3{時|じ}まで、{退出|たいしゅつ}は{午後|ごご}3{時半|じはん}までとされている。",
+        "{参入者|さんにゅうしゃ}は{坂下門|さかしたもん}で{手荷物検査|てにもつけんさ}を{受|う}けた{後|あと}、{宮内庁|くないちょう}{庁舎前|ちょうしゃまえ}を{経由|けいゆ}して{乾通り|いぬいどおり}を{進|すす}み、{乾門|いぬいもん}から{退出|たいしゅつ}する。{坂下門|さかしたもん}から{乾門|いぬいもん}までは{約|やく}750メートル。{逆行|ぎゃっこう}は{認|みと}められず、{乾門|いぬいもん}や{東御苑|ひがしぎょえん}からの{入場|にゅうじょう}もできない。{駐車場|ちゅうしゃじょう}は{設|もう}けられておらず、{宮内庁|くないちょう}は{公共交通機関|こうきょうこうつうきかん}の{利用|りよう}を{求|もと}めている。",
+        "{乾通り|いぬいどおり}の{一般公開|いっぱんこうかい}は、2014{年|ねん}に{上皇陛下|じょうこうへいか}の{傘寿|さんじゅ}を{記念|きねん}して{春|はる}と{秋|あき}に{初|はじ}めて{行|おこな}われた。{好評|こうひょう}を{受|う}け、2015{年|ねん}{秋|あき}から{桜|さくら}と{紅葉|こうよう}の{時季|じき}に{恒例|こうれい}となった。{平時|へいじ}には{通行|つうこう}できない{皇居内|こうきょない}の{道|みち}を{市民|しみん}に{開|ひら}く{機会|きかい}として{定着|ていちゃく}している。",
+        "{宮内庁|くないちょう}は{公開|こうかい}に{先立|さきだ}ち、11{月|がつ}27{日|にち}{時点|じてん}の{沿道|えんどう}の{紅葉状況|こうようじょうきょう}も{写真|しゃしん}で{紹介|しょうかい}した。{天候|てんこう}によっては{中止|ちゅうし}される{場合|ばあい}があるため、{訪問|ほうもん}を{検討|けんとう}する{人|ひと}は{事前|じぜん}に{公式案内|こうしきあんない}を{確|たし}かめたい。{短期間|たんきかん}の{開放|かいほう}だが、{都心|としん}で{季節|きせつ}の{移|うつ}ろいを{味|あじ}わえる。"
+      ],
+      "vocab": [
+        {"word": "{見頃|みごろ}", "meaning": {"fr": "pleine saison pour admirer", "en": "best viewing time"}},
+        {"word": "{参入者|さんにゅうしゃ}", "meaning": {"fr": "visiteur entrant dans l'enceinte", "en": "visitor entering the grounds"}},
+        {"word": "{経由|けいゆ}する", "meaning": {"fr": "passer par", "en": "to pass through"}},
+        {"word": "{傘寿|さんじゅ}", "meaning": {"fr": "80e anniversaire", "en": "80th birthday celebration"}},
+        {"word": "{定着|ていちゃく}する", "meaning": {"fr": "s'installer durablement", "en": "to become established"}},
+        {"word": "{沿道|えんどう}", "meaning": {"fr": "le long de la route", "en": "roadside"}},
+        {"word": "{移|うつ}ろい", "meaning": {"fr": "évolution, changement progressif", "en": "passing, gradual change"}}
+      ],
+      "quiz": [
+        {"question": "{沿道|えんどう}の{紅葉状況|こうようじょうきょう}について、{宮内庁|くないちょう}は{何|なに}をしたか。", "choices": ["11{月|がつ}27{日|にち}{時点|じてん}の{写真|しゃしん}を{公開|こうかい}した", "{紅葉|こうよう}が{終|お}わったと{発表|はっぴょう}した", "{来年|らいねん}の{写真|しゃしん}だけを{公開|こうかい}した"], "answer": 0, "explain": {"fr": "L'agence a publié des photos de l'état des feuillages au 27 novembre.", "en": "The agency shared photographs of the foliage as it appeared on November 27."}},
+        {"question": "{乾通り|いぬいどおり}の{一般公開|いっぱんこうかい}が{恒例化|こうれいか}した{理由|りゆう}は{何|なに}か。", "choices": ["{駐車場|ちゅうしゃじょう}の{整備|せいび}が{進|すす}んだから", "2014{年|ねん}の{記念公開|きねんこうかい}が{好評|こうひょう}だったから", "{東御苑|ひがしぎょえん}が{閉鎖|へいさ}されたから"], "answer": 1, "explain": {"fr": "Le succès de l'ouverture exceptionnelle de 2014 a conduit à sa reconduction régulière.", "en": "The favorable response to the 2014 special opening led to its regular continuation."}},
+        {"question": "{公開期間|こうかいきかん}に{入場|にゅうじょう}できる{門|もん}はどれか。", "choices": ["{乾門|いぬいもん}", "{東御苑|ひがしぎょえん}の{門|もん}", "{坂下門|さかしたもん}"], "answer": 2, "explain": {"fr": "Le trajet commence obligatoirement par la porte Sakashita.", "en": "The route must start at Sakashita Gate."}}
+      ]
+    }
+  }
+}
