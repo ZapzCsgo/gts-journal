@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-02",
+      "file": "cover.webp",
+      "credit": "Photo : FloweringDagwood / CC BY 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Riku_Miura_%26_Ryuichi_Kihara_2025_Worlds_Gala_08.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Riku_Miura_%26_Ryuichi_Kihara_2025_Worlds_Gala_08.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "FloweringDagwood",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-11-29",
       "file": "cover.webp",
       "credit": "Photo : RuinDig/Yuki Uchida / CC BY 4.0",

@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-02",
+  "newsDate": "2026-12-01",
+  "category": "culture",
+  "title": "Le mot de l'année au Japon : « Rikuryu », le duo en or du patinage",
+  "summary": {
+    "fr": "Le 1er décembre, le prix des mots à la mode de l'année a couronné « Rikuryu », le surnom du couple de patineurs Riku Miura et Ryuichi Kihara, champions olympiques en février. Dans le top 10, on trouve aussi Chiikawa, des autocollants en relief et le nouveau mot météo pour les journées à 40 °C.",
+    "en": "On December 1, Japan's buzzword of the year award went to \"Rikuryu\", the nickname of figure skating pair Riku Miura and Ryuichi Kihara, Olympic champions in February. The top 10 also includes Chiikawa, puffy stickers and a new weather term for 40 °C days."
+  },
+  "sources": [
+    {
+      "name": "現代用語の基礎知識 選 T&D保険グループ 新語・流行語大賞 (site officiel, Jiyu Kokuminsha)",
+      "url": "https://www.jiyu.co.jp/singo/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Riku Miura et Ryuichi Kihara en costume de gala sur la glace : il la soulève à bout de bras pendant un porté, sous les projecteurs d'une patinoire",
+      "caption": "Riku Miura et Ryuichi Kihara au gala des championnats du monde 2025 : une photo d'archive, pas celle de la cérémonie du 1er décembre.",
+      "credit": "Photo : FloweringDagwood / CC BY 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Riku_Miura_%26_Ryuichi_Kihara_2025_Worlds_Gala_08.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Riku_Miura_%26_Ryuichi_Kihara_2025_Worlds_Gala_08.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "FloweringDagwood",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "ことしの ことばは「りくりゅう」",
+      "paragraphs": [
+        "12{月|がつ}1{日|にち}に、ことしの にんきの ことばが きまりました。",
+        "いちばんの ことばは「りくりゅう」です。",
+        "「りくりゅう」は スケートの ふたりです。りくさんと りゅういちさんです。",
+        "ふたりは 2{月|がつ}の オリンピックで きんメダルを とりました。すごいですね。"
+      ],
+      "vocab": [
+        {
+          "word": "ことば",
+          "meaning": {
+            "fr": "mot",
+            "en": "word"
+          }
+        },
+        {
+          "word": "にんき",
+          "meaning": {
+            "fr": "popularité",
+            "en": "popularity"
+          }
+        },
+        {
+          "word": "いちばん",
+          "meaning": {
+            "fr": "numéro un, le plus",
+            "en": "number one, the most"
+          }
+        },
+        {
+          "word": "きまる",
+          "meaning": {
+            "fr": "être décidé",
+            "en": "to be decided"
+          }
+        },
+        {
+          "word": "スケート",
+          "meaning": {
+            "fr": "patinage",
+            "en": "skating"
+          }
+        },
+        {
+          "word": "きんメダル",
+          "meaning": {
+            "fr": "médaille d'or",
+            "en": "gold medal"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "いちばんの ことばは なんですか。",
+          "choices": [
+            "「りくりゅう」",
+            "「すし」",
+            "「さくら」"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le mot numéro un est « Rikuryu ».",
+            "en": "The number one word is \"Rikuryu\"."
+          }
+        },
+        {
+          "question": "ふたりは なにを しますか。",
+          "choices": [
+            "サッカー",
+            "スケート",
+            "りょうり"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Riku et Ryuichi font du patinage.",
+            "en": "Riku and Ryuichi are skaters."
+          }
+        },
+        {
+          "question": "ふたりは オリンピックで なにを とりましたか。",
+          "choices": [
+            "ぎんメダル",
+            "どうメダル",
+            "きんメダル"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ils ont gagné la médaille d'or aux Jeux olympiques.",
+            "en": "They won the gold medal at the Olympics."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{今年|ことし}の {流行語|りゅうこうご}は「りくりゅう」",
+      "paragraphs": [
+        "12{月|がつ}1{日|にち}、{東京|とうきょう}で「{新語|しんご}・{流行語|りゅうこうご}{大賞|たいしょう}」が {発表|はっぴょう}されました。",
+        "これは、{今年|ことし} たくさんの {人|ひと}が {使|つか}った {言葉|ことば}を {選|えら}ぶ イベントです。",
+        "いちばんに {選|えら}ばれたのは「りくりゅう」でした。",
+        "フィギュアスケートの {三浦璃来|みうらりく}さんと {木原龍一|きはらりゅういち}さんの ペアの {名前|なまえ}です。",
+        "2{人|ふたり}は 2{月|がつ}の ミラノ・コルティナ オリンピックで {金|きん}メダルを {取|と}りました。",
+        "ほかに、「ちいかわ」や、{人気|にんき}の {歌|うた}「{好|す}きすぎて{滅|めつ}！」なども {選|えら}ばれました。"
+      ],
+      "vocab": [
+        {
+          "word": "{流行語|りゅうこうご}",
+          "meaning": {
+            "fr": "mot à la mode",
+            "en": "buzzword"
+          }
+        },
+        {
+          "word": "{発表|はっぴょう}する",
+          "meaning": {
+            "fr": "annoncer",
+            "en": "to announce"
+          }
+        },
+        {
+          "word": "{選|えら}ぶ",
+          "meaning": {
+            "fr": "choisir",
+            "en": "to choose"
+          }
+        },
+        {
+          "word": "{言葉|ことば}",
+          "meaning": {
+            "fr": "mot",
+            "en": "word"
+          }
+        },
+        {
+          "word": "{使|つか}う",
+          "meaning": {
+            "fr": "utiliser",
+            "en": "to use"
+          }
+        },
+        {
+          "word": "{金|きん}メダル",
+          "meaning": {
+            "fr": "médaille d'or",
+            "en": "gold medal"
+          }
+        },
+        {
+          "word": "ペア",
+          "meaning": {
+            "fr": "couple (en patinage), paire",
+            "en": "pair"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{流行語|りゅうこうご}{大賞|たいしょう}は いつ {発表|はっぴょう}されましたか。",
+          "choices": [
+            "12{月|がつ}1{日|にち}",
+            "2{月|がつ}1{日|にち}",
+            "11{月|がつ}1{日|にち}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le prix a été annoncé le 1er décembre.",
+            "en": "The award was announced on December 1."
+          }
+        },
+        {
+          "question": "「りくりゅう」は {何|なん}ですか。",
+          "choices": [
+            "{歌手|かしゅ}の {名前|なまえ}",
+            "フィギュアスケートの ペア",
+            "まんがの {名前|なまえ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est le surnom d'un couple de patinage artistique.",
+            "en": "It is the nickname of a figure skating pair."
+          }
+        },
+        {
+          "question": "ほかに {選|えら}ばれた {言葉|ことば}は どれですか。",
+          "choices": [
+            "ラーメン",
+            "さくら",
+            "ちいかわ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "« Chiikawa » fait aussi partie des mots choisis.",
+            "en": "\"Chiikawa\" was also chosen."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "「りくりゅう」が{今年|ことし}の{流行語大賞|りゅうこうごたいしょう}に",
+      "paragraphs": [
+        "12{月|がつ}1{日|にち}、その{年|とし}に{話題|わだい}になった{言葉|ことば}を{選|えら}ぶ「{新語|しんご}・{流行語大賞|りゅうこうごたいしょう}」が{発表|はっぴょう}され、{年間大賞|ねんかんたいしょう}に「りくりゅう」が{選|えら}ばれた。フィギュアスケートのペア、{三浦璃来|みうらりく}さんと{木原龍一|きはらりゅういち}さんの{愛称|あいしょう}だ。2{人|ふたり}は2{月|がつ}のミラノ・コルティナ{冬季|とうき}オリンピックで、ショートプログラム5{位|い}から{逆転|ぎゃくてん}して{金|きん}メダルを{獲得|かくとく}した。",
+        "トップテンには、{大人|おとな}にも{子|こ}どもにも{人気|にんき}の「ちいかわ（{現象|げんしょう}）」や、{小学生|しょうがくせい}などの{間|あいだ}でブームになった{立体|りったい}シール「ボンボンドロップシール」、{最高気温|さいこうきおん}が40{度|ど}{以上|いじょう}の{日|ひ}を{表|あらわ}す「{酷暑日|こくしょび}」なども{入|はい}った。{今年|ことし}の{日本|にほん}の{様子|ようす}がよくわかる{言葉|ことば}が{並|なら}んでいる。"
+      ],
+      "vocab": [
+        {
+          "word": "{話題|わだい}",
+          "meaning": {
+            "fr": "sujet de conversation",
+            "en": "topic"
+          }
+        },
+        {
+          "word": "{年間大賞|ねんかんたいしょう}",
+          "meaning": {
+            "fr": "grand prix de l'année",
+            "en": "grand prize of the year"
+          }
+        },
+        {
+          "word": "{愛称|あいしょう}",
+          "meaning": {
+            "fr": "surnom affectueux",
+            "en": "nickname"
+          }
+        },
+        {
+          "word": "{逆転|ぎゃくてん}する",
+          "meaning": {
+            "fr": "renverser la situation, remonter",
+            "en": "to make a comeback"
+          }
+        },
+        {
+          "word": "{獲得|かくとく}する",
+          "meaning": {
+            "fr": "remporter, obtenir",
+            "en": "to win, to obtain"
+          }
+        },
+        {
+          "word": "{最高気温|さいこうきおん}",
+          "meaning": {
+            "fr": "température maximale",
+            "en": "highest temperature"
+          }
+        },
+        {
+          "word": "{様子|ようす}",
+          "meaning": {
+            "fr": "état, ambiance",
+            "en": "state, situation"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「りくりゅう」は{何|なに}の{愛称|あいしょう}ですか。",
+          "choices": [
+            "フィギュアスケートのペア",
+            "{人気|にんき}のアニメ",
+            "{新|あたら}しいシール"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est le surnom du couple Riku Miura et Ryuichi Kihara.",
+            "en": "It is the nickname of the pair Riku Miura and Ryuichi Kihara."
+          }
+        },
+        {
+          "question": "2{人|ふたり}はショートプログラムで{何位|なんい}でしたか。",
+          "choices": [
+            "1{位|い}",
+            "5{位|い}",
+            "10{位|い}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ils étaient 5es après le programme court, puis ont tout renversé.",
+            "en": "They were 5th after the short program, then came back to win."
+          }
+        },
+        {
+          "question": "「{酷暑日|こくしょび}」はどんな{日|ひ}ですか。",
+          "choices": [
+            "{雪|ゆき}が{降|ふ}る{日|ひ}",
+            "{雨|あめ}が{続|つづ}く{日|ひ}",
+            "{最高気温|さいこうきおん}が40{度|ど}{以上|いじょう}の{日|ひ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Un « kokushobi » est un jour où il fait 40 °C ou plus.",
+            "en": "A \"kokushobi\" is a day of 40 °C or more."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "2026{年|ねん}の{顔|かお}は「りくりゅう」　{流行語大賞|りゅうこうごたいしょう}が{決定|けってい}",
+      "paragraphs": [
+        "{年末|ねんまつ}の{恒例|こうれい}となっている「{新語|しんご}・{流行語大賞|りゅうこうごたいしょう}」が12{月|がつ}1{日|にち}に{発表|はっぴょう}され、43{回目|かいめ}となる{今年|ことし}の{年間大賞|ねんかんたいしょう}には「りくりゅう」が{選|えら}ばれた。30{語|ご}のノミネートの{中|なか}から、{選考委員会|せんこういいんかい}がトップテンと{大賞|たいしょう}を{決|き}める{仕組|しく}みだ。",
+        "「りくりゅう」はフィギュアスケート・ペアの{三浦璃来|みうらりく}{選手|せんしゅ}と{木原龍一|きはらりゅういち}{選手|せんしゅ}のこと。2{月|がつ}のミラノ・コルティナ{冬季|とうき}{五輪|ごりん}では、ショートプログラム5{位|い}から{史上最大|しじょうさいだい}の{逆転|ぎゃくてん}を{果|は}たし、{日本|にほん}のペアとして{初|はじ}めて{金|きん}メダルに{輝|かがや}いた。{演技|えんぎ}の{前後|ぜんご}に{涙|なみだ}を{流|なが}す{木原|きはら}{選手|せんしゅ}の{姿|すがた}も、{多|おお}くの{人|ひと}の{心|こころ}を{打|う}った。",
+        "トップテンには、{社会現象|しゃかいげんしょう}となった「ちいかわ（{現象|げんしょう}）」、{料理家|りょうりか}のレシピ{動画|どうが}から{生|う}まれた「あかり、{信|しん}じてるからな」、シール{帳|ちょう}ブームを{象徴|しょうちょう}する「ボンボンドロップシール」なども{名|な}を{連|つら}ねた。{明|あか}るい{話題|わだい}から{暮|く}らしに{関|かか}わる{言葉|ことば}まで、{一年|いちねん}を{振|ふ}り{返|かえ}るのにぴったりの{顔|かお}ぶれとなった。"
+      ],
+      "vocab": [
+        {
+          "word": "{恒例|こうれい}",
+          "meaning": {
+            "fr": "habituel, rituel annuel",
+            "en": "customary, annual tradition"
+          }
+        },
+        {
+          "word": "{選考委員会|せんこういいんかい}",
+          "meaning": {
+            "fr": "comité de sélection",
+            "en": "selection committee"
+          }
+        },
+        {
+          "word": "{仕組|しく}み",
+          "meaning": {
+            "fr": "fonctionnement, système",
+            "en": "system, mechanism"
+          }
+        },
+        {
+          "word": "{果|は}たす",
+          "meaning": {
+            "fr": "accomplir",
+            "en": "to accomplish"
+          }
+        },
+        {
+          "word": "{輝|かがや}く",
+          "meaning": {
+            "fr": "briller, être couronné",
+            "en": "to shine, to be crowned"
+          }
+        },
+        {
+          "word": "{象徴|しょうちょう}する",
+          "meaning": {
+            "fr": "symboliser",
+            "en": "to symbolize"
+          }
+        },
+        {
+          "word": "{振|ふ}り{返|かえ}る",
+          "meaning": {
+            "fr": "revenir sur, faire le bilan",
+            "en": "to look back on"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{今年|ことし}の{流行語大賞|りゅうこうごたいしょう}は{何回目|なんかいめ}ですか。",
+          "choices": [
+            "33{回目|かいめ}",
+            "43{回目|かいめ}",
+            "53{回目|かいめ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est la 43e édition du prix.",
+            "en": "This is the 43rd edition of the award."
+          }
+        },
+        {
+          "question": "{大賞|たいしょう}はどのように{決|き}まりますか。",
+          "choices": [
+            "{選考委員会|せんこういいんかい}が{決|き}める",
+            "インターネット{投票|とうひょう}だけで{決|き}める",
+            "{選手|せんしゅ}が{自分|じぶん}で{選|えら}ぶ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un comité de sélection choisit le top 10 et le grand prix parmi 30 mots nommés.",
+            "en": "A selection committee picks the top 10 and the grand prize from 30 nominees."
+          }
+        },
+        {
+          "question": "「あかり、{信|しん}じてるからな」はどこから{生|う}まれましたか。",
+          "choices": [
+            "スケートの{試合|しあい}",
+            "アニメ{映画|えいが}",
+            "{料理家|りょうりか}のレシピ{動画|どうが}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La phrase vient des vidéos de recettes de la cuisinière Akari Hasegawa.",
+            "en": "The phrase comes from cook Akari Hasegawa's recipe videos."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{新語|しんご}・{流行語大賞|りゅうこうごたいしょう}に「りくりゅう」　{五輪|ごりん}ペア{金|きん}の{快挙|かいきょ}を{象徴|しょうちょう}",
+      "paragraphs": [
+        "「{現代用語|げんだいようご}の{基礎知識|きそちしき}」{選|せん}「2026 T&D{保険|ほけん}グループ{新語|しんご}・{流行語大賞|りゅうこうごたいしょう}」の{発表|はっぴょう}・{表彰式|ひょうしょうしき}が1{日|にち}、{都内|とない}で{行|おこな}われ、{年間大賞|ねんかんたいしょう}にフィギュアスケート・ペアの{愛称|あいしょう}「りくりゅう」が{選出|せんしゅつ}された。{式|しき}には{三浦璃来|みうらりく}さんと{木原龍一|きはらりゅういち}さんが{登壇|とうだん}した。",
+        "{両氏|りょうし}は2{月|がつ}のミラノ・コルティナ{冬季|とうき}{五輪|ごりん}で、ショートプログラム5{位|い}からフリーで{世界歴代|せかいれきだい}1{位|い}の{得点|とくてん}をマークし、{史上最大|しじょうさいだい}とされる{大逆転|だいぎゃくてん}で{金|きん}メダルを{獲得|かくとく}した。1972{年|ねん}の{札幌|さっぽろ}{五輪|ごりん}で{最下位|さいかい}から{歩|あゆ}みを{始|はじ}めた{日本|にほん}のペア{競技|きょうぎ}にとって、54{年越|ねんご}しの{悲願|ひがん}{達成|たっせい}となった。",
+        "{同賞|どうしょう}の{解説|かいせつ}では、スピードと{高|たか}さを{兼|か}ね{備|そな}えた{演技|えんぎ}に、{初|はじ}めてペア{競技|きょうぎ}に{魅了|みりょう}された{人|ひと}も{多|おお}かったと{紹介|しょうかい}されている。",
+        "トップテンには、{映画|えいが}の{興行収入|こうぎょうしゅうにゅう}が186{億円|おくえん}を{突破|とっぱ}した「ちいかわ（{現象|げんしょう}）」、{今年|ことし}から{正式|せいしき}な{予報用語|よほうようご}となった「{酷暑日|こくしょび}」、{生成|せいせい}AIの{普及|ふきゅう}で{改|あらた}めて{注目|ちゅうもく}された「{言語化|げんごか}」などが{並|なら}び、{娯楽|ごらく}から{気候|きこう}、{技術|ぎじゅつ}まで、2026{年|ねん}の{世相|せそう}を{色濃|いろこ}く{映|うつ}す{顔|かお}ぶれとなった。"
+      ],
+      "vocab": [
+        {
+          "word": "{選出|せんしゅつ}する",
+          "meaning": {
+            "fr": "élire, sélectionner",
+            "en": "to select"
+          }
+        },
+        {
+          "word": "{登壇|とうだん}する",
+          "meaning": {
+            "fr": "monter sur scène",
+            "en": "to take the stage"
+          }
+        },
+        {
+          "word": "{快挙|かいきょ}",
+          "meaning": {
+            "fr": "exploit",
+            "en": "remarkable feat"
+          }
+        },
+        {
+          "word": "{悲願|ひがん}",
+          "meaning": {
+            "fr": "rêve longtemps poursuivi",
+            "en": "long-cherished wish"
+          }
+        },
+        {
+          "word": "{魅了|みりょう}する",
+          "meaning": {
+            "fr": "fasciner, captiver",
+            "en": "to captivate"
+          }
+        },
+        {
+          "word": "{興行収入|こうぎょうしゅうにゅう}",
+          "meaning": {
+            "fr": "recettes au box-office",
+            "en": "box-office revenue"
+          }
+        },
+        {
+          "word": "{世相|せそう}",
+          "meaning": {
+            "fr": "air du temps, état de la société",
+            "en": "social conditions, spirit of the times"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "1972{年|ねん}の{札幌|さっぽろ}{五輪|ごりん}で、{日本|にほん}のペアは{何位|なんい}でしたか。",
+          "choices": [
+            "{最下位|さいかい}",
+            "{金|きん}メダル",
+            "{銀|ぎん}メダル"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "En 1972, à Sapporo, la paire japonaise avait fini dernière : 54 ans plus tard, c'est l'or.",
+            "en": "In Sapporo in 1972 the Japanese pair finished last; 54 years later, gold."
+          }
+        },
+        {
+          "question": "「{酷暑日|こくしょび}」について{正|ただ}しいものはどれですか。",
+          "choices": [
+            "{冬|ふゆ}の{最低気温|さいていきおん}を{表|あらわ}す",
+            "{今年|ことし}から{正式|せいしき}な{予報用語|よほうようご}になった",
+            "{雨|あめ}が{続|つづ}く{日|ひ}を{表|あらわ}す"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "« Kokushobi » (jour à 40 °C ou plus) est devenu un terme officiel de prévision cette année.",
+            "en": "\"Kokushobi\" (a day of 40 °C or more) became an official forecast term this year."
+          }
+        },
+        {
+          "question": "{表彰式|ひょうしょうしき}に{登壇|とうだん}したのは{誰|だれ}ですか。",
+          "choices": [
+            "{選考委員|せんこういいん}だけ",
+            "ちいかわの{作者|さくしゃ}だけ",
+            "{三浦|みうら}さんと{木原|きはら}さん"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Riku Miura et Ryuichi Kihara sont montés sur scène pour recevoir le prix.",
+            "en": "Riku Miura and Ryuichi Kihara took the stage to receive the award."
+          }
+        }
+      ]
+    }
+  }
+}
