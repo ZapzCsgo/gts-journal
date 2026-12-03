@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-03",
+  "newsDate": "2026-12-02",
+  "category": "societe",
+  "title": "Un Shinkansen couleur mer : la nouvelle « Kodama » se met au bleu du Seto",
+  "summary": {
+    "fr": "Le 2 décembre, JR West a présenté le nouveau look de ses Shinkansen « Kodama » : un « bleu Sanyo » inspiré de la mer intérieure de Seto, imaginé avec des étudiants de Kyoto. Le premier train décoré roulera entre Shin-Osaka et Hakata à partir du 4 décembre.",
+    "en": "On December 2, JR West unveiled the new look of its \"Kodama\" Shinkansen: a \"Sanyo Blue\" inspired by the Seto Inland Sea, designed with students from Kyoto. The first repainted train will run between Shin-Osaka and Hakata from December 4."
+  },
+  "sources": [
+    {
+      "name": "JR西日本, communiqué « 山陽新幹線こだま号 新デザインについて » (22/07/2026)",
+      "url": "https://www.westjr.co.jp/press/article/2026/07/22/items/260722_00_press_kodama.pdf"
+    },
+    {
+      "name": "MediaDogs, « 山陽ブルーの新こだま、車両を公開 » (03/12/2026)",
+      "url": "https://mediadogs.jp/2026/12/03/sanyo-blue-kodama-unveiled/"
+    },
+    {
+      "name": "鉄道ブログ岡山から, présentation du 2 décembre (03/12/2026)",
+      "url": "https://railfromokayama2.com/2026/12/03/jr-west-unveils-sanyo-blue-livery-for-500-series-successor-n700-series-set-p-small-a-service-starts-dec-4/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Un Shinkansen N700 blanc à huit voitures, la rame P8 de JR West, arrêté le long du quai de la gare d'Aioi, dans la préfecture de Hyogo",
+      "caption": "La rame P8, une « Kodama » N700 de JR West, à la gare d'Aioi en avril 2026, encore dans sa livrée blanche : ces trains vont passer au bleu Sanyo.",
+      "credit": "Photo : にぶさま / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:JR_West_N700a_P8_at_Aioi_Sta.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/JR_West_N700a_P8_at_Aioi_Sta.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "にぶさま",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "あおい しんかんせん",
+      "paragraphs": [
+        "12{月|がつ}2{日|にち}に、JR{西日本|にしにほん}が あたらしい しんかんせんを みせました。",
+        "しんかんせんの なまえは「こだま」です。",
+        "いろは あおです。きれいな うみの いろです。",
+        "だいがくの がくせいも いっしょに かんがえました。",
+        "12{月|がつ}4{日|にち}から はしります。のって みたいですね。"
+      ],
+      "vocab": [
+        {
+          "word": "あたらしい",
+          "meaning": {
+            "fr": "nouveau",
+            "en": "new"
+          }
+        },
+        {
+          "word": "しんかんせん",
+          "meaning": {
+            "fr": "Shinkansen, train à grande vitesse",
+            "en": "bullet train"
+          }
+        },
+        {
+          "word": "いろ",
+          "meaning": {
+            "fr": "couleur",
+            "en": "color"
+          }
+        },
+        {
+          "word": "あお",
+          "meaning": {
+            "fr": "bleu",
+            "en": "blue"
+          }
+        },
+        {
+          "word": "うみ",
+          "meaning": {
+            "fr": "mer",
+            "en": "sea"
+          }
+        },
+        {
+          "word": "だいがく",
+          "meaning": {
+            "fr": "université",
+            "en": "university"
+          }
+        },
+        {
+          "word": "はしる",
+          "meaning": {
+            "fr": "rouler, courir",
+            "en": "to run"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "しんかんせんの なまえは なんですか。",
+          "choices": [
+            "「のぞみ」",
+            "「こだま」",
+            "「さくら」"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le train s'appelle « Kodama ».",
+            "en": "The train is called \"Kodama\"."
+          }
+        },
+        {
+          "question": "あたらしい しんかんせんは なにいろですか。",
+          "choices": [
+            "あお",
+            "あか",
+            "きいろ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Il est bleu, comme la mer.",
+            "en": "It is blue, like the sea."
+          }
+        },
+        {
+          "question": "いつから はしりますか。",
+          "choices": [
+            "12{月|がつ}2{日|にち}",
+            "1{月|がつ}1{日|にち}",
+            "12{月|がつ}4{日|にち}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il roulera à partir du 4 décembre.",
+            "en": "It will run from December 4."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{海|うみ}の{色|いろ}の{新幹線|しんかんせん}「こだま」",
+      "paragraphs": [
+        "12{月|がつ}2{日|にち}、JR{西日本|にしにほん}は{新|あたら}しいデザインの{新幹線|しんかんせん}「こだま」を{見|み}せました。",
+        "{色|いろ}は「{山陽|さんよう}ブルー」という{青|あお}で、{瀬戸内海|せとないかい}の{海|うみ}をイメージしています。",
+        "{太陽|たいよう}の{光|ひかり}によって、{緑|みどり}のように{見|み}えることもあるそうです。",
+        "「こだま」は{全部|ぜんぶ}の{駅|えき}に{止|と}まる{新幹線|しんかんせん}です。",
+        "このデザインは、{京都|きょうと}の{大学|だいがく}の{学生|がくせい}といっしょに{考|かんが}えました。",
+        "12{月|がつ}4{日|にち}から、{新大阪|しんおおさか}と{博多|はかた}の{間|あいだ}を{走|はし}る{予定|よてい}です。"
+      ],
+      "vocab": [
+        {
+          "word": "{新幹線|しんかんせん}",
+          "meaning": {
+            "fr": "Shinkansen",
+            "en": "bullet train"
+          }
+        },
+        {
+          "word": "{瀬戸内海|せとないかい}",
+          "meaning": {
+            "fr": "mer intérieure de Seto",
+            "en": "Seto Inland Sea"
+          }
+        },
+        {
+          "word": "{光|ひかり}",
+          "meaning": {
+            "fr": "lumière",
+            "en": "light"
+          }
+        },
+        {
+          "word": "{緑|みどり}",
+          "meaning": {
+            "fr": "vert",
+            "en": "green"
+          }
+        },
+        {
+          "word": "{止|と}まる",
+          "meaning": {
+            "fr": "s'arrêter",
+            "en": "to stop"
+          }
+        },
+        {
+          "word": "{学生|がくせい}",
+          "meaning": {
+            "fr": "étudiant",
+            "en": "student"
+          }
+        },
+        {
+          "word": "{予定|よてい}",
+          "meaning": {
+            "fr": "prévision, programme",
+            "en": "plan, schedule"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「{山陽|さんよう}ブルー」は{何|なに}をイメージしていますか。",
+          "choices": [
+            "{空|そら}",
+            "{瀬戸内海|せとないかい}の{海|うみ}",
+            "{山|やま}の{川|かわ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le bleu Sanyo évoque la mer intérieure de Seto.",
+            "en": "Sanyo Blue evokes the Seto Inland Sea."
+          }
+        },
+        {
+          "question": "「こだま」はどんな{新幹線|しんかんせん}ですか。",
+          "choices": [
+            "{全部|ぜんぶ}の{駅|えき}に{止|と}まる",
+            "いちばん{速|はや}い",
+            "{夜|よる}だけ{走|はし}る"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La Kodama s'arrête à toutes les gares.",
+            "en": "The Kodama stops at every station."
+          }
+        },
+        {
+          "question": "だれといっしょにデザインを{考|かんが}えましたか。",
+          "choices": [
+            "{子|こ}どもたち",
+            "{外国|がいこく}の{会社|かいしゃ}",
+            "{京都|きょうと}の{大学|だいがく}の{学生|がくせい}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le design a été conçu avec des étudiants d'une université de Kyoto.",
+            "en": "It was designed with students from a Kyoto university."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "「{山陽|さんよう}ブルー」の{新|あたら}しいこだま、お{披露目|ひろめ}",
+      "paragraphs": [
+        "JR{西日本|にしにほん}は12{月|がつ}2{日|にち}、{山陽新幹線|さんようしんかんせん}の「こだま」として{走|はし}るN700{系|けい}の{新|あたら}しいデザインを、{福岡県|ふくおかけん}の{車両所|しゃりょうしょ}で{報道陣|ほうどうじん}に{公開|こうかい}した。{車体|しゃたい}の{色|いろ}は{瀬戸内海|せとないかい}をイメージした「{山陽|さんよう}ブルー」で、{日|ひ}の{光|ひかり}によってはエメラルドグリーンにも{見|み}えるという。{横|よこ}には{波|なみ}をイメージした{模様|もよう}が{入|はい}っている。",
+        "デザインは{京都工芸繊維大学|きょうとこうげいせんいだいがく}の{学生|がくせい}と{一緒|いっしょ}に{考|かんが}えたもので、テーマは「ゆったりとした{旅|たび}」だ。この{車両|しゃりょう}は、もともと「のぞみ」として{走|はし}っていた16{両|りょう}の{列車|れっしゃ}を8{両|りょう}に{短|みじか}くしたものだ。12{月|がつ}4{日|にち}から{走|はし}り{始|はじ}め、これから14{編成|へんせい}まで{増|ふ}やす{予定|よてい}だという。"
+      ],
+      "vocab": [
+        {
+          "word": "{公開|こうかい}する",
+          "meaning": {
+            "fr": "présenter au public",
+            "en": "to unveil"
+          }
+        },
+        {
+          "word": "{報道陣|ほうどうじん}",
+          "meaning": {
+            "fr": "les journalistes",
+            "en": "the press"
+          }
+        },
+        {
+          "word": "{車体|しゃたい}",
+          "meaning": {
+            "fr": "carrosserie, caisse du train",
+            "en": "car body"
+          }
+        },
+        {
+          "word": "{模様|もよう}",
+          "meaning": {
+            "fr": "motif",
+            "en": "pattern"
+          }
+        },
+        {
+          "word": "{旅|たび}",
+          "meaning": {
+            "fr": "voyage",
+            "en": "journey"
+          }
+        },
+        {
+          "word": "{両|りょう}",
+          "meaning": {
+            "fr": "voiture (compteur pour les wagons)",
+            "en": "counter for train cars"
+          }
+        },
+        {
+          "word": "{増|ふ}やす",
+          "meaning": {
+            "fr": "augmenter",
+            "en": "to increase"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{新|あたら}しいこだまは、どこで{公開|こうかい}されましたか。",
+          "choices": [
+            "{東京|とうきょう}の{駅|えき}",
+            "{福岡県|ふくおかけん}の{車両所|しゃりょうしょ}",
+            "{京都|きょうと}の{大学|だいがく}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le train a été montré dans un dépôt de la préfecture de Fukuoka.",
+            "en": "It was unveiled at a depot in Fukuoka Prefecture."
+          }
+        },
+        {
+          "question": "この{車両|しゃりょう}は、もともと{何|なに}でしたか。",
+          "choices": [
+            "16{両|りょう}の「のぞみ」",
+            "8{両|りょう}の{特急|とっきゅう}",
+            "{新|あたら}しく{作|つく}った{車両|しゃりょう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Ce sont d'anciens Nozomi de 16 voitures raccourcis à 8.",
+            "en": "They are former 16-car Nozomi trains shortened to 8 cars."
+          }
+        },
+        {
+          "question": "デザインのテーマは{何|なん}ですか。",
+          "choices": [
+            "{速|はや}さ",
+            "{安全|あんぜん}",
+            "ゆったりとした{旅|たび}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le thème est le « voyage tranquille ».",
+            "en": "The theme is \"a relaxed journey\"."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{瀬戸内|せとうち}の{海|うみ}をまとった{新幹線|しんかんせん}「こだま」",
+      "paragraphs": [
+        "JR{西日本|にしにほん}は2{日|ふつか}、{山陽新幹線|さんようしんかんせん}の{新大阪|しんおおさか}〜{博多|はかた}{間|かん}を「こだま」として{走|はし}るN700{系|けい}の{新|しん}デザイン{車両|しゃりょう}を、{福岡県那珂川市|ふくおかけんなかがわし}の{博多総合車両所|はかたそうごうしゃりょうしょ}で{報道陣|ほうどうじん}に{公開|こうかい}した。{車体|しゃたい}は{穏|おだ}やかな{瀬戸内海|せとないかい}をイメージした「{山陽|さんよう}ブルー」が{基調|きちょう}で、{陽光|ようこう}によってはエメラルドグリーンにも{見|み}える。",
+        "デザインのコンセプトは「YURARI」。{各駅|かくえき}に{停車|ていしゃ}するこだまならではの「ゆったりとした{旅|たび}」に{着目|ちゃくもく}し、{波|なみ}や{水面|すいめん}のきらめきをモチーフにした。{窓|まど}の{下|した}には{点|てん}と{線|せん}を{組|く}み{合|あ}わせた{模様|もよう}が{入|はい}り、{走行中|そうこうちゅう}は{線|せん}が、{停車中|ていしゃちゅう}は{波|なみ}の{形|かたち}が{浮|う}かび{上|あ}がる{仕掛|しか}けだ。ロゴマークには{沿線|えんせん}6{府県|ふけん}のモチーフが{描|えが}かれている。",
+        "{基本|きほん}コンセプトからロゴの{決定|けってい}までを{京都工芸繊維大学|きょうとこうげいせんいだいがく}の{学生|がくせい}と{共同|きょうどう}で{進|すす}めており、JR{西日本|にしにほん}の{車両|しゃりょう}の{外観|がいかん}デザインとしては{初|はじ}めての{産学連携|さんがくれんけい}となった。{新|しん}デザインの{車両|しゃりょう}は4{日|か}{以降|いこう}に{営業運転|えいぎょううんてん}を{始|はじ}める{予定|よてい}だ。"
+      ],
+      "vocab": [
+        {
+          "word": "{基調|きちょう}",
+          "meaning": {
+            "fr": "tonalité dominante",
+            "en": "keynote, base tone"
+          }
+        },
+        {
+          "word": "{穏|おだ}やか",
+          "meaning": {
+            "fr": "calme, paisible",
+            "en": "calm"
+          }
+        },
+        {
+          "word": "{着目|ちゃくもく}する",
+          "meaning": {
+            "fr": "s'intéresser à, mettre l'accent sur",
+            "en": "to focus on"
+          }
+        },
+        {
+          "word": "{仕掛|しか}け",
+          "meaning": {
+            "fr": "astuce, mécanisme",
+            "en": "device, trick"
+          }
+        },
+        {
+          "word": "{沿線|えんせん}",
+          "meaning": {
+            "fr": "le long de la ligne",
+            "en": "along the line"
+          }
+        },
+        {
+          "word": "{産学連携|さんがくれんけい}",
+          "meaning": {
+            "fr": "collaboration entreprise-université",
+            "en": "industry-academia collaboration"
+          }
+        },
+        {
+          "word": "{営業運転|えいぎょううんてん}",
+          "meaning": {
+            "fr": "service commercial",
+            "en": "commercial service"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{車体|しゃたい}の{色|いろ}について、{正|ただ}しいものはどれか。",
+          "choices": [
+            "{夜|よる}になると{赤|あか}く{光|ひか}る",
+            "{陽光|ようこう}によってはエメラルドグリーンにも{見|み}える",
+            "{季節|きせつ}ごとに{色|いろ}を{塗|ぬ}り{替|か}える"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Selon la lumière du soleil, le bleu peut paraître vert émeraude.",
+            "en": "Depending on sunlight, it can look emerald green."
+          }
+        },
+        {
+          "question": "{停車中|ていしゃちゅう}に{見|み}えるものは{何|なに}か。",
+          "choices": [
+            "{波|なみ}の{形|かたち}",
+            "{駅|えき}の{名前|なまえ}",
+            "{府県|ふけん}の{地図|ちず}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "À l'arrêt, une forme de vague apparaît entre les points.",
+            "en": "When stopped, a wave shape appears."
+          }
+        },
+        {
+          "question": "この{取|と}り{組|く}みがJR{西日本|にしにほん}にとって{初|はじ}めてなのはなぜか。",
+          "choices": [
+            "{海外|かいがい}の{会社|かいしゃ}がデザインしたから",
+            "{乗客|じょうきゃく}の{投票|とうひょう}で{決|き}めたから",
+            "{外観|がいかん}デザインを{大学|だいがく}と{共同|きょうどう}で{作|つく}ったから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "C'est la première fois que JR West conçoit l'extérieur d'un train avec une université.",
+            "en": "It is JR West's first exterior design made with a university."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{山陽新幹線|さんようしんかんせん}こだまに「{山陽|さんよう}ブルー」　{産学連携|さんがくれんけい}の{新|しん}デザイン{披露|ひろう}",
+      "paragraphs": [
+        "JR{西日本|にしにほん}は2{日|ふつか}、{山陽新幹線|さんようしんかんせん}「こだま」に{投入|とうにゅう}するN700{系|けい}6000{番代|ばんだい}の{新|しん}デザイン{車両|しゃりょう}を、{福岡県那珂川市|ふくおかけんなかがわし}の{博多総合車両所|はかたそうごうしゃりょうしょ}で{報道陣|ほうどうじん}に{公開|こうかい}した。{凪|な}いだ{瀬戸内海|せとないかい}を{想起|そうき}させる「{山陽|さんよう}ブルー」を{基調|きちょう}とし、{同社|どうしゃ}によれば{陽光|ようこう}の{加減|かげん}でエメラルドグリーンにも{映|うつ}るという。4{日|か}{以降|いこう}に{営業運転|えいぎょううんてん}を{開始|かいし}する{見通|みとお}しだ。",
+        "{車両|しゃりょう}は「のぞみ」として{運用|うんよう}されていた16{両|りょう}{編成|へんせい}を8{両|りょう}に{短縮|たんしゅく}{改造|かいぞう}したもので、2025{年|ねん}9{月|がつ}からこだまとして{走行|そうこう}してきたが、{外観|がいかん}はのぞみ{時代|じだい}のままだった。{同社|どうしゃ}は{今後|こんご}、{同型|どうけい}の{編成|へんせい}を{順次|じゅんじ}{塗|ぬ}り{替|か}え、14{編成|へんせい}まで{拡大|かくだい}する{方針|ほうしん}だ。",
+        "デザインは{京都工芸繊維大学|きょうとこうげいせんいだいがく}の{製品|せいひん}デザイン{計画研究室|けいかくけんきゅうしつ}との{共同研究|きょうどうけんきゅう}によるもので、{同社|どうしゃ}の{車両|しゃりょう}エクステリアとしては{初|はつ}の{産学連携|さんがくれんけい}となる。「YURARI　{気|き}ままに{移|うつ}ろいを{味|あじ}わう」をコンセプトに、{起伏|きふく}のあるドットとグラデーションの{線|せん}で{水面|すいめん}のきらめきを{表現|ひょうげん}した。",
+        "{山陽新幹線|さんようしんかんせん}では、こだまの{顔|かお}として{親|した}しまれてきた500{系|けい}が2027{年|ねん}1{月|がつ}13{日|にち}で{定期運用|ていきうんよう}を{終|お}える。{各駅停車|かくえきていしゃ}の{旅|たび}に{新|あら}たな{付加価値|ふかかち}を{与|あた}え、{沿線|えんせん}{地域|ちいき}の{活性化|かっせいか}につなげられるかが{注目|ちゅうもく}される。"
+      ],
+      "vocab": [
+        {
+          "word": "{投入|とうにゅう}する",
+          "meaning": {
+            "fr": "mettre en service",
+            "en": "to introduce, deploy"
+          }
+        },
+        {
+          "word": "{想起|そうき}させる",
+          "meaning": {
+            "fr": "évoquer, rappeler",
+            "en": "to evoke"
+          }
+        },
+        {
+          "word": "{短縮|たんしゅく}{改造|かいぞう}",
+          "meaning": {
+            "fr": "modification pour raccourcir",
+            "en": "shortening conversion"
+          }
+        },
+        {
+          "word": "{順次|じゅんじ}",
+          "meaning": {
+            "fr": "progressivement, au fur et à mesure",
+            "en": "one after another"
+          }
+        },
+        {
+          "word": "{移|うつ}ろい",
+          "meaning": {
+            "fr": "changement, passage du temps",
+            "en": "transition, change"
+          }
+        },
+        {
+          "word": "{定期運用|ていきうんよう}",
+          "meaning": {
+            "fr": "service régulier",
+            "en": "regular service"
+          }
+        },
+        {
+          "word": "{付加価値|ふかかち}",
+          "meaning": {
+            "fr": "valeur ajoutée",
+            "en": "added value"
+          }
+        },
+        {
+          "word": "{活性化|かっせいか}",
+          "meaning": {
+            "fr": "redynamisation",
+            "en": "revitalization"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{新|しん}デザインの{車両|しゃりょう}について、{本文|ほんぶん}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "{新|あら}たに{製造|せいぞう}された16{両|りょう}{編成|へんせい}である",
+            "のぞみの{車両|しゃりょう}を8{両|りょう}に{短縮|たんしゅく}したものである",
+            "500{系|けい}を{塗|ぬ}り{替|か}えたものである"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ce sont d'anciennes rames Nozomi de 16 voitures, raccourcies à 8.",
+            "en": "They are former 16-car Nozomi sets shortened to 8 cars."
+          }
+        },
+        {
+          "question": "{今回|こんかい}の{取|と}り{組|く}みが「{初|はつ}」とされるのはどの{点|てん}か。",
+          "choices": [
+            "{車両|しゃりょう}エクステリアを{大学|だいがく}と{共同|きょうどう}で{開発|かいはつ}した{点|てん}",
+            "{車体|しゃたい}に{青|あお}を{使|つか}った{点|てん}",
+            "{各駅|かくえき}に{停車|ていしゃ}する{点|てん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est la première collaboration avec une université pour l'extérieur d'un train de JR West.",
+            "en": "It is JR West's first exterior design made with a university."
+          }
+        },
+        {
+          "question": "2027{年|ねん}1{月|がつ}13{日|にち}に{何|なに}が{起|お}こるか。",
+          "choices": [
+            "{新|しん}デザインの{運行|うんこう}が{始|はじ}まる",
+            "こだまの{運転|うんてん}が{終了|しゅうりょう}する",
+            "500{系|けい}が{定期運用|ていきうんよう}を{終|お}える"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La série 500, visage historique des Kodama, quitte le service régulier ce jour-là.",
+            "en": "The 500 series ends regular service that day."
+          }
+        }
+      ]
+    }
+  }
+}
