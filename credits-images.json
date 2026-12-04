@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-04",
+      "file": "cover.webp",
+      "credit": "Photo : Captain76 / Domaine public",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sunflower_at_Himawari_no_sato.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sunflower_at_Himawari_no_sato.JPG",
+      "origin": "Wikimedia Commons",
+      "author": "Captain76",
+      "license": "Domaine public (PD-self)",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-03",
       "file": "cover.webp",
       "credit": "Photo : にぶさま / CC BY-SA 4.0",

@@ -1,0 +1,560 @@
+{
+  "date": "2026-12-04",
+  "newsDate": "2026-12-03",
+  "category": "societe",
+  "title": "Saku et Himari : les prénoms stars des bébés japonais nés en 2026 !",
+  "summary": {
+    "fr": "Le 3 décembre, l'assureur Meiji Yasuda a publié son classement des prénoms des bébés nés en 2026 : « Saku » (朔, la nouvelle lune) arrive premier chez les garçons pour la toute première fois, et « Himari » (陽葵) chez les filles. Les champions des JO d'hiver et de la Coupe du monde ont aussi inspiré les parents !",
+    "en": "On December 3, insurer Meiji Yasuda released its ranking of names for babies born in 2026: \"Saku\" (朔, the new moon) tops the boys' list for the very first time, and \"Himari\" (陽葵) leads for girls. Winter Olympic and World Cup athletes also inspired parents!"
+  },
+  "sources": [
+    {
+      "name": "明治安田, communiqué « 2026年生まれの子供の名前調査 » (03/12/2026)",
+      "url": "https://www.meijiyasuda.co.jp/profile/news/release/2026/pdf/20261203_01.pdf"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Gros plan sur un grand tournesol jaune ouvert, avec d'autres tournesols derrière lui et un coin de ciel bleu en haut à gauche, au village des tournesols de Hokuryu à Hokkaido",
+      "caption": "Un tournesol à Hokuryu (Hokkaido) : le prénom Himari (陽葵) fait penser à une fleur qui pousse vers le soleil.",
+      "credit": "Photo : Captain76 / Domaine public",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Sunflower_at_Himawari_no_sato.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Sunflower_at_Himawari_no_sato.JPG",
+        "origin": "Wikimedia Commons",
+        "author": "Captain76",
+        "license": "Domaine public (PD-self)",
+        "licenseUrl": "https://commons.wikimedia.org/wiki/Template:PD-self"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "あかちゃんの にんきの なまえ",
+      "paragraphs": [
+        "12{月|がつ}{3日|みっか}に、あかちゃんの なまえの ランキングが でました。",
+        "2026{年|ねん}に うまれた おとこの こで、いちばん おおい なまえは「{朔|さく}」です。",
+        "「{朔|さく}」は あたらしい つきの いみです。",
+        "おんなの こで いちばん おおい なまえは「{陽葵|ひまり}」です。",
+        "おひさまと はなの なまえです。とても あかるいですね。"
+      ],
+      "vocab": [
+        {
+          "word": "あかちゃん",
+          "meaning": {
+            "fr": "bébé",
+            "en": "baby"
+          }
+        },
+        {
+          "word": "なまえ",
+          "meaning": {
+            "fr": "prénom, nom",
+            "en": "name"
+          }
+        },
+        {
+          "word": "うまれる",
+          "meaning": {
+            "fr": "naître",
+            "en": "to be born"
+          }
+        },
+        {
+          "word": "おとこの こ",
+          "meaning": {
+            "fr": "garçon",
+            "en": "boy"
+          }
+        },
+        {
+          "word": "おんなの こ",
+          "meaning": {
+            "fr": "fille",
+            "en": "girl"
+          }
+        },
+        {
+          "word": "いちばん",
+          "meaning": {
+            "fr": "le plus, numéro un",
+            "en": "the most, number one"
+          }
+        },
+        {
+          "word": "つき",
+          "meaning": {
+            "fr": "lune",
+            "en": "moon"
+          }
+        },
+        {
+          "word": "あかるい",
+          "meaning": {
+            "fr": "lumineux, joyeux",
+            "en": "bright, cheerful"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "おとこの こで いちばん おおい なまえは なんですか。",
+          "choices": [
+            "「{陽葵|ひまり}」",
+            "「{朔|さく}」",
+            "「ハルト」"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Chez les garçons, le prénom numéro un est « Saku ».",
+            "en": "For boys, the top name is \"Saku\"."
+          }
+        },
+        {
+          "question": "「{朔|さく}」は なんの いみですか。",
+          "choices": [
+            "あたらしい つき",
+            "おおきい やま",
+            "あおい うみ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "« Saku » veut dire la nouvelle lune.",
+            "en": "\"Saku\" means the new moon."
+          }
+        },
+        {
+          "question": "「{陽葵|ひまり}」は なんの なまえですか。",
+          "choices": [
+            "くもと あめ",
+            "ゆきと かぜ",
+            "おひさまと はな"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Himari évoque le soleil et une fleur.",
+            "en": "Himari evokes the sun and a flower."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "2026{年|ねん}、{人気|にんき}の{名前|なまえ}は「{朔|さく}」と「{陽葵|ひまり}」",
+      "paragraphs": [
+        "12{月|がつ}{3日|みっか}、{明治安田|めいじやすだ}という{保険|ほけん}の{会社|かいしゃ}が、2026{年|ねん}に{生|う}まれた{子|こ}どもの{名前|なまえ}のランキングを{発表|はっぴょう}しました。",
+        "{男|おとこ}の{子|こ}の1{位|い}は「{朔|さく}」で、この{調査|ちょうさ}で1{位|い}になったのは{初|はじ}めてです。",
+        "「{朔|さく}」は、{新|あたら}しい{月|つき}や、{何|なに}かが{始|はじ}まることを{表|あらわ}す{漢字|かんじ}です。",
+        "{女|おんな}の{子|こ}の1{位|い}は「{陽葵|ひまり}」でした。",
+        "{太陽|たいよう}のほうへ{元気|げんき}に{育|そだ}ってほしいという{気持|きも}ちが{入|はい}っているそうです。",
+        "{読|よ}み{方|かた}では、{男|おとこ}の{子|こ}は「ハルト」、{女|おんな}の{子|こ}は「ツムギ」がいちばん{人気|にんき}でした。"
+      ],
+      "vocab": [
+        {
+          "word": "{発表|はっぴょう}する",
+          "meaning": {
+            "fr": "annoncer, publier",
+            "en": "to announce"
+          }
+        },
+        {
+          "word": "{調査|ちょうさ}",
+          "meaning": {
+            "fr": "enquête",
+            "en": "survey"
+          }
+        },
+        {
+          "word": "{初|はじ}めて",
+          "meaning": {
+            "fr": "pour la première fois",
+            "en": "for the first time"
+          }
+        },
+        {
+          "word": "{表|あらわ}す",
+          "meaning": {
+            "fr": "exprimer, représenter",
+            "en": "to express"
+          }
+        },
+        {
+          "word": "{太陽|たいよう}",
+          "meaning": {
+            "fr": "soleil",
+            "en": "sun"
+          }
+        },
+        {
+          "word": "{育|そだ}つ",
+          "meaning": {
+            "fr": "grandir",
+            "en": "to grow up"
+          }
+        },
+        {
+          "word": "{人気|にんき}",
+          "meaning": {
+            "fr": "popularité",
+            "en": "popularity"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ランキングを{発表|はっぴょう}したのはどこですか。",
+          "choices": [
+            "{学校|がっこう}",
+            "{保険|ほけん}の{会社|かいしゃ}",
+            "{病院|びょういん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est l'assureur Meiji Yasuda qui a publié le classement.",
+            "en": "The insurer Meiji Yasuda published the ranking."
+          }
+        },
+        {
+          "question": "「{朔|さく}」について、{正|ただ}しいものはどれですか。",
+          "choices": [
+            "{去年|きょねん}も1{位|い}だった",
+            "{女|おんな}の{子|こ}の{名前|なまえ}だ",
+            "この{調査|ちょうさ}で{初|はじ}めて1{位|い}になった"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "C'est la première fois que Saku est numéro un dans cette enquête.",
+            "en": "It is the first time Saku is number one in this survey."
+          }
+        },
+        {
+          "question": "{読|よ}み{方|かた}で、{女|おんな}の{子|こ}の1{位|い}は{何|なん}ですか。",
+          "choices": [
+            "ツムギ",
+            "ヒマリ",
+            "ミオ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Pour la prononciation, « Tsumugi » est première chez les filles.",
+            "en": "By reading, \"Tsumugi\" is first for girls."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "「{朔|さく}」が{初|はつ}の{首位|しゅい}　{女|おんな}の{子|こ}は「{陽葵|ひまり}」",
+      "paragraphs": [
+        "{明治安田生命|めいじやすだせいめい}は12{月|がつ}{3日|みっか}、2026{年|ねん}に{生|う}まれた{子|こ}どもの{名前|なまえ}の{調査|ちょうさ}{結果|けっか}を{発表|はっぴょう}した。{男|おとこ}の{子|こ}は「{朔|さく}」が{去年|きょねん}の6{位|い}から{上|あ}がり、1989{年|ねん}に{調査|ちょうさ}を{始|はじ}めてから{初|はじ}めて1{位|い}になった。「{朔|さく}」は{新月|しんげつ}や{物事|ものごと}の{始|はじ}まりという{意味|いみ}を{持|も}つ{漢字|かんじ}だ。{女|おんな}の{子|こ}は、{太陽|たいよう}に{向|む}かって{育|そだ}つ{姿|すがた}を{思|おも}わせる「{陽葵|ひまり}」が1{位|い}だった。",
+        "{今年|ことし}はスポーツ{選手|せんしゅ}の{名前|なまえ}も{人気|にんき}だった。スキージャンプの{二階堂蓮|にかいどうれん}{選手|せんしゅ}と{同|おな}じ「{蓮|れん}」は5{位|い}、サッカーの{田中碧|たなかあお}{選手|せんしゅ}と{同|おな}じ「{碧|あお}」は3{位|い}に{入|はい}った。また、{男|おとこ}の{子|こ}の{名前|なまえ}に{使|つか}われた{漢字|かんじ}では、「{翔|しょう}」が6{年|ねん}{続|つづ}けて1{位|い}となった。"
+      ],
+      "vocab": [
+        {
+          "word": "{首位|しゅい}",
+          "meaning": {
+            "fr": "première place",
+            "en": "first place"
+          }
+        },
+        {
+          "word": "{結果|けっか}",
+          "meaning": {
+            "fr": "résultat",
+            "en": "result"
+          }
+        },
+        {
+          "word": "{新月|しんげつ}",
+          "meaning": {
+            "fr": "nouvelle lune",
+            "en": "new moon"
+          }
+        },
+        {
+          "word": "{物事|ものごと}",
+          "meaning": {
+            "fr": "les choses",
+            "en": "things, matters"
+          }
+        },
+        {
+          "word": "{姿|すがた}",
+          "meaning": {
+            "fr": "silhouette, image",
+            "en": "figure, appearance"
+          }
+        },
+        {
+          "word": "{選手|せんしゅ}",
+          "meaning": {
+            "fr": "athlète, joueur",
+            "en": "athlete, player"
+          }
+        },
+        {
+          "word": "{続|つづ}けて",
+          "meaning": {
+            "fr": "de suite, d'affilée",
+            "en": "in a row"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「{朔|さく}」は{去年|きょねん}{何位|なんい}でしたか。",
+          "choices": [
+            "1{位|い}",
+            "6{位|い}",
+            "10{位|い}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Saku était 6e l'an dernier.",
+            "en": "Saku was 6th last year."
+          }
+        },
+        {
+          "question": "「{碧|あお}」はどの{選手|せんしゅ}と{同|おな}じ{名前|なまえ}ですか。",
+          "choices": [
+            "スキージャンプの{選手|せんしゅ}",
+            "{野球|やきゅう}の{選手|せんしゅ}",
+            "サッカーの{選手|せんしゅ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ao (碧) est le prénom du footballeur Ao Tanaka.",
+            "en": "Ao (碧) is the name of footballer Ao Tanaka."
+          }
+        },
+        {
+          "question": "{男|おとこ}の{子|こ}の{名前|なまえ}でいちばん{使|つか}われた{漢字|かんじ}は{何|なん}ですか。",
+          "choices": [
+            "「{翔|しょう}」",
+            "「{朔|さく}」",
+            "「{陽|よう}」"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le kanji 翔 (s'envoler) est premier pour la 6e année de suite.",
+            "en": "The kanji 翔 (to soar) is first for the 6th year in a row."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{新|あら}たな{始|はじ}まりを{込|こ}めて　2026{年|ねん}の{人気|にんき}ネームは「{朔|さく}」と「{陽葵|ひまり}」",
+      "paragraphs": [
+        "{明治安田生命保険|めいじやすだせいめいほけん}は{3日|みっか}、2026{年|ねん}{生|う}まれの{子|こ}どもの{名前|なまえ}{調査|ちょうさ}の{結果|けっか}を{発表|はっぴょう}した。{男|おとこ}の{子|こ}は、{月|つき}の{始|はじ}まりである{新月|しんげつ}を{意味|いみ}する「{朔|さく}」が{前年|ぜんねん}の6{位|い}から{順位|じゅんい}を{上|あ}げ、1989{年|ねん}の{調査|ちょうさ}{開始|かいし}{以来|いらい}、{初|はじ}めて{首位|しゅい}に{立|た}った。{女|おんな}の{子|こ}は「{陽葵|ひまり}」が{前年|ぜんねん}の2{位|い}から{返|かえ}り{咲|ざ}いた。",
+        "{同社|どうしゃ}は、{上位|じょうい}の{名前|なまえ}には「{新|あたら}しい{始|はじ}まり」や「{明|あか}るさと{飛躍|ひやく}」といった{前向|まえむ}きなイメージが{共通|きょうつう}していると{分析|ぶんせき}している。{男|おとこ}の{子|こ}のトップ10の{半数|はんすう}は「{朔|さく}」「{碧|あお}」「{凪|なぎ}」など{漢字|かんじ}{一文字|ひともじ}の{名前|なまえ}で、{短|みじか}いながら{自然|しぜん}の{情景|じょうけい}や{家族|かぞく}の{願|ねが}いを{込|こ}められる{点|てん}が{人気|にんき}の{理由|りゆう}とみられる。",
+        "{読|よ}み{方|かた}では、{男|おとこ}の{子|こ}は「ハルト」が18{年|ねん}{連続|れんぞく}で1{位|い}、{女|おんな}の{子|こ}は「ツムギ」がトップとなった。また、ミラノ・コルティナ{冬季|とうき}{五輪|ごりん}やサッカーのワールドカップで{活躍|かつやく}した{選手|せんしゅ}と{同|おな}じ「{蓮|れん}」や「{碧|あお}」も{上位|じょうい}に{入|はい}り、スポーツの{影響|えいきょう}もうかがえる。"
+      ],
+      "vocab": [
+        {
+          "word": "{順位|じゅんい}",
+          "meaning": {
+            "fr": "classement, rang",
+            "en": "ranking, position"
+          }
+        },
+        {
+          "word": "{返|かえ}り{咲|ざ}く",
+          "meaning": {
+            "fr": "revenir au sommet",
+            "en": "to make a comeback"
+          }
+        },
+        {
+          "word": "{飛躍|ひやく}",
+          "meaning": {
+            "fr": "bond en avant, essor",
+            "en": "leap, great progress"
+          }
+        },
+        {
+          "word": "{前向|まえむ}き",
+          "meaning": {
+            "fr": "positif, tourné vers l'avenir",
+            "en": "positive, forward-looking"
+          }
+        },
+        {
+          "word": "{分析|ぶんせき}する",
+          "meaning": {
+            "fr": "analyser",
+            "en": "to analyze"
+          }
+        },
+        {
+          "word": "{情景|じょうけい}",
+          "meaning": {
+            "fr": "paysage, scène",
+            "en": "scene, sight"
+          }
+        },
+        {
+          "word": "{願|ねが}い",
+          "meaning": {
+            "fr": "souhait, vœu",
+            "en": "wish"
+          }
+        },
+        {
+          "word": "{影響|えいきょう}",
+          "meaning": {
+            "fr": "influence",
+            "en": "influence"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「{陽葵|ひまり}」について{正|ただ}しいものはどれか。",
+          "choices": [
+            "{初|はじ}めてランキングに{入|はい}った",
+            "{前年|ぜんねん}の2{位|い}から1{位|い}になった",
+            "{男|おとこ}の{子|こ}の1{位|い}だった"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Himari, 2e l'an dernier, est remontée à la première place.",
+            "en": "Himari rose from 2nd last year to 1st."
+          }
+        },
+        {
+          "question": "{漢字|かんじ}{一文字|ひともじ}の{名前|なまえ}が{人気|にんき}の{理由|りゆう}は{何|なん}だとみられるか。",
+          "choices": [
+            "{短|みじか}くても{自然|しぜん}や{願|ねが}いを{込|こ}められるから",
+            "{書|か}くのがいちばん{簡単|かんたん}だから",
+            "{外国|がいこく}で{流行|りゅうこう}しているから"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un seul kanji, court, peut contenir un paysage naturel et les vœux de la famille.",
+            "en": "A single kanji can hold nature imagery and the family's wishes."
+          }
+        },
+        {
+          "question": "「ハルト」について{本文|ほんぶん}と{合|あ}うものはどれか。",
+          "choices": [
+            "{今年|ことし}{初|はじ}めて1{位|い}になった",
+            "{女|おんな}の{子|こ}の{読|よ}み{方|かた}の1{位|い}だ",
+            "18{年|ねん}{連続|れんぞく}で1{位|い}だ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "« Haruto » est la lecture n°1 chez les garçons depuis 18 ans.",
+            "en": "\"Haruto\" has been the top boys' reading for 18 years in a row."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{男児|だんじ}「{朔|さく}」が{初|はつ}の{首位|しゅい}　{女児|じょじ}は「{陽葵|ひまり}」、{明治安田|めいじやすだ}の{名前|なまえ}{調査|ちょうさ}",
+      "paragraphs": [
+        "{明治安田生命保険|めいじやすだせいめいほけん}は{3日|みっか}、2026{年|ねん}{生|う}まれの{子|こ}どもを{対象|たいしょう}とした「{生|う}まれ{年|どし}{別|べつ}の{名前|なまえ}{調査|ちょうさ}」の{結果|けっか}を{公表|こうひょう}した。{男児|だんじ}では、{新月|しんげつ}や{物事|ものごと}の{端緒|たんしょ}を{意味|いみ}する「{朔|さく}」が{前年|ぜんねん}6{位|い}から{躍進|やくしん}し、1989{年|ねん}の{調査|ちょうさ}{開始|かいし}{以来|いらい}{初|はじ}めて{首位|しゅい}を{獲得|かくとく}した。{女児|じょじ}は「{陽葵|ひまり}」が{前年|ぜんねん}2{位|い}から{首位|しゅい}に{返|かえ}り{咲|ざ}いた。{調査|ちょうさ}は{同社|どうしゃ}の{保険|ほけん}{契約|けいやく}{情報|じょうほう}をもとに、{男児|だんじ}6064{人|にん}、{女児|じょじ}5768{人|にん}を{対象|たいしょう}に{実施|じっし}された。",
+        "{同社|どうしゃ}は、{物価|ぶっか}や{金利|きんり}の{上昇|じょうしょう}、{少子化|しょうしか}など{先行|さきゆ}きの{見通|みとお}しにくい{状況|じょうきょう}が{続|つづ}くなか、「{自分|じぶん}らしく{前|まえ}へ{進|すす}んでほしい」という{親|おや}の{思|おも}いが{上位|じょうい}の{名前|なまえ}に{表|あらわ}れたと{分析|ぶんせき}する。{男児|だんじ}の{上位|じょうい}10{位|い}のうち{半数|はんすう}を{漢字|かんじ}{一字|いちじ}の{名前|なまえ}が{占|し}めたほか、「{琉翔|るか}」が{前年|ぜんねん}36{位|い}から10{位|い}へと{急浮上|きゅうふじょう}した。",
+        "{使用|しよう}{漢字|かんじ}では、{男児|だんじ}は「{翔|しょう}」が6{年|ねん}{連続|れんぞく}で{首位|しゅい}を{維持|いじ}し、{女児|じょじ}は「{乃|の}」がトップに{立|た}った。「{翔|しょう}」の{首位|しゅい}は、{大谷翔平|おおたにしょうへい}{選手|せんしゅ}が{初|はじ}めてア・リーグMVPに{選|えら}ばれた2021{年|ねん}から{途切|とぎ}れていない。",
+        "{今年|ことし}はミラノ・コルティナ{冬季|とうき}{五輪|ごりん}で{日本|にほん}{代表|だいひょう}が{冬季|とうき}{大会|たいかい}{史上|しじょう}{最多|さいた}の24{個|こ}のメダルを{獲得|かくとく}し、スキージャンプの{二階堂蓮|にかいどうれん}{選手|せんしゅ}と{同|おな}じ「{蓮|れん}」が5{位|い}、サッカー{日本|にっぽん}{代表|だいひょう}の{田中碧|たなかあお}{選手|せんしゅ}と{同|おな}じ「{碧|あお}」が3{位|い}に{入|はい}るなど、{世界|せかい}の{舞台|ぶたい}で{活躍|かつやく}した{選手|せんしゅ}の{存在|そんざい}が{名付|なづ}けにも{影響|えいきょう}を{与|あた}えたといえそうだ。"
+      ],
+      "vocab": [
+        {
+          "word": "{公表|こうひょう}する",
+          "meaning": {
+            "fr": "rendre public",
+            "en": "to make public"
+          }
+        },
+        {
+          "word": "{端緒|たんしょ}",
+          "meaning": {
+            "fr": "commencement, point de départ",
+            "en": "beginning, start"
+          }
+        },
+        {
+          "word": "{躍進|やくしん}する",
+          "meaning": {
+            "fr": "progresser fortement",
+            "en": "to make great strides"
+          }
+        },
+        {
+          "word": "{獲得|かくとく}する",
+          "meaning": {
+            "fr": "obtenir, remporter",
+            "en": "to win, obtain"
+          }
+        },
+        {
+          "word": "{少子化|しょうしか}",
+          "meaning": {
+            "fr": "baisse de la natalité",
+            "en": "declining birthrate"
+          }
+        },
+        {
+          "word": "{急浮上|きゅうふじょう}",
+          "meaning": {
+            "fr": "remontée soudaine",
+            "en": "sudden rise"
+          }
+        },
+        {
+          "word": "{維持|いじ}する",
+          "meaning": {
+            "fr": "maintenir",
+            "en": "to maintain"
+          }
+        },
+        {
+          "word": "{名付|なづ}け",
+          "meaning": {
+            "fr": "choix du prénom",
+            "en": "naming"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{今回|こんかい}の{調査|ちょうさ}について、{本文|ほんぶん}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "{全国|ぜんこく}すべての{出生|しゅっしょう}{届|とどけ}を{集計|しゅうけい}した",
+            "{同社|どうしゃ}の{保険|ほけん}{契約|けいやく}{情報|じょうほう}をもとにしている",
+            "{今年|ことし}{初|はじ}めて{実施|じっし}された"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'enquête repose sur les contrats d'assurance de Meiji Yasuda (6 064 garçons, 5 768 filles).",
+            "en": "The survey is based on Meiji Yasuda's insurance contract data."
+          }
+        },
+        {
+          "question": "「{翔|しょう}」が{首位|しゅい}を{続|つづ}けている{期間|きかん}の{始|はじ}まりとされるのは{何|なに}か。",
+          "choices": [
+            "{大谷翔平|おおたにしょうへい}{選手|せんしゅ}の{初|はつ}のMVP{受賞|じゅしょう}",
+            "{冬季|とうき}{五輪|ごりん}の{開幕|かいまく}",
+            "{調査|ちょうさ}の{開始|かいし}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le kanji 翔 est premier depuis 2021, l'année du premier titre de MVP d'Ohtani.",
+            "en": "翔 has led since 2021, when Ohtani won his first MVP."
+          }
+        },
+        {
+          "question": "{女児|じょじ}の{使用|しよう}{漢字|かんじ}で{首位|しゅい}になったのはどれか。",
+          "choices": [
+            "「{陽|よう}」",
+            "「{葵|あおい}」",
+            "「{乃|の}」"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Chez les filles, le kanji le plus utilisé est 乃.",
+            "en": "For girls, the most used kanji is 乃."
+          }
+        }
+      ]
+    }
+  }
+}
