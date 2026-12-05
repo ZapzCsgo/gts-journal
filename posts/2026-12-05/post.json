@@ -1,0 +1,564 @@
+{
+  "date": "2026-12-05",
+  "newsDate": "2026-12-04",
+  "category": "societe",
+  "title": "Noël 2026 : au Japon, un parent sur quatre demande conseil à l'IA pour les cadeaux !",
+  "summary": {
+    "fr": "Selon une enquête du fabricant de jouets Bandai, relayée le 4 décembre par NHK, 23,5 % des parents japonais ont utilisé une IA pour choisir le cadeau de Noël de leur enfant, surtout pour comparer les prix et trouver des idées. Mais au moment d'acheter, c'est toujours l'envie de l'enfant qui compte le plus !",
+    "en": "According to a survey by toy maker Bandai, reported by NHK on December 4, 23.5% of Japanese parents used AI to pick their child's Christmas present, mostly to check prices and find ideas. But when it comes to buying, what the child really wants still matters most!"
+  },
+  "sources": [
+    {
+      "name": "NHKやさしいことばニュース, « クリスマスプレゼント　4人に1人がAIを使って選んでいる » (04/12/2026)",
+      "url": "https://news.web.nhk/news/easy/20261204de86350/20261204de86350.html"
+    },
+    {
+      "name": "バンダイ, communiqué « バンダイこどもアンケートレポート Vol.264 クリスマスに関する調査 » (26/11/2026)",
+      "url": "https://www.bandai.co.jp/press/2026/261126.php"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Des cadeaux emballés dans du papier coloré posés au pied d'un sapin de Noël décoré, dans un salon le soir",
+      "caption": "Des cadeaux au pied du sapin : cette année, l'IA a parfois aidé les parents à les choisir.",
+      "credit": "Photo : Trogain / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Christmas_presents_and_a_tree.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Christmas_presents_and_a_tree.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Trogain",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "AIで クリスマスプレゼントを えらぶ",
+      "paragraphs": [
+        "もうすぐ クリスマスです。",
+        "おもちゃの {会社|かいしゃ}が、{子|こ}どもが いる おや 600{人|にん}に しつもんしました。",
+        "4{人|にん}に 1{人|にん}が、AIを つかって プレゼントを えらびました。",
+        "{子|こ}どもが いちばん ほしい ものは おもちゃです。",
+        "でも、おやは さいごに {子|こ}どもの きもちを だいじに します。"
+      ],
+      "vocab": [
+        {
+          "word": "クリスマス",
+          "meaning": {
+            "fr": "Noël",
+            "en": "Christmas"
+          }
+        },
+        {
+          "word": "おもちゃ",
+          "meaning": {
+            "fr": "jouet",
+            "en": "toy"
+          }
+        },
+        {
+          "word": "おや",
+          "meaning": {
+            "fr": "parent",
+            "en": "parent"
+          }
+        },
+        {
+          "word": "しつもん",
+          "meaning": {
+            "fr": "question",
+            "en": "question"
+          }
+        },
+        {
+          "word": "えらぶ",
+          "meaning": {
+            "fr": "choisir",
+            "en": "to choose"
+          }
+        },
+        {
+          "word": "ほしい",
+          "meaning": {
+            "fr": "avoir envie de, vouloir",
+            "en": "to want"
+          }
+        },
+        {
+          "word": "きもち",
+          "meaning": {
+            "fr": "sentiment, envie",
+            "en": "feelings"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{会社|かいしゃ}は なん{人|にん}に しつもんしましたか。",
+          "choices": [
+            "60{人|にん}",
+            "600{人|にん}",
+            "6000{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'entreprise a interrogé 600 parents.",
+            "en": "The company asked 600 parents."
+          }
+        },
+        {
+          "question": "AIを つかった おやは どのぐらいですか。",
+          "choices": [
+            "2{人|にん}に 1{人|にん}",
+            "4{人|にん}に 1{人|にん}",
+            "10{人|にん}に 1{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Un parent sur quatre a utilisé une IA.",
+            "en": "One parent in four used AI."
+          }
+        },
+        {
+          "question": "{子|こ}どもが いちばん ほしい ものは なんですか。",
+          "choices": [
+            "ゲーム",
+            "ほん",
+            "おもちゃ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Les enfants veulent surtout des jouets.",
+            "en": "Children want toys the most."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "4{人|にん}に1{人|にん}がAIでプレゼントを{選|えら}んだ",
+      "paragraphs": [
+        "おもちゃの{会社|かいしゃ}「バンダイ」は、3{歳|さい}から12{歳|さい}の{子|こ}どもがいる{親|おや}600{人|にん}にアンケートをしました。",
+        "{今年|ことし}のクリスマスプレゼントを{選|えら}ぶときにAIを{使|つか}った{親|おや}は23.5%で、だいたい4{人|にん}に1{人|にん}でした。",
+        "AIでは、プレゼントの{値段|ねだん}や、{子|こ}どもが{好|す}きなものを{調|しら}べた{人|ひと}が{多|おお}かったです。",
+        "プレゼントの{予算|よさん}は{平均|へいきん}9125{円|えん}で、{去年|きょねん}より747{円|えん}{高|たか}くなりました。",
+        "{子|こ}どもがいちばん{欲|ほ}しいものは、{去年|きょねん}と{同|おな}じで「おもちゃ」でした。",
+        "でも、{最後|さいご}は{子|こ}どもの{気持|きも}ちを{大切|たいせつ}にして{選|えら}びたいという{親|おや}が{多|おお}いそうです。"
+      ],
+      "vocab": [
+        {
+          "word": "アンケート",
+          "meaning": {
+            "fr": "enquête, questionnaire",
+            "en": "survey"
+          }
+        },
+        {
+          "word": "{選|えら}ぶ",
+          "meaning": {
+            "fr": "choisir",
+            "en": "to choose"
+          }
+        },
+        {
+          "word": "{値段|ねだん}",
+          "meaning": {
+            "fr": "prix",
+            "en": "price"
+          }
+        },
+        {
+          "word": "{調|しら}べる",
+          "meaning": {
+            "fr": "chercher, se renseigner",
+            "en": "to look up"
+          }
+        },
+        {
+          "word": "{予算|よさん}",
+          "meaning": {
+            "fr": "budget",
+            "en": "budget"
+          }
+        },
+        {
+          "word": "{平均|へいきん}",
+          "meaning": {
+            "fr": "moyenne",
+            "en": "average"
+          }
+        },
+        {
+          "word": "{大切|たいせつ}にする",
+          "meaning": {
+            "fr": "accorder de l'importance à",
+            "en": "to value"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "AIを{使|つか}った{親|おや}はどのぐらいですか。",
+          "choices": [
+            "だいたい2{人|にん}に1{人|にん}",
+            "だいたい4{人|にん}に1{人|にん}",
+            "だいたい10{人|にん}に1{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "23,5 %, soit environ un parent sur quatre.",
+            "en": "23.5%, about one parent in four."
+          }
+        },
+        {
+          "question": "{今年|ことし}の{予算|よさん}の{平均|へいきん}はいくらですか。",
+          "choices": [
+            "747{円|えん}",
+            "8378{円|えん}",
+            "9125{円|えん}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le budget moyen est de 9125 yens.",
+            "en": "The average budget is 9,125 yen."
+          }
+        },
+        {
+          "question": "{子|こ}どもがいちばん{欲|ほ}しいものは{何|なん}ですか。",
+          "choices": [
+            "ゲーム",
+            "おもちゃ",
+            "{本|ほん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Comme l'an dernier, ce sont les jouets.",
+            "en": "Like last year, it's toys."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "クリスマスプレゼント{選|えら}び、{親|おや}の4{人|にん}に1{人|にん}がAIを{利用|りよう}",
+      "paragraphs": [
+        "おもちゃメーカーのバンダイが、3～12{歳|さい}の{子|こ}どもを{持|も}つ{親|おや}600{人|にん}に、クリスマスについてのアンケートを{行|おこな}いました。その{結果|けっか}、{今年|ことし}のプレゼント{選|えら}びにAIを{利用|りよう}した{親|おや}は23.5%で、およそ4{人|にん}に1{人|にん}でした。AIを{使|つか}った{目的|もくてき}は「{情報|じょうほう}{集|あつ}め」がほとんどで、プレゼントの{値段|ねだん}の{相場|そうば}や、{子|こ}どもが{興味|きょうみ}を{持|も}っているものを{調|しら}べる{人|ひと}が{多|おお}かったそうです。",
+        "プレゼントの{予算|よさん}は{平均|へいきん}9125{円|えん}で、3{年|ねん}{続|つづ}けて{去年|きょねん}を{上回|うわまわ}りました。{子|こ}どもが{欲|ほ}しいものの1{位|い}は{今年|ことし}も「おもちゃ」で、ぬいぐるみの{人気|にんき}が{上|あ}がっています。ただ、{買|か}うものを{決|き}めた{理由|りゆう}でいちばん{多|おお}かったのは「{子|こ}どもがどのくらい{欲|ほ}しがっているか」でした。AIは{便利|べんり}でも、{最後|さいご}は{子|こ}どもの{声|こえ}を{大切|たいせつ}にしたいようです。"
+      ],
+      "vocab": [
+        {
+          "word": "{利用|りよう}する",
+          "meaning": {
+            "fr": "utiliser",
+            "en": "to use"
+          }
+        },
+        {
+          "word": "{結果|けっか}",
+          "meaning": {
+            "fr": "résultat",
+            "en": "result"
+          }
+        },
+        {
+          "word": "{目的|もくてき}",
+          "meaning": {
+            "fr": "but, objectif",
+            "en": "purpose"
+          }
+        },
+        {
+          "word": "{情報|じょうほう}",
+          "meaning": {
+            "fr": "information",
+            "en": "information"
+          }
+        },
+        {
+          "word": "{相場|そうば}",
+          "meaning": {
+            "fr": "prix habituel, prix du marché",
+            "en": "market price"
+          }
+        },
+        {
+          "word": "{興味|きょうみ}",
+          "meaning": {
+            "fr": "intérêt",
+            "en": "interest"
+          }
+        },
+        {
+          "word": "{上回|うわまわ}る",
+          "meaning": {
+            "fr": "dépasser",
+            "en": "to exceed"
+          }
+        },
+        {
+          "word": "{便利|べんり}",
+          "meaning": {
+            "fr": "pratique",
+            "en": "convenient"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "AIを{何|なん}のために{使|つか}った{人|ひと}がいちばん{多|おお}かったですか。",
+          "choices": [
+            "プレゼントを{買|か}うため",
+            "{情報|じょうほう}を{集|あつ}めるため",
+            "{手紙|てがみ}を{書|か}くため"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La plupart l'ont utilisée pour se renseigner.",
+            "en": "Most used it to gather information."
+          }
+        },
+        {
+          "question": "{予算|よさん}について{正|ただ}しいのはどれですか。",
+          "choices": [
+            "3{年|ねん}{続|つづ}けて{去年|きょねん}より{高|たか}くなった",
+            "{去年|きょねん}より{安|やす}くなった",
+            "{去年|きょねん}と{同|おな}じだった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le budget augmente pour la 3e année de suite.",
+            "en": "The budget rose for the third year in a row."
+          }
+        },
+        {
+          "question": "{買|か}うものを{決|き}めた{理由|りゆう}でいちばん{多|おお}かったのは{何|なん}ですか。",
+          "choices": [
+            "AIのおすすめ",
+            "テレビの{特集|とくしゅう}",
+            "{子|こ}どもがどのくらい{欲|ほ}しがっているか"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le premier critère reste l'envie de l'enfant.",
+            "en": "The top reason is how much the child wants it."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "プレゼント{選|えら}びにもAI、{親|おや}の23.5%が{活用|かつよう}　バンダイ{調査|ちょうさ}",
+      "paragraphs": [
+        "{玩具|がんぐ}{大手|おおて}のバンダイが{発表|はっぴょう}したクリスマスに{関|かん}する{調査|ちょうさ}で、{今年|ことし}のプレゼント{選|えら}びにAIを{活用|かつよう}した{親|おや}が23.5%に{上|のぼ}り、およそ4{人|にん}に1{人|にん}に{達|たっ}したことがわかった。この{調査|ちょうさ}は1995{年|ねん}から{毎年|まいとし}{行|おこな}われており、{今回|こんかい}は3～12{歳|さい}の{子|こ}どもを{持|も}つ{親|おや}600{人|にん}がインターネットで{回答|かいとう}した。",
+        "AIの{名前|なまえ}を{一|ひと}つでも{知|し}っている{親|おや}は82.2%、{仕事|しごと}や{日常|にちじょう}でAIを{使|つか}ったことがある{親|おや}は65.0%だった。プレゼント{選|えら}びにAIを{利用|りよう}した{人|ひと}のうち89.4%が「{情報|じょうほう}{収集|しゅうしゅう}」を{目的|もくてき}に{挙|あ}げ、{具体的|ぐたいてき}には「プレゼントの{相場|そうば}・{価格帯|かかくたい}」や「{子|こ}どもが{好|す}きなもの」を{調|しら}べるという{回答|かいとう}が{上位|じょうい}を{占|し}めた。{購入|こうにゅう}の{決|き}め{手|て}として「AIで{調|しら}べた{情報|じょうほう}」を{挙|あ}げた{人|ひと}は7.3%で、テレビや{雑誌|ざっし}の{特集|とくしゅう}（7.5%）とほぼ{並|なら}んだ。",
+        "{一方|いっぽう}、{平均|へいきん}{予算|よさん}は{前年|ぜんねん}より747{円|えん}{増|ふ}えて9125{円|えん}となり、3{年|ねん}{連続|れんぞく}で{前年|ぜんねん}を{上回|うわまわ}った。{物価高|ぶっかだか}の{中|なか}でも{子|こ}どもの{希望|きぼう}をかなえたいという{親心|おやごころ}がうかがえる。AIの{利用|りよう}に{積極的|せっきょくてき}でない{理由|りゆう}としては「{子|こ}どもの{意見|いけん}を{聞|き}きながら{選|えら}びたいから」が{最|もっと}も{多|おお}く、{便利|べんり}な{道具|どうぐ}に{頼|たよ}りつつも、{最後|さいご}は{子|こ}どもの{気持|きも}ちを{重視|じゅうし}する{姿勢|しせい}が{浮|う}かび{上|あ}がった。"
+      ],
+      "vocab": [
+        {
+          "word": "{活用|かつよう}する",
+          "meaning": {
+            "fr": "mettre à profit, utiliser",
+            "en": "to make use of"
+          }
+        },
+        {
+          "word": "{達|たっ}する",
+          "meaning": {
+            "fr": "atteindre",
+            "en": "to reach"
+          }
+        },
+        {
+          "word": "{日常|にちじょう}",
+          "meaning": {
+            "fr": "vie quotidienne",
+            "en": "daily life"
+          }
+        },
+        {
+          "word": "{情報|じょうほう}{収集|しゅうしゅう}",
+          "meaning": {
+            "fr": "collecte d'informations",
+            "en": "information gathering"
+          }
+        },
+        {
+          "word": "{価格帯|かかくたい}",
+          "meaning": {
+            "fr": "gamme de prix",
+            "en": "price range"
+          }
+        },
+        {
+          "word": "{決|き}め{手|て}",
+          "meaning": {
+            "fr": "facteur décisif",
+            "en": "deciding factor"
+          }
+        },
+        {
+          "word": "{物価高|ぶっかだか}",
+          "meaning": {
+            "fr": "hausse des prix",
+            "en": "high prices"
+          }
+        },
+        {
+          "word": "{重視|じゅうし}する",
+          "meaning": {
+            "fr": "accorder de l'importance à",
+            "en": "to emphasize"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{仕事|しごと}や{日常|にちじょう}でAIを{使|つか}ったことがある{親|おや}の{割合|わりあい}は？",
+          "choices": [
+            "23.5%",
+            "65.0%",
+            "82.2%"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "65 % des parents ont déjà utilisé une IA ; 82,2 % en connaissent au moins une.",
+            "en": "65% have used AI; 82.2% know at least one by name."
+          }
+        },
+        {
+          "question": "「AIで{調|しら}べた{情報|じょうほう}」を{決|き}め{手|て}にした{人|ひと}の{割合|わりあい}は、どの{情報源|じょうほうげん}とほぼ{同|おな}じか。",
+          "choices": [
+            "テレビや{雑誌|ざっし}の{特集|とくしゅう}",
+            "{店頭|てんとう}で{商品|しょうひん}を{見|み}たこと",
+            "{子|こ}どもの{欲|ほ}しがる{度合|どあ}い"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "7,3 % pour l'IA contre 7,5 % pour la télé et les magazines.",
+            "en": "7.3% for AI versus 7.5% for TV and magazines."
+          }
+        },
+        {
+          "question": "AIの{利用|りよう}に{積極的|せっきょくてき}でない{理由|りゆう}で{最|もっと}も{多|おお}かったのは？",
+          "choices": [
+            "{使|つか}い{方|かた}が{難|むずか}しいから",
+            "{子|こ}どもの{意見|いけん}を{聞|き}きながら{選|えら}びたいから",
+            "{料金|りょうきん}が{高|たか}いから"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Beaucoup préfèrent choisir en écoutant l'avis de l'enfant.",
+            "en": "Many prefer to choose while listening to the child."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{聖夜|せいや}の{贈|おく}り{物|もの}選びにAI{浸透|しんとう}　{親|おや}の4{人|にん}に1{人|にん}が{活用|かつよう}",
+      "paragraphs": [
+        "{師走|しわす}を{迎|むか}え、{年末|ねんまつ}{商戦|しょうせん}が{本格化|ほんかくか}するなか、{子|こ}どもへのクリスマスプレゼント{選|えら}びにもAIが{浸透|しんとう}しつつある。{玩具|がんぐ}{大手|おおて}バンダイが{実施|じっし}した{調査|ちょうさ}によると、{今年|ことし}のプレゼント{選|えら}びにAIを{活用|かつよう}した{親|おや}は23.5%と、{約|やく}4{人|にん}に1{人|にん}に{上|のぼ}った。{同社|どうしゃ}は1995{年|ねん}から{毎年|まいとし}この{調査|ちょうさ}を{続|つづ}けており、{今回|こんかい}は3～12{歳|さい}の{子|こ}を{持|も}つ{親|おや}600{人|にん}を{対象|たいしょう}に、10{月|がつ}にインターネットで{実施|じっし}した。",
+        "AIの{用途|ようと}は「{情報|じょうほう}{収集|しゅうしゅう}」が89.4%と{大半|たいはん}を{占|し}め、プレゼントの{相場|そうば}や{価格帯|かかくたい}の{把握|はあく}（39.7%）、{子|こ}どもの{関心事|かんしんじ}の{下調|したしら}べ（38.3%）が{上位|じょうい}に{並|なら}んだ。{購入|こうにゅう}の{決|き}め{手|て}となった{情報源|じょうほうげん}として「AIサービス」を{挙|あ}げた{割合|わりあい}は7.3%で、テレビ・{雑誌|ざっし}の{特集|とくしゅう}（7.5%）やママ{友|とも}・パパ{友|とも}の{口|くち}コミ（6.8%）と{肩|かた}を{並|なら}べる{水準|すいじゅん}に{達|たっ}しており、AIが{新|あら}たな{情報源|じょうほうげん}として{定着|ていちゃく}しつつある{実態|じったい}が{浮|う}き{彫|ぼ}りになった。",
+        "{予算|よさん}の{平均|へいきん}は{前年比|ぜんねんひ}747{円|えん}{増|ぞう}の9125{円|えん}で、3{年|ねん}{連続|れんぞく}の{増加|ぞうか}となった。{子|こ}どもが{欲|ほ}しがるプレゼントの{首位|しゅい}は{例年|れいねん}{通|どお}り「おもちゃ」で、なかでもぬいぐるみの{人気|にんき}が{年々|ねんねん}{高|たか}まっているという。",
+        "もっとも、{購入|こうにゅう}の{決|き}め{手|て}の{首位|しゅい}は「{子|こ}どもの{欲|ほ}しがる{度合|どあ}い」（40.7%）で、AI{利用|りよう}に{消極的|しょうきょくてき}な{層|そう}の{理由|りゆう}も「{子|こ}どもの{意見|いけん}を{聞|き}きながら{選|えら}びたい」が{最多|さいた}だった。{利便性|りべんせい}の{高|たか}い{道具|どうぐ}を{取|と}り{入|い}れながらも、{最終的|さいしゅうてき}な{判断|はんだん}は{子|こ}ども{本人|ほんにん}の{声|こえ}に{委|ゆだ}ねる。そんな{親|おや}の{姿勢|しせい}がうかがえる{結果|けっか}と{言|い}えそうだ。"
+      ],
+      "vocab": [
+        {
+          "word": "{師走|しわす}",
+          "meaning": {
+            "fr": "décembre (mot traditionnel)",
+            "en": "December (traditional word)"
+          }
+        },
+        {
+          "word": "{年末|ねんまつ}{商戦|しょうせん}",
+          "meaning": {
+            "fr": "course aux achats de fin d'année",
+            "en": "year-end shopping season"
+          }
+        },
+        {
+          "word": "{浸透|しんとう}する",
+          "meaning": {
+            "fr": "se répandre, pénétrer",
+            "en": "to permeate, spread"
+          }
+        },
+        {
+          "word": "{把握|はあく}",
+          "meaning": {
+            "fr": "compréhension, prise en main",
+            "en": "grasp"
+          }
+        },
+        {
+          "word": "{肩|かた}を{並|なら}べる",
+          "meaning": {
+            "fr": "faire jeu égal avec",
+            "en": "to rank alongside"
+          }
+        },
+        {
+          "word": "{浮|う}き{彫|ぼ}りになる",
+          "meaning": {
+            "fr": "apparaître clairement",
+            "en": "to be brought into relief"
+          }
+        },
+        {
+          "word": "{消極的|しょうきょくてき}",
+          "meaning": {
+            "fr": "réticent, passif",
+            "en": "reluctant, passive"
+          }
+        },
+        {
+          "word": "{委|ゆだ}ねる",
+          "meaning": {
+            "fr": "confier, s'en remettre à",
+            "en": "to entrust"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{調査|ちょうさ}について{本文|ほんぶん}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "{今年|ことし}{初|はじ}めて{行|おこな}われた",
+            "1995{年|ねん}から{毎年|まいとし}{行|おこな}われている",
+            "{子|こ}ども600{人|にん}が{回答|かいとう}した"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Bandai mène cette enquête chaque année depuis 1995, auprès de 600 parents.",
+            "en": "Bandai has run this survey every year since 1995, with 600 parents."
+          }
+        },
+        {
+          "question": "AIの{用途|ようと}で{最|もっと}も{多|おお}かったものは{何|なに}か。",
+          "choices": [
+            "{商品|しょうひん}の{購入|こうにゅう}",
+            "{情報|じょうほう}{収集|しゅうしゅう}",
+            "{手紙|てがみ}の{作成|さくせい}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "89,4 % l'ont utilisée pour collecter des informations.",
+            "en": "89.4% used it to gather information."
+          }
+        },
+        {
+          "question": "{筆者|ひっしゃ}が{最後|さいご}に{述|の}べている{親|おや}の{姿勢|しせい}はどれか。",
+          "choices": [
+            "AIの{判断|はんだん}にすべて{任|まか}せる",
+            "{最終的|さいしゅうてき}な{判断|はんだん}は{子|こ}どもの{声|こえ}を{重視|じゅうし}する",
+            "AIはまったく{使|つか}わない"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les parents utilisent l'IA mais laissent le dernier mot à l'enfant.",
+            "en": "Parents use AI but leave the final say to the child."
+          }
+        }
+      ]
+    }
+  }
+}

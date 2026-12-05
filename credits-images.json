@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-05",
+      "file": "cover.webp",
+      "credit": "Photo : Trogain / CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Christmas_presents_and_a_tree.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Christmas_presents_and_a_tree.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Trogain",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-04",
       "file": "cover.webp",
       "credit": "Photo : Captain76 / Domaine public",
