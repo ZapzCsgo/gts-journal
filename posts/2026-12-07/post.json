@@ -1,0 +1,515 @@
+{
+  "date": "2026-12-07",
+  "newsDate": "2026-12-06",
+  "category": "culture",
+  "title": "Kyoto remonte 400 ans en arrière : 460 personnes défilent jusqu’au château de Nijō",
+  "summary": {
+    "fr": "Le 6 décembre, environ 460 personnes en costumes de l’époque d’Edo ont défilé dans Kyoto jusqu’au château de Nijō. Ce cortège commémorait la visite de l’empereur Go-Mizunoo il y a 400 ans.",
+    "en": "On December 6, about 460 people in Edo-period costumes paraded through Kyoto to Nijō Castle. The procession commemorated Emperor Go-Mizunoo’s visit 400 years ago."
+  },
+  "sources": [
+    {
+      "name": "News On Japan (d’après KTV NEWS), 7 décembre 2026",
+      "url": "https://newsonjapan.com/article/151645.php"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Vue du château de Nijō à Kyoto, avec ses bâtiments traditionnels et ses arbres.",
+      "caption": "Le château de Nijō, destination du cortège historique du 6 décembre (photo d’archive).",
+      "credit": "Photo : Guilhem Vellut / CC BY 2.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Nijo_Castle_@_Kyoto_(13405387005).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Nijo_Castle_%40_Kyoto_%2813405387005%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Guilhem Vellut from Annecy, France",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{京都|きょうと}で{大|おお}きなパレード",
+      "paragraphs": [
+        "きのう、{京都|きょうと}で{大|おお}きなパレードがありました。",
+        "たくさんの{人|ひと}が{古|ふる}い{服|ふく}を{着|き}ました。",
+        "{人|ひと}たちは{城|しろ}まで{歩|ある}きました。",
+        "みんなはパレードを{見|み}て、{楽|たの}しみました。"
+      ],
+      "vocab": [
+        {
+          "word": "{京都|きょうと}",
+          "meaning": {
+            "fr": "Kyoto",
+            "en": "Kyoto"
+          }
+        },
+        {
+          "word": "パレード",
+          "meaning": {
+            "fr": "défilé",
+            "en": "parade"
+          }
+        },
+        {
+          "word": "{人|ひと}",
+          "meaning": {
+            "fr": "personne",
+            "en": "person"
+          }
+        },
+        {
+          "word": "{服|ふく}",
+          "meaning": {
+            "fr": "vêtement",
+            "en": "clothing"
+          }
+        },
+        {
+          "word": "{城|しろ}",
+          "meaning": {
+            "fr": "château",
+            "en": "castle"
+          }
+        },
+        {
+          "word": "{歩|ある}く",
+          "meaning": {
+            "fr": "marcher",
+            "en": "to walk"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "どこでパレードがありましたか。",
+          "choices": [
+            "{京都|きょうと}",
+            "{東京|とうきょう}",
+            "{大阪|おおさか}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le défilé a eu lieu à Kyoto.",
+            "en": "The parade took place in Kyoto."
+          }
+        },
+        {
+          "question": "{人|ひと}たちは{何|なに}を{着|き}ましたか。",
+          "choices": [
+            "{新|あたら}しい{服|ふく}",
+            "{古|ふる}い{服|ふく}",
+            "{白|しろ}い{服|ふく}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ils portaient des vêtements anciens.",
+            "en": "They wore old-fashioned clothes."
+          }
+        },
+        {
+          "question": "{人|ひと}たちはどこまで{歩|ある}きましたか。",
+          "choices": [
+            "{山|やま}",
+            "{海|うみ}",
+            "{城|しろ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ils ont marché jusqu’au château.",
+            "en": "They walked to the castle."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{京都|きょうと}の{町|まち}を{歩|ある}いた{昔|むかし}の{人|ひと}たち",
+      "paragraphs": [
+        "12{月|がつ}6{日|にち}、{京都|きょうと}で{昔|むかし}の{人|ひと}の{服|ふく}を{着|き}たパレードがありました。",
+        "およそ460{人|にん}が{参加|さんか}しました。",
+        "みんなは{京都御所|きょうとごしょ}の{近|ちか}くから{二条城|にじょうじょう}まで、{歩|ある}きました。",
+        "このパレードは、400{年|ねん}{前|まえ}に{天皇|てんのう}が{城|しろ}へ{行|い}ったことを{思|おも}い{出|だ}すためのものです。",
+        "{見|み}に{来|き}た{人|ひと}たちは、きれいな{服|ふく}を{楽|たの}しみました。"
+      ],
+      "vocab": [
+        {
+          "word": "{昔|むかし}",
+          "meaning": {
+            "fr": "autrefois",
+            "en": "long ago"
+          }
+        },
+        {
+          "word": "{参加|さんか}する",
+          "meaning": {
+            "fr": "participer",
+            "en": "to participate"
+          }
+        },
+        {
+          "word": "{近|ちか}く",
+          "meaning": {
+            "fr": "près de",
+            "en": "near"
+          }
+        },
+        {
+          "word": "{城|しろ}",
+          "meaning": {
+            "fr": "château",
+            "en": "castle"
+          }
+        },
+        {
+          "word": "{天皇|てんのう}",
+          "meaning": {
+            "fr": "empereur",
+            "en": "emperor"
+          }
+        },
+        {
+          "word": "{思|おも}い{出|だ}す",
+          "meaning": {
+            "fr": "se rappeler",
+            "en": "to remember"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{何人|なんにん}ぐらいが{参加|さんか}しましたか。",
+          "choices": [
+            "46{人|にん}",
+            "およそ460{人|にん}",
+            "4000{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Environ 460 personnes ont participé.",
+            "en": "About 460 people took part."
+          }
+        },
+        {
+          "question": "パレードはどこまで{行|い}きましたか。",
+          "choices": [
+            "{二条城|にじょうじょう}",
+            "{海|うみ}",
+            "{東京|とうきょう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le cortège est allé jusqu’au château de Nijō.",
+            "en": "The procession went to Nijō Castle."
+          }
+        },
+        {
+          "question": "いつのことを{思|おも}い{出|だ}すパレードですか。",
+          "choices": [
+            "10{年|ねん}{前|まえ}",
+            "100{年|ねん}{前|まえ}",
+            "400{年|ねん}{前|まえ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "L’événement rappelle une visite d’il y a quatre siècles.",
+            "en": "The event recalls a visit four centuries ago."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "400{年|ねん}{前|まえ}の{行列|ぎょうれつ}が{京都|きょうと}に{帰|かえ}ってきた",
+      "paragraphs": [
+        "12{月|がつ}6{日|にち}、{京都|きょうと}の{町|まち}で、{江戸時代|えどじだい}の{衣装|いしょう}を{着|き}た{人|ひと}たちによる{行列|ぎょうれつ}が{行|おこな}われました。{参加者|さんかしゃ}はおよそ460{人|にん}。{京都御所|きょうとごしょ}の{近|ちか}くから{二条城|にじょうじょう}まで、{約|やく}3キロを{進|すす}みました。",
+        "この{催|もよお}しは、1626{年|ねん}に{後水尾天皇|ごみずのおてんのう}が{二条城|にじょうじょう}を{訪|おとず}れたことを{記念|きねん}したものです。{今年|ことし}はその{訪問|ほうもん}から400{年|ねん}。{沿道|えんどう}の{人々|ひとびと}は、{色鮮|いろあざ}やかな{衣装|いしょう}を{楽|たの}しみました。"
+      ],
+      "vocab": [
+        {
+          "word": "{行列|ぎょうれつ}",
+          "meaning": {
+            "fr": "cortège",
+            "en": "procession"
+          }
+        },
+        {
+          "word": "{衣装|いしょう}",
+          "meaning": {
+            "fr": "costume",
+            "en": "costume"
+          }
+        },
+        {
+          "word": "{参加者|さんかしゃ}",
+          "meaning": {
+            "fr": "participant",
+            "en": "participant"
+          }
+        },
+        {
+          "word": "{催|もよお}し",
+          "meaning": {
+            "fr": "événement",
+            "en": "event"
+          }
+        },
+        {
+          "word": "{記念|きねん}する",
+          "meaning": {
+            "fr": "commémorer",
+            "en": "to commemorate"
+          }
+        },
+        {
+          "word": "{沿道|えんどう}",
+          "meaning": {
+            "fr": "bord de la route",
+            "en": "roadside"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{行列|ぎょうれつ}はどのくらい{進|すす}みましたか。",
+          "choices": [
+            "{約|やく}3キロ",
+            "{約|やく}30キロ",
+            "{約|やく}300メートル"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le trajet faisait environ trois kilomètres.",
+            "en": "The route was about three kilometres long."
+          }
+        },
+        {
+          "question": "{何|なに}を{記念|きねん}しましたか。",
+          "choices": [
+            "{城|しろ}の{完成|かんせい}",
+            "{天皇|てんのう}の{二条城|にじょうじょう}{訪問|ほうもん}",
+            "{鉄道|てつどう}の{開通|かいつう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La procession commémorait la visite impériale de 1626.",
+            "en": "It commemorated the imperial visit of 1626."
+          }
+        },
+        {
+          "question": "{参加者|さんかしゃ}は{何人|なんにん}ほどでしたか。",
+          "choices": [
+            "{約|やく}40{人|にん}",
+            "{約|やく}4,600{人|にん}",
+            "{約|やく}460{人|にん}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Environ 460 personnes y ont participé.",
+            "en": "Approximately 460 people took part."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{二条城|にじょうじょう}への{行幸|ぎょうこう}、400{年|ねん}{後|ご}の{京都|きょうと}で{再現|さいげん}",
+      "paragraphs": [
+        "12{月|がつ}6{日|にち}、{江戸時代|えどじだい}の{宮廷|きゅうてい}や{武士|ぶし}の{装束|しょうぞく}をまとった{約|やく}460{人|にん}が、{京都|きょうと}の{町|まち}を{練|ね}り{歩|ある}いた。{京都御所|きょうとごしょ}の{近|ちか}くから{二条城|にじょうじょう}まで、およそ3キロにわたる{行列|ぎょうれつ}だ。",
+        "{行事|ぎょうじ}の{題材|だいざい}は、1626{年|ねん}に{後水尾天皇|ごみずのおてんのう}が{二条城|にじょうじょう}を{訪|おとず}れた「{寛永行幸|かんえいぎょうこう}」。{三代将軍|さんだいしょうぐん}の{徳川家光|とくがわいえみつ}が{天皇|てんのう}を{招|まね}いた{歴史|れきし}の{一幕|ひとまく}を、400{年|ねん}の{節目|ふしめ}に{再現|さいげん}した。",
+        "{沿道|えんどう}に{集|あつ}まった{人々|ひとびと}は、{華|はな}やかな{衣装|いしょう}や{当時|とうじ}の{雰囲気|ふんいき}に{見入|みい}った。{城|しろ}へ{向|む}かう{道|みち}そのものが、{歴史|れきし}を{学|まな}べる{舞台|ぶたい}になった。"
+      ],
+      "vocab": [
+        {
+          "word": "{行幸|ぎょうこう}",
+          "meaning": {
+            "fr": "déplacement de l’empereur",
+            "en": "imperial visit"
+          }
+        },
+        {
+          "word": "{装束|しょうぞく}",
+          "meaning": {
+            "fr": "tenue de cérémonie",
+            "en": "ceremonial attire"
+          }
+        },
+        {
+          "word": "{練|ね}り{歩|ある}く",
+          "meaning": {
+            "fr": "défiler",
+            "en": "to parade"
+          }
+        },
+        {
+          "word": "{題材|だいざい}",
+          "meaning": {
+            "fr": "sujet, matériau",
+            "en": "subject matter"
+          }
+        },
+        {
+          "word": "{節目|ふしめ}",
+          "meaning": {
+            "fr": "date charnière",
+            "en": "milestone"
+          }
+        },
+        {
+          "word": "{再現|さいげん}する",
+          "meaning": {
+            "fr": "reconstituer",
+            "en": "to reenact"
+          }
+        },
+        {
+          "word": "{沿道|えんどう}",
+          "meaning": {
+            "fr": "bord du parcours",
+            "en": "roadside"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{寛永行幸|かんえいぎょうこう}の{年|とし}は。",
+          "choices": [
+            "1626{年|ねん}",
+            "1726{年|ねん}",
+            "1826{年|ねん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La visite impériale a eu lieu en 1626.",
+            "en": "The imperial visit took place in 1626."
+          }
+        },
+        {
+          "question": "{天皇|てんのう}を{招|まね}いたのは。",
+          "choices": [
+            "{商人|しょうにん}",
+            "{徳川家光|とくがわいえみつ}",
+            "{明治天皇|めいじてんのう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C’est le troisième shogun Tokugawa Iemitsu.",
+            "en": "It was the third shogun, Tokugawa Iemitsu."
+          }
+        },
+        {
+          "question": "{行列|ぎょうれつ}の{終点|しゅうてん}は。",
+          "choices": [
+            "{京都駅|きょうとえき}",
+            "{清水寺|きよみずでら}",
+            "{二条城|にじょうじょう}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le cortège se terminait au château de Nijō.",
+            "en": "The procession ended at Nijō Castle."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{寛永行幸|かんえいぎょうこう}から400{年|ねん}、{古都|こと}に{蘇|よみがえ}る{絢爛|けんらん}の{行列|ぎょうれつ}",
+      "paragraphs": [
+        "{京都|きょうと}で12{月|がつ}6{日|にち}、{寛永行幸|かんえいぎょうこう}の400{年|ねん}を{記念|きねん}する{時代行列|じだいぎょうれつ}が{催|もよお}された。{宮廷|きゅうてい}の{従者|じゅうしゃ}や{武士|ぶし}などに{扮|ふん}した{約|やく}460{人|にん}が、{京都御所|きょうとごしょ}の{近|ちか}くから{二条城|にじょうじょう}まで{約|やく}3キロを{行進|こうしん}した。",
+        "{寛永行幸|かんえいぎょうこう}は1626{年|ねん}、{三代将軍|さんだいしょうぐん}の{徳川家光|とくがわいえみつ}が{後水尾天皇|ごみずのおてんのう}を{二条城|にじょうじょう}に{招|まね}いた{出来事|できごと}だ。{当時|とうじ}の{将軍家|しょうぐんけ}と{朝廷|ちょうてい}の{関係|かんけい}を{象徴|しょうちょう}する{行事|ぎょうじ}として{知|し}られる。",
+        "{衣装|いしょう}をまとった{参加者|さんかしゃ}が{都大路|みやこおおじ}を{進|すす}む{姿|すがた}に、{沿道|えんどう}の{観客|かんきゃく}は{見入|みい}った。{歴史上|れきしじょう}の{儀礼|ぎれい}を{現在|げんざい}の{街路|がいろ}に{重|かさ}ねることで、400{年|ねん}という{歳月|さいげつ}を{身近|みぢか}に{感|かん}じられる{一日|いちにち}となった。"
+      ],
+      "vocab": [
+        {
+          "word": "{寛永行幸|かんえいぎょうこう}",
+          "meaning": {
+            "fr": "visite impériale de l’ère Kan’ei",
+            "en": "Kan’ei imperial visit"
+          }
+        },
+        {
+          "word": "{絢爛|けんらん}",
+          "meaning": {
+            "fr": "splendeur éclatante",
+            "en": "splendour"
+          }
+        },
+        {
+          "word": "{扮|ふん}する",
+          "meaning": {
+            "fr": "se déguiser en",
+            "en": "to dress as"
+          }
+        },
+        {
+          "word": "{従者|じゅうしゃ}",
+          "meaning": {
+            "fr": "suivant",
+            "en": "attendant"
+          }
+        },
+        {
+          "word": "{朝廷|ちょうてい}",
+          "meaning": {
+            "fr": "cour impériale",
+            "en": "imperial court"
+          }
+        },
+        {
+          "word": "{象徴|しょうちょう}する",
+          "meaning": {
+            "fr": "symboliser",
+            "en": "to symbolise"
+          }
+        },
+        {
+          "word": "{儀礼|ぎれい}",
+          "meaning": {
+            "fr": "cérémonial",
+            "en": "ceremony"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{行列|ぎょうれつ}の{直接|ちょくせつ}の{目的|もくてき}は。",
+          "choices": [
+            "400{年|ねん}{前|まえ}の{行幸|ぎょうこう}の{記念|きねん}",
+            "{新|あたら}しい{城|しろ}の{開城|かいじょう}",
+            "{将軍|しょうぐん}の{就任|しゅうにん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La procession commémorait le 400e anniversaire de la visite impériale.",
+            "en": "The procession marked the 400th anniversary of the imperial visit."
+          }
+        },
+        {
+          "question": "{行列|ぎょうれつ}の{参加者|さんかしゃ}は{何|なに}を{表現|ひょうげん}したか。",
+          "choices": [
+            "{現代|げんだい}の{通勤風景|つうきんふうけい}",
+            "{宮廷|きゅうてい}の{従者|じゅうしゃ}や{武士|ぶし}など",
+            "{明治期|めいじき}の{学生|がくせい}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les costumes évoquaient notamment des suivants de cour et des guerriers.",
+            "en": "Costumes evoked court attendants and samurai, among others."
+          }
+        },
+        {
+          "question": "{徳川家光|とくがわいえみつ}は{誰|だれ}を{招|まね}いたか。",
+          "choices": [
+            "{豊臣秀吉|とよとみひでよし}",
+            "{明治天皇|めいじてんのう}",
+            "{後水尾天皇|ごみずのおてんのう}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Tokugawa Iemitsu a invité l’empereur Go-Mizunoo.",
+            "en": "Tokugawa Iemitsu invited Emperor Go-Mizunoo."
+          }
+        }
+      ]
+    }
+  }
+}
