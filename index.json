@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-08",
+      "title": "À Osaka, quatre loutres de mer font leur grand retour après neuf ans",
+      "category": "societe",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-07",
       "title": "Kyoto remonte 400 ans en arrière : 460 personnes défilent jusqu’au château de Nijō",
       "category": "culture",

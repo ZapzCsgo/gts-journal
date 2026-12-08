@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-08",
+      "file": "cover.webp",
+      "credit": "Photo : RndmCrs / CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sea_Otter_in_Alaska.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sea_Otter_in_Alaska.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "RndmCrs",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-07",
       "file": "cover.webp",
       "credit": "Photo : Guilhem Vellut / CC BY 2.0",

@@ -1,0 +1,139 @@
+{
+  "date": "2026-12-08",
+  "newsDate": "2026-12-07",
+  "category": "societe",
+  "title": "À Osaka, quatre loutres de mer font leur grand retour après neuf ans",
+  "summary": {
+    "fr": "Le 7 décembre, l'aquarium Kaiyukan d'Osaka a présenté quatre loutres de mer recueillies en Alaska. C'est la première fois depuis neuf ans que l'on peut y observer ces animaux.",
+    "en": "On December 7, Osaka's Kaiyukan aquarium presented four sea otters rescued in Alaska. Visitors can see sea otters there for the first time in nine years."
+  },
+  "sources": [
+    {"name": "Aquarium Kaiyukan, communiqué officiel du 25 novembre 2026", "url": "https://www.kaiyukan.com/press/261125_sea_otter.pdf"},
+    {"name": "Lmaga.jp, reportage du 7 décembre 2026", "url": "https://www.lmaga.jp/news/2026/12/1128169/"}
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Une loutre de mer flotte dans l'eau en Alaska, photographie d'illustration et non portrait des quatre animaux d'Osaka",
+      "caption": "Une loutre de mer en Alaska, d'où viennent les quatre nouvelles pensionnaires d'Osaka (photo d'illustration).",
+      "credit": "Photo : RndmCrs / CC0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Sea_Otter_in_Alaska.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Sea_Otter_in_Alaska.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "RndmCrs",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{大阪|おおさか}にラッコがいます！",
+      "paragraphs": [
+        "{大阪|おおさか}の{水族館|すいぞくかん}に、ラッコが{四|よん}{頭|とう}います。ラッコは{海|うみ}の{動物|どうぶつ}です。",
+        "{昨日|きのう}から、みんなはラッコを{見|み}ることができます。{九|きゅう}{年|ねん}ぶりです。ラッコはかわいいですね。"
+      ],
+      "vocab": [
+        {"word": "{大阪|おおさか}", "meaning": {"fr": "Osaka", "en": "Osaka"}},
+        {"word": "{水族館|すいぞくかん}", "meaning": {"fr": "aquarium", "en": "aquarium"}},
+        {"word": "ラッコ", "meaning": {"fr": "loutre de mer", "en": "sea otter"}},
+        {"word": "{四|よん}{頭|とう}", "meaning": {"fr": "quatre animaux (compteur)", "en": "four animals"}},
+        {"word": "{海|うみ}", "meaning": {"fr": "mer", "en": "sea"}},
+        {"word": "{見|み}る", "meaning": {"fr": "voir", "en": "to see"}}
+      ],
+      "quiz": [
+        {"question": "ラッコはどこにいますか。", "choices": ["{大阪|おおさか}の{水族館|すいぞくかん}", "{学校|がっこう}", "{山|やま}"], "answer": 0, "explain": {"fr": "Les loutres sont à l'aquarium d'Osaka.", "en": "The otters are at an aquarium in Osaka."}},
+        {"question": "ラッコは{何|なん}{頭|とう}いますか。", "choices": ["{一|いっ}{頭|とう}", "{四|よん}{頭|とう}", "{十|じゅっ}{頭|とう}"], "answer": 1, "explain": {"fr": "Il y en a quatre.", "en": "There are four."}},
+        {"question": "ラッコは{何|なに}の{動物|どうぶつ}ですか。", "choices": ["{海|うみ}", "{空|そら}", "{森|もり}"], "answer": 0, "explain": {"fr": "La loutre de mer vit dans la mer.", "en": "Sea otters live in the sea."}}
+      ]
+    },
+    "N4": {
+      "title": "{大阪|おおさか}の{水族館|すいぞくかん}にラッコが{戻|もど}りました",
+      "paragraphs": [
+        "12月7日、{大阪|おおさか}の{海遊館|かいゆうかん}で4頭のラッコを{見|み}られるようになりました。ここでラッコを{見|み}ることができるのは9年ぶりです。",
+        "4頭はアメリカのアラスカで{保護|ほご}されました。お{母|かあ}さんとはぐれた{子|こ}どものラッコでした。{水族館|すいぞくかん}は、ラッコが{元気|げんき}に{暮|く}らせるように{準備|じゅんび}しました。{見|み}に{行|い}きたいですね。"
+      ],
+      "vocab": [
+        {"word": "{海遊館|かいゆうかん}", "meaning": {"fr": "Kaiyukan, l'aquarium d'Osaka", "en": "Kaiyukan, Osaka aquarium"}},
+        {"word": "{戻|もど}る", "meaning": {"fr": "revenir", "en": "to return"}},
+        {"word": "{保護|ほご}する", "meaning": {"fr": "recueillir, protéger", "en": "to rescue, protect"}},
+        {"word": "はぐれる", "meaning": {"fr": "être séparé de son groupe", "en": "to get separated"}},
+        {"word": "{準備|じゅんび}する", "meaning": {"fr": "préparer", "en": "to prepare"}},
+        {"word": "{暮|く}らす", "meaning": {"fr": "vivre", "en": "to live"}}
+      ],
+      "quiz": [
+        {"question": "{海遊館|かいゆうかん}では{何年|なんねん}ぶりにラッコを{見|み}られますか。", "choices": ["3年", "9年", "19年"], "answer": 1, "explain": {"fr": "L'aquarium n'en avait pas montré depuis neuf ans.", "en": "The aquarium had not shown them for nine years."}},
+        {"question": "ラッコはどこで{保護|ほご}されましたか。", "choices": ["アラスカ", "{大阪|おおさか}", "{北海道|ほっかいどう}"], "answer": 0, "explain": {"fr": "Elles ont été recueillies en Alaska.", "en": "They were rescued in Alaska."}},
+        {"question": "{子|こ}どものラッコはだれとはぐれましたか。", "choices": ["{友達|ともだち}", "お{母|かあ}さん", "{先生|せんせい}"], "answer": 1, "explain": {"fr": "Les petits avaient été séparés de leur mère.", "en": "The pups had been separated from their mother."}}
+      ]
+    },
+    "N3": {
+      "title": "9年ぶり！{大阪|おおさか}の{海遊館|かいゆうかん}に4頭のラッコ",
+      "paragraphs": [
+        "12月7日、{大阪|おおさか}の{水族館|すいぞくかん}「{海遊館|かいゆうかん}」で、4頭のラッコの{展示|てんじ}が{始|はじ}まりました。2017年からラッコがいなかったこの{水族館|すいぞくかん}では、およそ9年ぶりの{公開|こうかい}です。4頭はアラスカで{親|おや}とはぐれ、{保護|ほご}されたラッコです。",
+        "ラッコたちはウーナ、ニピ、チャリィ、イマックと{名付|なづ}けられています。{海遊館|かいゆうかん}は{水槽|すいそう}を{整|ととの}え、{飼育員|しいくいん}がアラスカで{世話|せわ}の{方法|ほうほう}を{学|まな}びました。{訪|おとず}れた{人|ひと}は、ラッコを{通|とお}して{海|うみ}の{自然|しぜん}にも{興味|きょうみ}を{持|も}てそうです。"
+      ],
+      "vocab": [
+        {"word": "{展示|てんじ}", "meaning": {"fr": "présentation au public", "en": "exhibition"}},
+        {"word": "{公開|こうかい}", "meaning": {"fr": "ouverture au public", "en": "public showing"}},
+        {"word": "{保護|ほご}される", "meaning": {"fr": "être recueilli", "en": "to be rescued"}},
+        {"word": "{名付|なづ}ける", "meaning": {"fr": "donner un nom", "en": "to name"}},
+        {"word": "{水槽|すいそう}", "meaning": {"fr": "bassin d'aquarium", "en": "aquarium tank"}},
+        {"word": "{飼育員|しいくいん}", "meaning": {"fr": "soigneur animalier", "en": "animal keeper"}},
+        {"word": "{訪|おとず}れる", "meaning": {"fr": "visiter", "en": "to visit"}}
+      ],
+      "quiz": [
+        {"question": "{展示|てんじ}が{始|はじ}まったのはいつですか。", "choices": ["12月7日", "11月25日", "10月7日"], "answer": 0, "explain": {"fr": "La présentation a commencé le 7 décembre.", "en": "The display began on December 7."}},
+        {"question": "4頭はアラスカでどうなりましたか。", "choices": ["{野生|やせい}に{戻|もど}った", "{親|おや}とはぐれて{保護|ほご}された", "{生|う}まれたばかりではない"], "answer": 1, "explain": {"fr": "Séparées de leur mère, elles ont été recueillies.", "en": "Separated from their mothers, they were rescued."}},
+        {"question": "{飼育員|しいくいん}はどこで{世話|せわ}の{方法|ほうほう}を{学|まな}びましたか。", "choices": ["{東京|とうきょう}", "{京都|きょうと}", "アラスカ"], "answer": 2, "explain": {"fr": "Les soigneurs se sont formés en Alaska.", "en": "The keepers trained in Alaska."}}
+      ]
+    },
+    "N2": {
+      "title": "アラスカで{保護|ほご}されたラッコ4頭、{海遊館|かいゆうかん}で{公開|こうかい}",
+      "paragraphs": [
+        "{大阪市|おおさかし}の{海遊館|かいゆうかん}は12月7日、ラッコ4頭の{一般公開|いっぱんこうかい}を{始|はじ}めた。2017年10月に{展示|てんじ}を{終|お}えて以来、およそ9年ぶりにラッコが{戻|もど}ってきた。",
+        "4頭は、アラスカの{海岸|かいがん}で{母親|ははおや}とはぐれ、{現地|げんち}の{施設|しせつ}に{保護|ほご}された{個体|こたい}だ。{野生|やせい}に{戻|もど}るのが{難|むずか}しいと{判断|はんだん}されたため、{日本|にほん}での{受|う}け{入|い}れが{決|き}まった。",
+        "{海遊館|かいゆうかん}は{水槽|すいそう}を{改修|かいしゅう}し、{飼育員|しいくいん}をアラスカに{派遣|はけん}して{飼育方法|しいくほうほう}を{学|まな}んだ。{展示|てんじ}を{通|つう}じ、{海|うみ}の{環境保全|かんきょうほぜん}にも{関心|かんしん}を{持|も}ってほしいとしている。"
+      ],
+      "vocab": [
+        {"word": "{一般公開|いっぱんこうかい}", "meaning": {"fr": "ouverture au grand public", "en": "opening to the general public"}},
+        {"word": "{個体|こたい}", "meaning": {"fr": "individu (animal)", "en": "individual animal"}},
+        {"word": "{野生|やせい}", "meaning": {"fr": "état sauvage", "en": "the wild"}},
+        {"word": "{受|う}け{入|い}れ", "meaning": {"fr": "accueil", "en": "acceptance, admission"}},
+        {"word": "{改修|かいしゅう}", "meaning": {"fr": "rénovation", "en": "renovation"}},
+        {"word": "{派遣|はけん}", "meaning": {"fr": "envoi en mission", "en": "dispatch"}},
+        {"word": "{環境保全|かんきょうほぜん}", "meaning": {"fr": "protection de l'environnement", "en": "environmental conservation"}}
+      ],
+      "quiz": [
+        {"question": "{海遊館|かいゆうかん}で{以前|いぜん}のラッコの{展示|てんじ}が{終|お}わったのはいつですか。", "choices": ["2017年10月", "2025年5月", "2026年12月"], "answer": 0, "explain": {"fr": "L'ancienne présentation s'est achevée en octobre 2017.", "en": "The earlier display ended in October 2017."}},
+        {"question": "4頭が{日本|にほん}で{暮|く}らすことになった{理由|りゆう}は{何|なん}ですか。", "choices": ["{飼育員|しいくいん}が{足|た}りなかったから", "{野生|やせい}への{復帰|ふっき}が{難|むずか}しいから", "{大阪|おおさか}で{生|う}まれたから"], "answer": 1, "explain": {"fr": "Leur retour à la vie sauvage a été jugé difficile.", "en": "Their return to the wild was deemed unlikely."}},
+        {"question": "{海遊館|かいゆうかん}は{何|なに}を{改修|かいしゅう}しましたか。", "choices": ["{水槽|すいそう}", "{空港|くうこう}", "{鉄道|てつどう}"], "answer": 0, "explain": {"fr": "L'aquarium a rénové le bassin.", "en": "The aquarium renovated the tank."}}
+      ]
+    },
+    "N1": {
+      "title": "{保護|ほご}ラッコ4頭の{展示|てんじ}{再開|さいかい}、{海遊館|かいゆうかん}で9年ぶり",
+      "paragraphs": [
+        "{大阪市|おおさかし}の{海遊館|かいゆうかん}で12月7日、アラスカ{由来|ゆらい}のラッコ4頭が{一般公開|いっぱんこうかい}された。{同館|どうかん}での{展示|てんじ}は2017年10月{以来|いらい}、{約|やく}9年ぶりとなる。",
+        "4頭は2025年、アラスカの{海岸|かいがん}で{母親|ははおや}とはぐれた{状態|じょうたい}で{保護|ほご}された。{米国|べいこく}の{関係当局|かんけいとうきょく}が{野生復帰|やせいふっき}は{困難|こんなん}と{判断|はんだん}し、{海遊館|かいゆうかん}への{移送|いそう}が{認|みと}められた。",
+        "{受|う}け{入|い}れに{際|さい}し、{同館|どうかん}は{施設|しせつ}を{改修|かいしゅう}して{米国|べいこく}の{飼育基準|しいくきじゅん}を{満|み}たし、{飼育員|しいくいん}を{現地|げんち}に{派遣|はけん}した。{保護個体|ほごこたい}を{適切|てきせつ}に{飼育|しいく}する{体制|たいせい}を{整|ととの}えた{上|うえ}での{展示再開|てんじさいかい}だ。",
+        "{海遊館|かいゆうかん}は、この{展示|てんじ}を{海洋生態系|かいようせいたいけい}と{環境保全|かんきょうほぜん}への{理解|りかい}を{深|ふか}める{機会|きかい}と{位置付|いちづ}けている。ラッコはウニを{捕食|ほしょく}し、{海藻|かいそう}が{育|そだ}つ{環境|かんきょう}を{支|ささ}える{役割|やくわり}も{担|にな}う。"
+      ],
+      "vocab": [
+        {"word": "{由来|ゆらい}", "meaning": {"fr": "en provenance de", "en": "originating from"}},
+        {"word": "{野生復帰|やせいふっき}", "meaning": {"fr": "retour à l'état sauvage", "en": "return to the wild"}},
+        {"word": "{移送|いそう}", "meaning": {"fr": "transfert", "en": "transfer"}},
+        {"word": "{飼育基準|しいくきじゅん}", "meaning": {"fr": "normes de garde des animaux", "en": "animal care standards"}},
+        {"word": "{位置付|いちづ}ける", "meaning": {"fr": "considérer comme, situer", "en": "to position, regard as"}},
+        {"word": "{海洋生態系|かいようせいたいけい}", "meaning": {"fr": "écosystème marin", "en": "marine ecosystem"}},
+        {"word": "{捕食|ほしょく}", "meaning": {"fr": "prédation", "en": "predation"}},
+        {"word": "{担|にな}う", "meaning": {"fr": "assumer un rôle", "en": "to play a role"}}
+      ],
+      "quiz": [
+        {"question": "{展示再開|てんじさいかい}に{先立|さきだ}ち、{海遊館|かいゆうかん}が{満|み}たしたものは{何|なに}か。", "choices": ["{米国|べいこく}の{飼育基準|しいくきじゅん}", "{漁獲量|ぎょかくりょう}の{目標|もくひょう}", "{入場者数|にゅうじょうしゃすう}の{基準|きじゅん}"], "answer": 0, "explain": {"fr": "L'établissement a satisfait aux normes américaines de garde des animaux.", "en": "The facility met U.S. animal care standards."}},
+        {"question": "4頭の{野生復帰|やせいふっき}について、{当局|とうきょく}はどう{判断|はんだん}したか。", "choices": ["すぐに{可能|かのう}", "{困難|こんなん}", "{既|すで}に{完了|かんりょう}"], "answer": 1, "explain": {"fr": "Les autorités ont jugé leur retour à l'état sauvage difficile.", "en": "The authorities judged a return to the wild unlikely."}},
+        {"question": "{本文|ほんぶん}に{挙|あ}げられたラッコの{生態的|せいたいてき}な{役割|やくわり}は{何|なに}か。", "choices": ["ウニを{捕食|ほしょく}し{海藻|かいそう}の{成長|せいちょう}を{支|ささ}える", "{海藻|かいそう}を{全|すべ}て{食|た}べる", "{魚|さかな}を{陸|りく}に{運|はこ}ぶ"], "answer": 0, "explain": {"fr": "En mangeant les oursins, les loutres contribuent à préserver les forêts de kelp.", "en": "By eating sea urchins, otters help kelp forests thrive."}}
+      ]
+    }
+  }
+}
