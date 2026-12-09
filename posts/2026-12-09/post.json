@@ -1,0 +1,562 @@
+{
+  "date": "2026-12-09",
+  "newsDate": "2026-12-08",
+  "category": "meteo",
+  "title": "21,9 °C à Tokyo en décembre : un coup de chaud jamais vu depuis 1890 !",
+  "summary": {
+    "fr": "Le 8 décembre, il a fait 21,9 °C à Tokyo et jusqu'à 27,7 °C à Shingū, avec des records de décembre battus dans 99 stations. Jamais Tokyo n'avait connu trois jours à 20 °C ou plus en décembre depuis 1890, mais le froid revient dès le lendemain.",
+    "en": "On December 8, Tokyo hit 21.9 °C and Shingu reached 27.7 °C, with December records broken at 99 stations. Central Tokyo had three December days of 20 °C or more for the first time since 1890, but colder air returns the next day."
+  },
+  "sources": [
+    {
+      "name": "NHK WORLD-JAPAN, 8 décembre 2026",
+      "url": "https://www3.nhk.or.jp/nhkworld/news/20261208de88622/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Une allée bordée de grands ginkgos aux feuilles jaune doré à Jingu Gaien, à Tokyo",
+      "caption": "L'allée des ginkgos de Jingu Gaien, à Tokyo : le 8 décembre, on s'y serait cru début octobre (photo d'illustration).",
+      "credit": "Photo : Kakidai / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Jingu_Gaien_Ginkgo_Street_in_Autumn_4.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Jingu_Gaien_Ginkgo_Street_in_Autumn_4.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Kakidai",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "12{月|がつ}の{東京|とうきょう}、とてもあたたかいです！",
+      "paragraphs": [
+        "12{月|がつ}8{日|ようか}、{東京|とうきょう}は21.9{度|ど}でした。とてもあたたかかったです。",
+        "12{月|がつ}に20{度|ど}より{高|たか}い{日|ひ}は、これで3{回|かい}{目|め}です。1890{年|ねん}から、はじめてです。",
+        "9{日|ここのか}は13{度|ど}ぐらいで、{寒|さむ}くなります。"
+      ],
+      "vocab": [
+        {
+          "word": "12{月|がつ}",
+          "meaning": {
+            "fr": "décembre",
+            "en": "December"
+          }
+        },
+        {
+          "word": "{東京|とうきょう}",
+          "meaning": {
+            "fr": "Tokyo",
+            "en": "Tokyo"
+          }
+        },
+        {
+          "word": "{度|ど}",
+          "meaning": {
+            "fr": "degré (température)",
+            "en": "degree"
+          }
+        },
+        {
+          "word": "あたたかい",
+          "meaning": {
+            "fr": "doux, tiède",
+            "en": "warm"
+          }
+        },
+        {
+          "word": "{高|たか}い",
+          "meaning": {
+            "fr": "haut, élevé",
+            "en": "high"
+          }
+        },
+        {
+          "word": "{寒|さむ}い",
+          "meaning": {
+            "fr": "froid (temps)",
+            "en": "cold"
+          }
+        },
+        {
+          "word": "はじめて",
+          "meaning": {
+            "fr": "pour la première fois",
+            "en": "for the first time"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "12{月|がつ}8{日|ようか}、{東京|とうきょう}は{何|なん}{度|ど}でしたか。",
+          "choices": [
+            "13{度|ど}",
+            "21.9{度|ど}",
+            "27.7{度|ど}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il a fait 21,9 °C à Tokyo le 8 décembre.",
+            "en": "It was 21.9 °C in Tokyo on December 8."
+          }
+        },
+        {
+          "question": "12{月|がつ}8{日|ようか}の{東京|とうきょう}はどうでしたか。",
+          "choices": [
+            "とてもあたたかかったです",
+            "とても{寒|さむ}かったです",
+            "{雪|ゆき}でした"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Il faisait très doux.",
+            "en": "It was very warm."
+          }
+        },
+        {
+          "question": "9{日|ここのか}はどうなりますか。",
+          "choices": [
+            "もっと{暑|あつ}くなります",
+            "{寒|さむ}くなります",
+            "{雨|あめ}になります"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le 9, il fera environ 13 °C : ça se rafraîchit.",
+            "en": "On the 9th it will be about 13 °C, so colder."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "12{月|がつ}なのに{夏|なつ}みたい？{日本|にほん}でとても{暖|あたた}かい{日|ひ}",
+      "paragraphs": [
+        "12{月|がつ}8{日|ようか}、{日本|にほん}の{多|おお}くの{場所|ばしょ}で、とても{暖|あたた}かくなりました。{東京|とうきょう}の{気温|きおん}は21.9{度|ど}まで{上|あ}がりました。",
+        "{和歌山県|わかやまけん}の{新宮市|しんぐうし}では27.7{度|ど}で、{夏|なつ}のような{天気|てんき}でした。{東京|とうきょう}で12{月|がつ}に20{度|ど}{以上|いじょう}の{日|ひ}が3{回|かい}あったのは、1890{年|ねん}からはじめてのことだそうです。",
+        "でも、9{日|ここのか}は{北|きた}から{冷|つめ}たい{風|かぜ}が{吹|ふ}いて、{東京|とうきょう}は13{度|ど}ぐらいになりそうです。{風邪|かぜ}をひかないように{気|き}をつけましょう。"
+      ],
+      "vocab": [
+        {
+          "word": "{気温|きおん}",
+          "meaning": {
+            "fr": "température (de l'air)",
+            "en": "air temperature"
+          }
+        },
+        {
+          "word": "{暖|あたた}かい",
+          "meaning": {
+            "fr": "doux, chaud (temps)",
+            "en": "warm"
+          }
+        },
+        {
+          "word": "{場所|ばしょ}",
+          "meaning": {
+            "fr": "endroit",
+            "en": "place"
+          }
+        },
+        {
+          "word": "{天気|てんき}",
+          "meaning": {
+            "fr": "temps (météo)",
+            "en": "weather"
+          }
+        },
+        {
+          "word": "{冷|つめ}たい",
+          "meaning": {
+            "fr": "froid (au toucher, vent)",
+            "en": "cold"
+          }
+        },
+        {
+          "word": "{風|かぜ}",
+          "meaning": {
+            "fr": "vent",
+            "en": "wind"
+          }
+        },
+        {
+          "word": "{吹|ふ}く",
+          "meaning": {
+            "fr": "souffler",
+            "en": "to blow"
+          }
+        },
+        {
+          "word": "{気|き}をつける",
+          "meaning": {
+            "fr": "faire attention",
+            "en": "to be careful"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{新宮市|しんぐうし}の{気温|きおん}は{何|なん}{度|ど}でしたか。",
+          "choices": [
+            "21.9{度|ど}",
+            "26.7{度|ど}",
+            "27.7{度|ど}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Shingū a atteint 27,7 °C, comme en été.",
+            "en": "Shingu reached 27.7 °C, like summer."
+          }
+        },
+        {
+          "question": "9{日|ここのか}に{東京|とうきょう}が{寒|さむ}くなるのはどうしてですか。",
+          "choices": [
+            "{北|きた}から{冷|つめ}たい{風|かぜ}が{吹|ふ}くから",
+            "{雨|あめ}がたくさん{降|ふ}るから",
+            "{雪|ゆき}が{降|ふ}るから"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un vent froid arrive du nord.",
+            "en": "A cold wind blows from the north."
+          }
+        },
+        {
+          "question": "{東京|とうきょう}で12{月|がつ}に20{度|ど}{以上|いじょう}の{日|ひ}が3{回|かい}あったのは、{何年|なんねん}からはじめてですか。",
+          "choices": [
+            "1890{年|ねん}",
+            "1990{年|ねん}",
+            "2016{年|ねん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est une première depuis 1890.",
+            "en": "It is the first time since 1890."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "12{月|がつ}に{記録的|きろくてき}な{暖|あたた}かさ　{東京|とうきょう}で21.9{度|ど}",
+      "paragraphs": [
+        "12{月|がつ}8{日|ようか}、{日本|にほん}の{各地|かくち}で12{月|がつ}とは{思|おも}えないほど{気温|きおん}が{上|あ}がりました。{東京|とうきょう}の{都心|としん}では{最高気温|さいこうきおん}が21.9{度|ど}になり、{今月|こんげつ}20{度|ど}{以上|いじょう}になったのは{三日目|みっかめ}です。{気象庁|きしょうちょう}によると、12{月|がつ}にこうした{日|ひ}が{三日|みっか}あったのは1890{年|ねん}{以来|いらい}だということです。{和歌山県|わかやまけん}{新宮市|しんぐうし}では27.7{度|ど}、{高知市|こうちし}では26.7{度|ど}を{記録|きろく}し、{全国|ぜんこく}99か{所|しょ}で12{月|がつ}の{最高記録|さいこうきろく}が{出|で}ました。",
+        "{南|みなみ}の{高気圧|こうきあつ}のほうから、{暖|あたた}かくて{湿|しめ}った{空気|くうき}が{流|なが}れ{込|こ}んだことが{原因|げんいん}です。{大阪|おおさか}や{名古屋|なごや}、{福岡|ふくおか}は、{普通|ふつう}なら9{月|がつ}{中旬|ちゅうじゅん}から10{月|がつ}{下旬|げじゅん}ごろの{気温|きおん}でした。ただし9{日|ここのか}は{北風|きたかぜ}が{吹|ふ}いて{気温|きおん}が5〜9{度|ど}{下|さ}がり、{東京|とうきょう}は13{度|ど}の{予想|よそう}です。{服装|ふくそう}に{気|き}をつけましょう。"
+      ],
+      "vocab": [
+        {
+          "word": "{記録|きろく}",
+          "meaning": {
+            "fr": "record",
+            "en": "record"
+          }
+        },
+        {
+          "word": "{各地|かくち}",
+          "meaning": {
+            "fr": "un peu partout, diverses régions",
+            "en": "various places"
+          }
+        },
+        {
+          "word": "{最高気温|さいこうきおん}",
+          "meaning": {
+            "fr": "température maximale",
+            "en": "daily high temperature"
+          }
+        },
+        {
+          "word": "{気象庁|きしょうちょう}",
+          "meaning": {
+            "fr": "Agence météorologique du Japon",
+            "en": "Japan Meteorological Agency"
+          }
+        },
+        {
+          "word": "{湿|しめ}った",
+          "meaning": {
+            "fr": "humide",
+            "en": "humid, moist"
+          }
+        },
+        {
+          "word": "{原因|げんいん}",
+          "meaning": {
+            "fr": "cause",
+            "en": "cause"
+          }
+        },
+        {
+          "word": "{予想|よそう}",
+          "meaning": {
+            "fr": "prévision",
+            "en": "forecast"
+          }
+        },
+        {
+          "word": "{服装|ふくそう}",
+          "meaning": {
+            "fr": "tenue, vêtements",
+            "en": "clothing"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "12{月|がつ}8{日|ようか}、{全国|ぜんこく}{何|なん}か{所|しょ}で12{月|がつ}の{最高記録|さいこうきろく}が{出|で}ましたか。",
+          "choices": [
+            "27か{所|しょ}",
+            "99か{所|しょ}",
+            "1890か{所|しょ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "99 points de mesure ont battu leur record de décembre.",
+            "en": "99 observation points set December records."
+          }
+        },
+        {
+          "question": "{暖|あたた}かくなった{原因|げんいん}は{何|なん}ですか。",
+          "choices": [
+            "{北|きた}からの{冷|つめ}たい{風|かぜ}",
+            "{南|みなみ}の{高気圧|こうきあつ}のほうからの{暖|あたた}かくて{湿|しめ}った{空気|くうき}",
+            "{海|うみ}の{水|みず}が{冷|つめ}たくなったこと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "De l'air chaud et humide est arrivé depuis l'anticyclone du sud.",
+            "en": "Warm, moist air flowed in from the high pressure to the south."
+          }
+        },
+        {
+          "question": "{大阪|おおさか}や{名古屋|なごや}の{気温|きおん}は、{普通|ふつう}ならいつごろの{気温|きおん}でしたか。",
+          "choices": [
+            "7{月|がつ}ごろ",
+            "9{月|がつ}{中旬|ちゅうじゅん}から10{月|がつ}{下旬|げじゅん}ごろ",
+            "1{月|がつ}ごろ"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Des températures de mi-septembre à fin octobre.",
+            "en": "Temperatures usually seen from mid-September to late October."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{師走|しわす}なのに{季節外|きせつはず}れの{陽気|ようき}　{都心|としん}で20{度|ど}{以上|いじょう}、{今月|こんげつ}{早|はや}くも{三日目|みっかめ}",
+      "paragraphs": [
+        "8{日|ようか}は{西日本|にしにほん}の{太平洋側|たいへいようがわ}を{中心|ちゅうしん}に{気温|きおん}が{大幅|おおはば}に{上昇|じょうしょう}し、{全国|ぜんこく}99の{観測地点|かんそくちてん}で12{月|がつ}としての{最高気温|さいこうきおん}を{更新|こうしん}した。{和歌山県|わかやまけん}{新宮市|しんぐうし}で27.7{度|ど}、{高知市|こうちし}で26.7{度|ど}、{三重県|みえけん}{熊野市|くまのし}で26.5{度|ど}を{観測|かんそく}するなど、{初夏|しょか}を{思|おも}わせる{暑|あつ}さとなった。",
+        "{東京|とうきょう}{都心|としん}でも{最高気温|さいこうきおん}が21.9{度|ど}に{達|たっ}し、{今月|こんげつ}20{度|ど}{以上|いじょう}となるのは{早|はや}くも{三日目|みっかめ}だ。{気象庁|きしょうちょう}によると、12{月|がつ}に{都心|としん}で20{度|ど}{以上|いじょう}の{日|ひ}が{三日|みっか}あったのは1890{年|ねん}{以来|いらい}のことだという。{南|みなみ}の{高気圧|こうきあつ}やその{周辺|しゅうへん}から、{本州|ほんしゅう}{南岸|なんがん}の{前線|ぜんせん}に{向|む}かって{暖|あたた}かく{湿|しめ}った{空気|くうき}が{流|なが}れ{込|こ}んだことが{影響|えいきょう}した。",
+        "{一方|いっぽう}、9{日|ここのか}は{大陸|たいりく}の{高気圧|こうきあつ}の{影響|えいきょう}が{強|つよ}まり、{北|きた}よりの{風|かぜ}が{吹|ふ}くため、{最高気温|さいこうきおん}は{前日|ぜんじつ}より5〜9{度|ど}{低|ひく}くなる{見込|みこ}みだ。{都心|としん}は13{度|ど}、{仙台市|せんだいし}は10{度|ど}と{予想|よそう}されており、{寒暖差|かんだんさ}による{体調|たいちょう}の{変化|へんか}に{注意|ちゅうい}が{必要|ひつよう}だ。"
+      ],
+      "vocab": [
+        {
+          "word": "{季節外|きせつはず}れ",
+          "meaning": {
+            "fr": "hors saison, inhabituel pour la saison",
+            "en": "unseasonable"
+          }
+        },
+        {
+          "word": "{観測地点|かんそくちてん}",
+          "meaning": {
+            "fr": "point de mesure (station météo)",
+            "en": "observation point"
+          }
+        },
+        {
+          "word": "{更新|こうしん}する",
+          "meaning": {
+            "fr": "battre (un record), mettre à jour",
+            "en": "to break (a record), to update"
+          }
+        },
+        {
+          "word": "{上昇|じょうしょう}する",
+          "meaning": {
+            "fr": "monter, augmenter",
+            "en": "to rise"
+          }
+        },
+        {
+          "word": "{達|たっ}する",
+          "meaning": {
+            "fr": "atteindre",
+            "en": "to reach"
+          }
+        },
+        {
+          "word": "{影響|えいきょう}",
+          "meaning": {
+            "fr": "influence, effet",
+            "en": "influence"
+          }
+        },
+        {
+          "word": "{見込|みこ}み",
+          "meaning": {
+            "fr": "prévision, perspective",
+            "en": "expectation, outlook"
+          }
+        },
+        {
+          "word": "{寒暖差|かんだんさ}",
+          "meaning": {
+            "fr": "écart de température",
+            "en": "temperature swing"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "8{日|ようか}に12{月|がつ}としての{最高気温|さいこうきおん}を{更新|こうしん}したのは{何|なん}{地点|ちてん}か。",
+          "choices": [
+            "26{地点|ちてん}",
+            "99{地点|ちてん}",
+            "136{地点|ちてん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "99 points de mesure ont battu leur record de décembre.",
+            "en": "99 observation points broke their December record."
+          }
+        },
+        {
+          "question": "{熊野市|くまのし}の{最高気温|さいこうきおん}は{何|なん}{度|ど}だったか。",
+          "choices": [
+            "21.9{度|ど}",
+            "26.5{度|ど}",
+            "27.7{度|ど}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Kumano a relevé 26,5 °C.",
+            "en": "Kumano recorded 26.5 °C."
+          }
+        },
+        {
+          "question": "9{日|ここのか}に{気温|きおん}が{下|さ}がる{理由|りゆう}として{正|ただ}しいものはどれか。",
+          "choices": [
+            "{大陸|たいりく}の{高気圧|こうきあつ}の{影響|えいきょう}が{強|つよ}まり、{北|きた}よりの{風|かぜ}が{吹|ふ}くため",
+            "{南|みなみ}の{高気圧|こうきあつ}から{暖|あたた}かい{空気|くうき}が{流|なが}れ{込|こ}むため",
+            "{前線|ぜんせん}が{北|きた}に{移動|いどう}するため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "L'anticyclone continental se renforce et le vent tourne au nord.",
+            "en": "The continental high strengthens and northerly winds blow."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{師走|しわす}の{記録的高温|きろくてきこうおん}　99{地点|ちてん}で12{月|がつ}の{最高気温|さいこうきおん}を{更新|こうしん}",
+      "paragraphs": [
+        "{列島|れっとう}は8{日|ようか}、{西日本|にしにほん}の{太平洋側|たいへいようがわ}を{中心|ちゅうしん}に{季節外|きせつはず}れの{高温|こうおん}に{見舞|みま}われた。{気象庁|きしょうちょう}によると、{和歌山県|わかやまけん}{新宮市|しんぐうし}で27.7{度|ど}、{高知市|こうちし}で26.7{度|ど}、{三重県|みえけん}{熊野市|くまのし}で26.5{度|ど}、{宮崎県|みやざきけん}{延岡市|のべおかし}で26.4{度|ど}の{最高気温|さいこうきおん}を{観測|かんそく}。{全国|ぜんこく}99{地点|ちてん}で12{月|がつ}としての{観測史上最高|かんそくしじょうさいこう}を{更新|こうしん}した。",
+        "{東京|とうきょう}{都心|としん}でも{最高気温|さいこうきおん}が21.9{度|ど}まで{上昇|じょうしょう}し、{今月|こんげつ}20{度|ど}{以上|いじょう}を{記録|きろく}するのは{三日目|みっかめ}となった。12{月|がつ}に{都心|としん}で20{度|ど}{以上|いじょう}の{日|ひ}が{三日|みっか}を{数|かぞ}えるのは、1890{年|ねん}{以来|いらい}136{年|ねん}ぶりだ。{福岡|ふくおか}、{名古屋|なごや}、{大阪|おおさか}の{各市|かくし}も、{平年|へいねん}であれば9{月|がつ}{中旬|ちゅうじゅん}から10{月|がつ}{下旬|げじゅん}に{相当|そうとう}する{気温|きおん}となった。",
+        "{同庁|どうちょう}は、{南|みなみ}の{高気圧|こうきあつ}やその{周辺|しゅうへん}から、{本州|ほんしゅう}{南岸|なんがん}に{停滞|ていたい}する{前線|ぜんせん}に{向|む}けて{暖|あたた}かく{湿|しめ}った{空気|くうき}が{流|なが}れ{込|こ}んだことが{要因|よういん}だとしている。",
+        "もっとも、{高温|こうおん}は{長|なが}くは{続|つづ}かない{見通|みとお}しだ。9{日|ここのか}は{大陸|たいりく}の{高気圧|こうきあつ}の{張|は}り{出|だ}しが{強|つよ}まって{北|きた}よりの{風|かぜ}が{吹|ふ}き、{最高気温|さいこうきおん}は{前日|ぜんじつ}を5〜9{度|ど}{下回|したまわ}る{予想|よそう}。{都心|としん}は13{度|ど}、{仙台市|せんだいし}は10{度|ど}にとどまる{見込|みこ}みで、{急激|きゅうげき}な{寒暖差|かんだんさ}の{中|なか}での{体調管理|たいちょうかんり}が{求|もと}められそうだ。"
+      ],
+      "vocab": [
+        {
+          "word": "{見舞|みま}われる",
+          "meaning": {
+            "fr": "être frappé par (un phénomène)",
+            "en": "to be hit by"
+          }
+        },
+        {
+          "word": "{観測史上|かんそくしじょう}",
+          "meaning": {
+            "fr": "depuis le début des relevés",
+            "en": "in recorded history"
+          }
+        },
+        {
+          "word": "{平年|へいねん}",
+          "meaning": {
+            "fr": "normale saisonnière",
+            "en": "normal year (average)"
+          }
+        },
+        {
+          "word": "{相当|そうとう}する",
+          "meaning": {
+            "fr": "correspondre à",
+            "en": "to correspond to"
+          }
+        },
+        {
+          "word": "{要因|よういん}",
+          "meaning": {
+            "fr": "facteur, cause",
+            "en": "factor"
+          }
+        },
+        {
+          "word": "{停滞|ていたい}する",
+          "meaning": {
+            "fr": "stagner, rester en place",
+            "en": "to stall"
+          }
+        },
+        {
+          "word": "{張|は}り{出|だ}し",
+          "meaning": {
+            "fr": "extension (d'un anticyclone)",
+            "en": "extension (of a high)"
+          }
+        },
+        {
+          "word": "{下回|したまわ}る",
+          "meaning": {
+            "fr": "être inférieur à",
+            "en": "to fall below"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{記事|きじ}によると、{今回|こんかい}の{高温|こうおん}の{要因|よういん}として{挙|あ}げられているのはどれか。",
+          "choices": [
+            "{大陸|たいりく}の{高気圧|こうきあつ}の{張|は}り{出|だ}し",
+            "{南|みなみ}の{高気圧|こうきあつ}などから{前線|ぜんせん}に{向|む}けて{流|なが}れ{込|こ}んだ{暖|あたた}かく{湿|しめ}った{空気|くうき}",
+            "{都市部|としぶ}のヒートアイランド{現象|げんしょう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'Agence cite l'air chaud et humide venu du sud vers le front.",
+            "en": "The agency cites warm, moist air flowing from the south toward the front."
+          }
+        },
+        {
+          "question": "{延岡市|のべおかし}で{観測|かんそく}された{最高気温|さいこうきおん}はどれか。",
+          "choices": [
+            "26.4{度|ど}",
+            "26.7{度|ど}",
+            "27.7{度|ど}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Nobeoka a relevé 26,4 °C.",
+            "en": "Nobeoka recorded 26.4 °C."
+          }
+        },
+        {
+          "question": "「136{年|ねん}ぶり」とは{何|なに}を{指|さ}しているか。",
+          "choices": [
+            "{全国|ぜんこく}99{地点|ちてん}で{記録|きろく}が{更新|こうしん}されたこと",
+            "12{月|がつ}に{都心|としん}で20{度|ど}{以上|いじょう}の{日|ひ}が{三日|みっか}あったこと",
+            "{新宮市|しんぐうし}で27.7{度|ど}を{観測|かんそく}したこと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Trois jours à 20 °C ou plus en décembre à Tokyo : du jamais-vu depuis 1890.",
+            "en": "Three days of 20 °C or more in central Tokyo in December: first since 1890."
+          }
+        }
+      ]
+    }
+  }
+}

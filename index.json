@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-09",
+      "title": "21,9 °C à Tokyo en décembre : un coup de chaud jamais vu depuis 1890 !",
+      "category": "meteo",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-08",
       "title": "À Osaka, quatre loutres de mer font leur grand retour après neuf ans",
       "category": "societe",
