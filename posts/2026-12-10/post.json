@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-10",
+  "newsDate": "2026-12-09",
+  "category": "insolite",
+  "title": "76 ans et toute propre : la tortue Hamataro a droit au grand ménage de fin d'année !",
+  "summary": {
+    "fr": "Au musée des tortues marines de Minami, dans la préfecture de Tokushima, le personnel a lavé la carapace et les pattes des tortues pour bien commencer la nouvelle année. La star du jour : Hamataro, une tortue caouanne de 76 ans à la carapace de 90 cm, sans doute la plus âgée du monde parmi celles dont on connaît l'âge !",
+    "en": "At the sea turtle museum in Minami, Tokushima Prefecture, staff washed the turtles' shells and flippers to welcome the new year. The star was Hamataro, a 76-year-old loggerhead with a 90 cm shell, believed to be the oldest loggerhead of known age in the world."
+  },
+  "sources": [
+    {
+      "name": "NHK News Web Easy, 9 décembre 2026",
+      "url": "https://www3.nhk.or.jp/news/easy/20261209de88909/20261209de88909.html"
+    },
+    {
+      "name": "Musée des tortues marines Caretta de Hiwasa (site officiel)",
+      "url": "https://caretta.town.minami.lg.jp/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Le bâtiment du musée des tortues marines Caretta, à Hiwasa, dans la ville de Minami (préfecture de Tokushima)",
+      "caption": "Le musée Caretta de Hiwasa, où vit Hamataro, la tortue caouanne de 76 ans.",
+      "credit": "Photo : Totti / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Hiwasa_Chelonian_Museum_Caretta_2025.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Hiwasa_Chelonian_Museum_Caretta_2025.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Totti",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "カメのせなかを{洗|あら}いました！",
+      "paragraphs": [
+        "{徳島県|とくしまけん}に、ウミガメの{博物館|はくぶつかん}があります。",
+        "12{月|がつ}7{日|なのか}、{博物館|はくぶつかん}の{人|ひと}たちは、カメのせなかと{足|あし}を{洗|あら}いました。",
+        "「{浜太郎|はまたろう}」は76{歳|さい}の{大|おお}きいカメです。せなかは90センチです。",
+        "{新|あたら}しい{年|とし}のまえに、カメもきれいになりました。"
+      ],
+      "vocab": [
+        {
+          "word": "ウミガメ",
+          "meaning": {
+            "fr": "tortue marine",
+            "en": "sea turtle"
+          }
+        },
+        {
+          "word": "{博物館|はくぶつかん}",
+          "meaning": {
+            "fr": "musée",
+            "en": "museum"
+          }
+        },
+        {
+          "word": "せなか",
+          "meaning": {
+            "fr": "dos",
+            "en": "back"
+          }
+        },
+        {
+          "word": "{足|あし}",
+          "meaning": {
+            "fr": "pied, patte",
+            "en": "foot, leg"
+          }
+        },
+        {
+          "word": "{洗|あら}う",
+          "meaning": {
+            "fr": "laver",
+            "en": "to wash"
+          }
+        },
+        {
+          "word": "{大|おお}きい",
+          "meaning": {
+            "fr": "grand, gros",
+            "en": "big"
+          }
+        },
+        {
+          "word": "{新|あたら}しい{年|とし}",
+          "meaning": {
+            "fr": "la nouvelle année",
+            "en": "the new year"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{博物館|はくぶつかん}の{人|ひと}たちは、なにを{洗|あら}いましたか。",
+          "choices": [
+            "カメのせなかと{足|あし}",
+            "くるま",
+            "いぬ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Ils ont lavé le dos et les pattes des tortues.",
+            "en": "They washed the turtles' backs and legs."
+          }
+        },
+        {
+          "question": "{浜太郎|はまたろう}は{何歳|なんさい}ですか。",
+          "choices": [
+            "17{歳|さい}",
+            "76{歳|さい}",
+            "90{歳|さい}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Hamataro a 76 ans (90, c'est la taille de son dos en cm).",
+            "en": "Hamataro is 76 (90 is the length of his shell in cm)."
+          }
+        },
+        {
+          "question": "いつ{洗|あら}いましたか。",
+          "choices": [
+            "12{月|がつ}7{日|なのか}",
+            "1{月|がつ}1{日|ついたち}",
+            "8{月|がつ}7{日|なのか}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'était le 7 décembre.",
+            "en": "It was on December 7."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{新|あたら}しい{年|とし}のために、ウミガメをきれいに！",
+      "paragraphs": [
+        "{徳島県|とくしまけん}{美波町|みなみちょう}の{海岸|かいがん}は、アカウミガメが{卵|たまご}を{産|う}みに{来|く}る{場所|ばしょ}です。{近|ちか}くには、ウミガメを{育|そだ}てている{博物館|はくぶつかん}があります。",
+        "12{月|がつ}7{日|なのか}、{博物館|はくぶつかん}の{人|ひと}たちは、カメの{背中|せなか}や{足|あし}を{洗|あら}いました。{新|あたら}しい{年|とし}をきれいな{体|からだ}で{迎|むか}えてもらうためです。",
+        "アカウミガメの「{浜太郎|はまたろう}」は76{歳|さい}で、{背中|せなか}の{長|なが}さが90センチもあります。{世界|せかい}で{一番|いちばん}{長|なが}く{生|い}きているアカウミガメかもしれません。{洗|あら}ってもらった{浜太郎|はまたろう}は、とても{気持|きも}ちよさそうでした。"
+      ],
+      "vocab": [
+        {
+          "word": "{海岸|かいがん}",
+          "meaning": {
+            "fr": "plage, côte",
+            "en": "beach, coast"
+          }
+        },
+        {
+          "word": "{卵|たまご}",
+          "meaning": {
+            "fr": "œuf",
+            "en": "egg"
+          }
+        },
+        {
+          "word": "{産|う}む",
+          "meaning": {
+            "fr": "pondre, donner naissance",
+            "en": "to lay (eggs), to give birth"
+          }
+        },
+        {
+          "word": "{育|そだ}てる",
+          "meaning": {
+            "fr": "élever",
+            "en": "to raise"
+          }
+        },
+        {
+          "word": "{背中|せなか}",
+          "meaning": {
+            "fr": "dos",
+            "en": "back"
+          }
+        },
+        {
+          "word": "{迎|むか}える",
+          "meaning": {
+            "fr": "accueillir",
+            "en": "to welcome"
+          }
+        },
+        {
+          "word": "{気持|きも}ちいい",
+          "meaning": {
+            "fr": "agréable, qui fait du bien",
+            "en": "pleasant, feels good"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{美波町|みなみちょう}の{海岸|かいがん}は、どんな{場所|ばしょ}ですか。",
+          "choices": [
+            "アカウミガメが{卵|たまご}を{産|う}みに{来|く}る{場所|ばしょ}",
+            "{魚|さかな}を{売|う}る{場所|ばしょ}",
+            "スキーをする{場所|ばしょ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est une plage où les tortues caouannes viennent pondre.",
+            "en": "It is a beach where loggerhead turtles come to lay eggs."
+          }
+        },
+        {
+          "question": "どうしてカメを{洗|あら}いましたか。",
+          "choices": [
+            "{病気|びょうき}だったから",
+            "{新|あたら}しい{年|とし}をきれいな{体|からだ}で{迎|むか}えてもらうため",
+            "テレビに{出|で}るため"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Pour qu'elles accueillent la nouvelle année toutes propres.",
+            "en": "So they could welcome the new year clean."
+          }
+        },
+        {
+          "question": "{浜太郎|はまたろう}の{背中|せなか}の{長|なが}さは、どのくらいですか。",
+          "choices": [
+            "9センチ",
+            "76センチ",
+            "90センチ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Son dos mesure 90 cm.",
+            "en": "His back is 90 cm long."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "76{歳|さい}の「{浜太郎|はまたろう}」も{年末|ねんまつ}の{大掃除|おおそうじ}",
+      "paragraphs": [
+        "{徳島県|とくしまけん}{美波町|みなみちょう}の{大浜海岸|おおはまかいがん}は、アカウミガメが{産卵|さんらん}に{訪|おとず}れることで{知|し}られています。{近|ちか}くにある「{日和佐|ひわさ}うみがめ{博物館|はくぶつかん}カレッタ」では12{月|がつ}7{日|なのか}、{職員|しょくいん}たちが{飼育|しいく}しているカメの{甲羅|こうら}や{足|あし}を{丁寧|ていねい}に{洗|あら}いました。{新|あたら}しい{年|とし}を{気持|きも}ちよく{迎|むか}えてもらうためです。",
+        "{中|なか}でも{注目|ちゅうもく}を{集|あつ}めたのは、76{歳|さい}のアカウミガメ「{浜太郎|はまたろう}」です。{甲羅|こうら}の{長|なが}さは90センチもあり、{年齢|ねんれい}がわかっているアカウミガメとしては{世界|せかい}で{最|もっと}も{年上|としうえ}だと{考|かんが}えられています。{職員|しょくいん}は「{来年|らいねん}が{人|ひと}にもカメにもいい{年|とし}になるよう{祈|いの}っています」と{話|はな}していました。"
+      ],
+      "vocab": [
+        {
+          "word": "{産卵|さんらん}",
+          "meaning": {
+            "fr": "ponte",
+            "en": "egg-laying"
+          }
+        },
+        {
+          "word": "{訪|おとず}れる",
+          "meaning": {
+            "fr": "venir, rendre visite",
+            "en": "to visit"
+          }
+        },
+        {
+          "word": "{職員|しょくいん}",
+          "meaning": {
+            "fr": "membre du personnel",
+            "en": "staff member"
+          }
+        },
+        {
+          "word": "{飼育|しいく}する",
+          "meaning": {
+            "fr": "élever (un animal)",
+            "en": "to raise, keep (animals)"
+          }
+        },
+        {
+          "word": "{甲羅|こうら}",
+          "meaning": {
+            "fr": "carapace",
+            "en": "shell"
+          }
+        },
+        {
+          "word": "{丁寧|ていねい}に",
+          "meaning": {
+            "fr": "avec soin",
+            "en": "carefully"
+          }
+        },
+        {
+          "word": "{年齢|ねんれい}",
+          "meaning": {
+            "fr": "âge",
+            "en": "age"
+          }
+        },
+        {
+          "word": "{祈|いの}る",
+          "meaning": {
+            "fr": "souhaiter, prier",
+            "en": "to pray, to wish"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{職員|しょくいん}たちは12{月|がつ}7{日|なのか}に{何|なに}をしましたか。",
+          "choices": [
+            "カメを{海|うみ}に{帰|かえ}した",
+            "カメの{甲羅|こうら}や{足|あし}を{洗|あら}った",
+            "{新|あたら}しいプールを{作|つく}った"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ils ont lavé la carapace et les pattes des tortues.",
+            "en": "They washed the turtles' shells and legs."
+          }
+        },
+        {
+          "question": "{浜太郎|はまたろう}について、{正|ただ}しいものはどれですか。",
+          "choices": [
+            "{年齢|ねんれい}がわかっているアカウミガメで、{世界|せかい}で{最|もっと}も{年上|としうえ}だと{考|かんが}えられている",
+            "{博物館|はくぶつかん}で{一番|いちばん}{小|ちい}さいカメだ",
+            "{去年|きょねん}{生|う}まれた"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est sans doute la plus âgée des caouannes dont on connaît l'âge.",
+            "en": "He is believed to be the oldest loggerhead of known age."
+          }
+        },
+        {
+          "question": "{職員|しょくいん}は{何|なに}を{祈|いの}っていますか。",
+          "choices": [
+            "カメがたくさん{卵|たまご}を{産|う}むこと",
+            "{来年|らいねん}が{人|ひと}にもカメにもいい{年|とし}になること",
+            "{雪|ゆき}がたくさん{降|ふ}ること"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Que l'année prochaine soit bonne pour les humains comme pour les tortues.",
+            "en": "That next year will be a good one for both people and turtles."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "ウミガメの{町|まち}で{年末|ねんまつ}の{大掃除|おおそうじ}　76{歳|さい}の{浜太郎|はまたろう}もさっぱり",
+      "paragraphs": [
+        "アカウミガメの{産卵地|さんらんち}として{知|し}られる{徳島県|とくしまけん}{美波町|みなみちょう}の{日和佐|ひわさ}うみがめ{博物館|はくぶつかん}カレッタで7{日|なのか}、{飼育|しいく}しているカメの{甲羅|こうら}や{足|あし}を{洗|あら}う{大掃除|おおそうじ}が{行|おこな}われた。{新年|しんねん}を{清潔|せいけつ}な{状態|じょうたい}で{迎|むか}えてもらおうと、{職員|しょくいん}たちが{丁寧|ていねい}に{汚|よご}れを{落|お}とした。",
+        "ひときわ{注目|ちゅうもく}を{集|あつ}めたのが、76{歳|さい}の「{浜太郎|はまたろう}」だ。{町|まち}でウミガメの{保護|ほご}が{始|はじ}まった1950{年|ねん}に{卵|たまご}からかえり、それ{以来|いらい}{人|ひと}に{見守|みまも}られてきた。{年齢|ねんれい}が{分|わ}かっているアカウミガメとしては{世界|せかい}{最高齢|さいこうれい}とされ、90センチほどある{甲羅|こうら}を{洗|あら}ってもらうと、{気持|きも}ちよさそうな{様子|ようす}を{見|み}せていた。",
+        "{職員|しょくいん}は「{来年|らいねん}が{人|ひと}にもカメにもいい{年|とし}になることを{祈|いの}っています」と{話|はな}していた。{同館|どうかん}では{今年|ことし}、{浜太郎|はまたろう}の{命|いのち}をつなぐための{繁殖|はんしょく}プロジェクトも{始|はじ}まっており、{来年|らいねん}の{展開|てんかい}にも{期待|きたい}が{寄|よ}せられている。"
+      ],
+      "vocab": [
+        {
+          "word": "{産卵地|さんらんち}",
+          "meaning": {
+            "fr": "lieu de ponte",
+            "en": "nesting site"
+          }
+        },
+        {
+          "word": "{清潔|せいけつ}",
+          "meaning": {
+            "fr": "propre, hygiénique",
+            "en": "clean"
+          }
+        },
+        {
+          "word": "{汚|よご}れを{落|お}とす",
+          "meaning": {
+            "fr": "enlever la saleté",
+            "en": "to remove dirt"
+          }
+        },
+        {
+          "word": "{保護|ほご}",
+          "meaning": {
+            "fr": "protection",
+            "en": "protection"
+          }
+        },
+        {
+          "word": "{見守|みまも}る",
+          "meaning": {
+            "fr": "veiller sur",
+            "en": "to watch over"
+          }
+        },
+        {
+          "word": "{最高齢|さいこうれい}",
+          "meaning": {
+            "fr": "le plus âgé",
+            "en": "the oldest"
+          }
+        },
+        {
+          "word": "{繁殖|はんしょく}",
+          "meaning": {
+            "fr": "reproduction",
+            "en": "breeding"
+          }
+        },
+        {
+          "word": "{期待|きたい}が{寄|よ}せられる",
+          "meaning": {
+            "fr": "susciter des attentes",
+            "en": "to be eagerly awaited"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{大掃除|おおそうじ}の{目的|もくてき}は{何|なん}か。",
+          "choices": [
+            "{新年|しんねん}を{清潔|せいけつ}な{状態|じょうたい}で{迎|むか}えてもらうため",
+            "{水族館|すいぞくかん}へ{引|ひ}っ{越|こ}すため",
+            "{病気|びょうき}を{治|なお}すため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Pour que les tortues commencent l'année toutes propres.",
+            "en": "So the turtles could start the new year clean."
+          }
+        },
+        {
+          "question": "{浜太郎|はまたろう}が{卵|たまご}からかえったのはいつか。",
+          "choices": [
+            "1985{年|ねん}",
+            "1950{年|ねん}",
+            "2025{年|ねん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "En 1950, l'année où la protection des tortues a commencé dans la ville.",
+            "en": "In 1950, the year turtle protection began in the town."
+          }
+        },
+        {
+          "question": "{同館|どうかん}で{今年|ことし}{始|はじ}まったことは{何|なに}か。",
+          "choices": [
+            "{浜太郎|はまたろう}の{命|いのち}をつなぐための{繁殖|はんしょく}プロジェクト",
+            "カメの{販売|はんばい}",
+            "{夜|よる}の{海岸|かいがん}ツアー"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un projet de reproduction pour assurer une descendance à Hamataro.",
+            "en": "A breeding project to carry on Hamataro's line."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "「ウミガメの{町|まち}」で{甲羅|こうら}の{大掃除|おおそうじ}　{世界最高齢|せかいさいこうれい}とみられる76{歳|さい}「{浜太郎|はまたろう}」も{新年|しんねん}{支度|じたく}",
+      "paragraphs": [
+        "アカウミガメの{上陸|じょうりく}・{産卵地|さんらんち}として{知|し}られる{徳島県|とくしまけん}{美波町|みなみちょう}の「{日和佐|ひわさ}うみがめ{博物館|はくぶつかん}カレッタ」で7{日|なのか}、{飼育|しいく}するカメの{甲羅|こうら}や{足|あし}を{洗|あら}い{清|きよ}める{年末|ねんまつ}の{大掃除|おおそうじ}が{行|おこな}われた。{職員|しょくいん}らは、{新|あら}たな{年|とし}を{清々|すがすが}しく{迎|むか}えてもらおうと、{甲羅|こうら}に{付着|ふちゃく}した{汚|よご}れを{丹念|たんねん}に{落|お}としていった。",
+        "ひときわ{目|め}を{引|ひ}いたのは、{同館|どうかん}の{象徴|しょうちょう}ともいえるアカウミガメ「{浜太郎|はまたろう}」だ。{同町|どうちょう}でウミガメの{保護|ほご}{活動|かつどう}が{始|はじ}まった1950{年|ねん}に{孵化|ふか}した76{歳|さい}で、{甲羅|こうら}の{長|なが}さは{約|やく}90センチ。{年齢|ねんれい}が{判明|はんめい}しているアカウミガメとしては{世界最高齢|せかいさいこうれい}とみられ、{生涯|しょうがい}にわたる{記録|きろく}が{残|のこ}る{個体|こたい}として{学術的|がくじゅつてき}にも{貴重|きちょう}な{存在|そんざい}だという。{洗浄|せんじょう}の{間|あいだ}も、{心地|ここち}よさそうな{様子|ようす}を{見|み}せていた。",
+        "ウミガメの{寿命|じゅみょう}は{現在|げんざい}も{解明|かいめい}されておらず、{同館|どうかん}は{今年|ことし}から{浜太郎|はまたろう}の{血|ち}を{次世代|じせだい}につなぐ{繁殖|はんしょく}プロジェクトにも{乗|の}り{出|だ}している。{職員|しょくいん}は「{来年|らいねん}が{人|ひと}にもカメにもいい{年|とし}になることを{祈|いの}っている」と{話|はな}した。"
+      ],
+      "vocab": [
+        {
+          "word": "{上陸|じょうりく}",
+          "meaning": {
+            "fr": "arrivée à terre",
+            "en": "landing (coming ashore)"
+          }
+        },
+        {
+          "word": "{丹念|たんねん}に",
+          "meaning": {
+            "fr": "minutieusement",
+            "en": "painstakingly"
+          }
+        },
+        {
+          "word": "{象徴|しょうちょう}",
+          "meaning": {
+            "fr": "symbole",
+            "en": "symbol"
+          }
+        },
+        {
+          "word": "{孵化|ふか}する",
+          "meaning": {
+            "fr": "éclore",
+            "en": "to hatch"
+          }
+        },
+        {
+          "word": "{判明|はんめい}する",
+          "meaning": {
+            "fr": "être établi, devenir clair",
+            "en": "to be ascertained"
+          }
+        },
+        {
+          "word": "{個体|こたい}",
+          "meaning": {
+            "fr": "individu (animal)",
+            "en": "individual (animal)"
+          }
+        },
+        {
+          "word": "{寿命|じゅみょう}",
+          "meaning": {
+            "fr": "espérance de vie",
+            "en": "lifespan"
+          }
+        },
+        {
+          "word": "{乗|の}り{出|だ}す",
+          "meaning": {
+            "fr": "se lancer dans",
+            "en": "to embark on"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{浜太郎|はまたろう}が{学術的|がくじゅつてき}に{貴重|きちょう}とされる{理由|りゆう}は{何|なに}か。",
+          "choices": [
+            "{生涯|しょうがい}にわたる{記録|きろく}が{残|のこ}っているから",
+            "{甲羅|こうら}が{白|しろ}いから",
+            "{海外|かいがい}から{来|き}たから"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Toute sa vie a été suivie et notée depuis son éclosion.",
+            "en": "His whole life has been recorded since he hatched."
+          }
+        },
+        {
+          "question": "{本文|ほんぶん}によると、ウミガメの{寿命|じゅみょう}について{正|ただ}しいものはどれか。",
+          "choices": [
+            "およそ76{年|ねん}と{判明|はんめい}している",
+            "{現在|げんざい}も{解明|かいめい}されていない",
+            "100{年|ねん}{未満|みまん}と{証明|しょうめい}された"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "On ne connaît toujours pas la durée de vie des tortues marines.",
+            "en": "The lifespan of sea turtles is still unknown."
+          }
+        },
+        {
+          "question": "{同館|どうかん}が{今年|ことし}から{乗|の}り{出|だ}しているのは{何|なに}か。",
+          "choices": [
+            "{新館|しんかん}の{建設|けんせつ}",
+            "{浜太郎|はまたろう}の{血|ち}を{次世代|じせだい}につなぐ{繁殖|はんしょく}プロジェクト",
+            "{海外|かいがい}の{水族館|すいぞくかん}との{交換|こうかん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Un projet de reproduction pour transmettre la lignée de Hamataro.",
+            "en": "A breeding project to pass Hamataro's line to the next generation."
+          }
+        }
+      ]
+    }
+  }
+}
