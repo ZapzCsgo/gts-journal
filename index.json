@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-11",
+      "title": "Nobel de chimie : Kenso Soai reçoit sa médaille des mains du roi de Suède !",
+      "category": "tech",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-10",
       "title": "76 ans et toute propre : la tortue Hamataro a droit au grand ménage de fin d'année !",
       "category": "insolite",

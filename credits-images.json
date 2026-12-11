@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-11",
+      "file": "cover.webp",
+      "credit": "Photo : Karen Zhou / CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Konserthuset_Stockholm_(Stockholm_Concert_Hall).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Konserthuset_Stockholm_%28Stockholm_Concert_Hall%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Karen Zhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-10",
       "file": "cover.webp",
       "credit": "Photo : Totti / CC BY-SA 4.0",

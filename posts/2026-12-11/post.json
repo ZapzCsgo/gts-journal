@@ -1,0 +1,561 @@
+{
+  "date": "2026-12-11",
+  "newsDate": "2026-12-10",
+  "category": "tech",
+  "title": "Nobel de chimie : Kenso Soai reçoit sa médaille des mains du roi de Suède !",
+  "summary": {
+    "fr": "Le 10 décembre à Stockholm, le chimiste japonais Kenso Soai, 76 ans, a reçu son prix Nobel de chimie des mains du roi de Suède. Sa découverte, des molécules qui fabriquent des copies d'elles-mêmes, aide à comprendre un grand mystère de la vie, et il a lancé aux jeunes : « faites de la recherche, si possible en chimie ! »",
+    "en": "On December 10 in Stockholm, Japanese chemist Kenso Soai, 76, received his Nobel Prize in Chemistry from the King of Sweden. His discovery of molecules that make copies of themselves sheds light on a great mystery of life, and he urged young people to do research, \"preferably in chemistry\"."
+  },
+  "sources": [
+    {
+      "name": "Nippon TV News (NNN), 11 décembre 2026",
+      "url": "https://news.ntv.co.jp/category/international/658107f9c1d14cdb9666cdcbb1601371"
+    },
+    {
+      "name": "NobelPrize.org, discours de Kenso Soai au banquet Nobel",
+      "url": "https://nobelprize.org/prizes/chemistry/2026/soai/speech"
+    },
+    {
+      "name": "Science Japan (JST), octobre 2026",
+      "url": "https://sj.jst.go.jp/news/202610/n1027-01p.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "La scène de la grande salle du Konserthuset de Stockholm, décorée pour la cérémonie des prix Nobel",
+      "caption": "La salle de concert de Stockholm, où sont remis les prix Nobel (ici lors de la cérémonie 2025).",
+      "credit": "Photo : Karen Zhou / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Konserthuset_Stockholm_(Stockholm_Concert_Hall).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Konserthuset_Stockholm_%28Stockholm_Concert_Hall%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Karen Zhou",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "ノーベルしょうの メダルを もらいました！",
+      "paragraphs": [
+        "12{月|がつ}10{日|とおか}、スウェーデンで ノーベルしょうの おいわいが ありました。",
+        "{日本|にほん}の そあい けんぞうさんは 76さいです。{大学|だいがく}の せんせいでした。",
+        "そあいさんは {長|なが}い あいだ、かがくを べんきょうしました。",
+        "そあいさんは スウェーデンの おうさまから メダルを もらいました。",
+        "そあいさんは「わかい {人|ひと}も かがくを してください」と {言|い}いました。"
+      ],
+      "vocab": [
+        {
+          "word": "ノーベルしょう",
+          "meaning": {
+            "fr": "prix Nobel",
+            "en": "Nobel Prize"
+          }
+        },
+        {
+          "word": "おいわい",
+          "meaning": {
+            "fr": "fête, célébration",
+            "en": "celebration"
+          }
+        },
+        {
+          "word": "{大学|だいがく}",
+          "meaning": {
+            "fr": "université",
+            "en": "university"
+          }
+        },
+        {
+          "word": "かがく",
+          "meaning": {
+            "fr": "chimie, science",
+            "en": "chemistry, science"
+          }
+        },
+        {
+          "word": "おうさま",
+          "meaning": {
+            "fr": "roi",
+            "en": "king"
+          }
+        },
+        {
+          "word": "メダル",
+          "meaning": {
+            "fr": "médaille",
+            "en": "medal"
+          }
+        },
+        {
+          "word": "わかい",
+          "meaning": {
+            "fr": "jeune",
+            "en": "young"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "そあいさんは なんさいですか。",
+          "choices": [
+            "67さい",
+            "76さい",
+            "96さい"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Kenso Soai a 76 ans.",
+            "en": "Kenso Soai is 76."
+          }
+        },
+        {
+          "question": "だれから メダルを もらいましたか。",
+          "choices": [
+            "スウェーデンの おうさま",
+            "{日本|にほん}の せんせい",
+            "{大学|だいがく}の {学生|がくせい}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est le roi de Suède qui lui a remis la médaille.",
+            "en": "The King of Sweden gave him the medal."
+          }
+        },
+        {
+          "question": "どこで おいわいが ありましたか。",
+          "choices": [
+            "{日本|にほん}",
+            "フランス",
+            "スウェーデン"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La fête a eu lieu en Suède, à Stockholm.",
+            "en": "It took place in Sweden, in Stockholm."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{硤合|そあい}さん、ノーベル{賞|しょう}のメダルを{受|う}け{取|と}る",
+      "paragraphs": [
+        "12{月|がつ}10{日|とおか}、スウェーデンのストックホルムでノーベル{賞|しょう}の{式|しき}が{開|ひら}かれました。",
+        "{化学賞|かがくしょう}をもらったのは、{東京理科大学|とうきょうりかだいがく}の{硤合憲三|そあいけんぞう}さん（76{歳|さい}）です。",
+        "{硤合|そあい}さんは、スウェーデンの{王様|おうさま}からメダルと{賞状|しょうじょう}を{受|う}け{取|と}りました。",
+        "{会場|かいじょう}では、たくさんの{人|ひと}が{大|おお}きな{拍手|はくしゅ}をしました。",
+        "{式|しき}のあと、4{時間|じかん}の{食事会|しょくじかい}があって、うずらの{料理|りょうり}も{出|で}たそうです。",
+        "{硤合|そあい}さんは「{若|わか}い{人|ひと}に{研究|けんきゅう}をしてほしい。できれば{化学|かがく}で」と{話|はな}しました。"
+      ],
+      "vocab": [
+        {
+          "word": "{化学|かがく}",
+          "meaning": {
+            "fr": "chimie",
+            "en": "chemistry"
+          }
+        },
+        {
+          "word": "{式|しき}",
+          "meaning": {
+            "fr": "cérémonie",
+            "en": "ceremony"
+          }
+        },
+        {
+          "word": "{受|う}け{取|と}る",
+          "meaning": {
+            "fr": "recevoir",
+            "en": "to receive"
+          }
+        },
+        {
+          "word": "{賞状|しょうじょう}",
+          "meaning": {
+            "fr": "diplôme (de prix)",
+            "en": "certificate of award"
+          }
+        },
+        {
+          "word": "{拍手|はくしゅ}",
+          "meaning": {
+            "fr": "applaudissements",
+            "en": "applause"
+          }
+        },
+        {
+          "word": "{研究|けんきゅう}",
+          "meaning": {
+            "fr": "recherche",
+            "en": "research"
+          }
+        },
+        {
+          "word": "{料理|りょうり}",
+          "meaning": {
+            "fr": "plat, cuisine",
+            "en": "dish, cooking"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{式|しき}のあとの{食事会|しょくじかい}は{何時間|なんじかん}でしたか。",
+          "choices": [
+            "2{時間|じかん}",
+            "4{時間|じかん}",
+            "10{時間|じかん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le repas a duré 4 heures !",
+            "en": "The dinner lasted 4 hours."
+          }
+        },
+        {
+          "question": "{食事会|しょくじかい}で{出|で}た{料理|りょうり}はどれですか。",
+          "choices": [
+            "すし",
+            "うずらの{料理|りょうり}",
+            "カレー"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "On a servi un plat de caille.",
+            "en": "A quail dish was served."
+          }
+        },
+        {
+          "question": "{硤合|そあい}さんは{若|わか}い{人|ひと}に{何|なに}をしてほしいと{言|い}いましたか。",
+          "choices": [
+            "{研究|けんきゅう}",
+            "スポーツ",
+            "{旅行|りょこう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Il souhaite que les jeunes fassent de la recherche, si possible en chimie.",
+            "en": "He hopes young people will do research, preferably in chemistry."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "「{生命|せいめい}のなぞ」に{近|ちか}づいた{研究|けんきゅう}　{硤合|そあい}さんにノーベル{化学賞|かがくしょう}",
+      "paragraphs": [
+        "12{月|がつ}10{日|とおか}、スウェーデンのストックホルムでノーベル{賞|しょう}の{授賞式|じゅしょうしき}が{行|おこな}われ、{東京理科大学|とうきょうりかだいがく}の{硤合憲三|そあいけんぞう}{栄誉教授|えいよきょうじゅ}（76）がグスタフ{国王|こくおう}からメダルと{賞状|しょうじょう}を{受|う}け{取|と}った。{化学賞|かがくしょう}はフランスのアンリ・カガンさん（95）といっしょの{受賞|じゅしょう}で、{日本人|にほんじん}の{化学賞|かがくしょう}は10{人目|にんめ}になる。",
+        "{硤合|そあい}さんが{見|み}つけたのは、{右手|みぎて}と{左手|ひだりて}のように{鏡|かがみ}に{映|うつ}した{形|かたち}の{分子|ぶんし}のうち、{片方|かたほう}が{自分|じぶん}と{同|おな}じものをどんどん{増|ふ}やしていく{反応|はんのう}だ。{生|い}き{物|もの}の{体|からだ}の{分子|ぶんし}がなぜ{片方|かたほう}の「{手|て}」ばかりなのか、というなぞを{考|かんが}えるヒントになると{言|い}われている。{授賞式|じゅしょうしき}のあとの{晩餐会|ばんさんかい}で、{硤合|そあい}さんは{若|わか}い{世代|せだい}に「ぜひ{研究|けんきゅう}を、できれば{化学|かがく}を」とエールを{送|おく}った。"
+      ],
+      "vocab": [
+        {
+          "word": "{授賞式|じゅしょうしき}",
+          "meaning": {
+            "fr": "cérémonie de remise de prix",
+            "en": "award ceremony"
+          }
+        },
+        {
+          "word": "{分子|ぶんし}",
+          "meaning": {
+            "fr": "molécule",
+            "en": "molecule"
+          }
+        },
+        {
+          "word": "{鏡|かがみ}",
+          "meaning": {
+            "fr": "miroir",
+            "en": "mirror"
+          }
+        },
+        {
+          "word": "{増|ふ}やす",
+          "meaning": {
+            "fr": "augmenter, multiplier",
+            "en": "to increase"
+          }
+        },
+        {
+          "word": "{反応|はんのう}",
+          "meaning": {
+            "fr": "réaction",
+            "en": "reaction"
+          }
+        },
+        {
+          "word": "{世代|せだい}",
+          "meaning": {
+            "fr": "génération",
+            "en": "generation"
+          }
+        },
+        {
+          "word": "エールを{送|おく}る",
+          "meaning": {
+            "fr": "encourager",
+            "en": "to cheer on"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{硤合|そあい}さんといっしょに{化学賞|かがくしょう}を{受|う}けたのはだれか。",
+          "choices": [
+            "アメリカの{研究者|けんきゅうしゃ}",
+            "フランスのアンリ・カガンさん",
+            "スウェーデンの{国王|こくおう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il partage le prix avec le Français Henri Kagan, 95 ans.",
+            "en": "He shares the prize with Frenchman Henri Kagan, 95."
+          }
+        },
+        {
+          "question": "{硤合|そあい}さんが{見|み}つけた{反応|はんのう}はどんなものか。",
+          "choices": [
+            "{分子|ぶんし}が{自分|じぶん}と{同|おな}じものを{増|ふ}やす",
+            "{分子|ぶんし}が{消|き}えてしまう",
+            "{分子|ぶんし}が{色|いろ}を{変|か}える"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Une molécule fabrique de plus en plus de copies d'elle-même.",
+            "en": "A molecule keeps making more copies of itself."
+          }
+        },
+        {
+          "question": "{日本人|にほんじん}の{化学賞|かがくしょう}は{何人目|なんにんめ}か。",
+          "choices": [
+            "3{人目|にんめ}",
+            "10{人目|にんめ}",
+            "76{人目|にんめ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est le 10e Japonais Nobel de chimie.",
+            "en": "He is the 10th Japanese chemistry laureate."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{硤合憲三|そあいけんぞう}さん、ストックホルムでノーベル{化学賞|かがくしょう}を{受賞|じゅしょう}　「{若者|わかもの}よ、{化学|かがく}の{道|みち}へ」",
+      "paragraphs": [
+        "ノーベル{賞|しょう}の{授賞式|じゅしょうしき}が{現地時間|げんちじかん}の10{日|とおか}、スウェーデンの{首都|しゅと}ストックホルムのコンサートホールで{行|おこな}われた。{化学賞|かがくしょう}を{受賞|じゅしょう}した{東京理科大学|とうきょうりかだいがく}{栄誉教授|えいよきょうじゅ}の{硤合憲三|そあいけんぞう}さん（76）は、カール16{世|せい}グスタフ{国王|こくおう}から{記念|きねん}のメダルと{賞状|しょうじょう}を{手渡|てわた}され、{会場|かいじょう}は{大|おお}きな{拍手|はくしゅ}に{包|つつ}まれた。",
+        "{受賞|じゅしょう}の{理由|りゆう}は「{不斉|ふせい}{自己触媒|じこしょくばい}」と{呼|よ}ばれる{反応|はんのう}の{発見|はっけん}だ。{右手|みぎて}と{左手|ひだりて}のように{鏡写|かがみうつ}しの{関係|かんけい}にある{分子|ぶんし}のうち、{一方|いっぽう}が{触媒|しょくばい}となって{自分|じぶん}と{同|おな}じ{形|かたち}の{分子|ぶんし}を{増|ふ}やしていく。わずかな{偏|かたよ}りが{大|おお}きく{増幅|ぞうふく}されるこの「{硤合反応|そあいはんのう}」は、{生命|せいめい}の{起源|きげん}を{探|さぐ}る{手|て}がかりとしても{注目|ちゅうもく}されている。{共同|きょうどう}で{受賞|じゅしょう}したフランスのアンリ・カガンさん（95）は、その{土台|どだい}となる「{非線形効果|ひせんけいこうか}」を{発見|はっけん}した{研究者|けんきゅうしゃ}だ。",
+        "{式|しき}の{後|あと}、{市庁舎|しちょうしゃ}では4{時間|じかん}に{及|およ}ぶ{晩餐会|ばんさんかい}が{開|ひら}かれ、125{年前|ねんまえ}の{第|だい}1{回|かい}を{参考|さんこう}にしたうずらの{料理|りょうり}などが{振|ふ}る{舞|ま}われた。スピーチに{立|た}った{硤合|そあい}さんは、{若者|わかもの}が{将来|しょうらい}さまざまな{分野|ぶんや}で{研究|けんきゅう}に{取|と}り{組|く}むことを{願|ねが}い、「できれば{化学|かがく}の{分野|ぶんや}で」と{呼|よ}びかけた。"
+      ],
+      "vocab": [
+        {
+          "word": "{受賞|じゅしょう}する",
+          "meaning": {
+            "fr": "recevoir un prix",
+            "en": "to win an award"
+          }
+        },
+        {
+          "word": "{手渡|てわた}す",
+          "meaning": {
+            "fr": "remettre en main propre",
+            "en": "to hand over"
+          }
+        },
+        {
+          "word": "{触媒|しょくばい}",
+          "meaning": {
+            "fr": "catalyseur",
+            "en": "catalyst"
+          }
+        },
+        {
+          "word": "{増幅|ぞうふく}",
+          "meaning": {
+            "fr": "amplification",
+            "en": "amplification"
+          }
+        },
+        {
+          "word": "{起源|きげん}",
+          "meaning": {
+            "fr": "origine",
+            "en": "origin"
+          }
+        },
+        {
+          "word": "{注目|ちゅうもく}する",
+          "meaning": {
+            "fr": "prêter attention, remarquer",
+            "en": "to pay attention to"
+          }
+        },
+        {
+          "word": "{振|ふ}る{舞|ま}う",
+          "meaning": {
+            "fr": "servir (un repas)",
+            "en": "to serve, to treat"
+          }
+        },
+        {
+          "word": "{取|と}り{組|く}む",
+          "meaning": {
+            "fr": "s'attaquer à, travailler sur",
+            "en": "to tackle, to work on"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "メダルと{賞状|しょうじょう}を{手渡|てわた}したのはだれか。",
+          "choices": [
+            "カガンさん",
+            "カール16{世|せい}グスタフ{国王|こくおう}",
+            "{東京理科大学|とうきょうりかだいがく}の{学長|がくちょう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est le roi Carl XVI Gustaf qui les lui a remis.",
+            "en": "King Carl XVI Gustaf handed them to him."
+          }
+        },
+        {
+          "question": "「{硤合反応|そあいはんのう}」が{注目|ちゅうもく}されている{理由|りゆう}として{正|ただ}しいものはどれか。",
+          "choices": [
+            "{生命|せいめい}の{起源|きげん}を{探|さぐ}る{手|て}がかりになる",
+            "{新|あたら}しい{薬|くすり}がすぐに{作|つく}れる",
+            "{電気|でんき}を{使|つか}わずに{光|ひか}る"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Elle aide à chercher l'origine de la vie.",
+            "en": "It offers clues to the origin of life."
+          }
+        },
+        {
+          "question": "{晩餐会|ばんさんかい}のうずら{料理|りょうり}は{何|なに}を{参考|さんこう}にしたか。",
+          "choices": [
+            "{日本|にほん}の{伝統料理|でんとうりょうり}",
+            "125{年前|ねんまえ}の{第|だい}1{回|かい}{晩餐会|ばんさんかい}",
+            "カガンさんの{好物|こうぶつ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le plat s'inspirait du tout premier banquet Nobel, il y a 125 ans.",
+            "en": "It was inspired by the first Nobel banquet 125 years ago."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{不斉|ふせい}{自己触媒|じこしょくばい}の{先駆者|せんくしゃ}、{硤合憲三|そあいけんぞう}{氏|し}にノーベル{化学賞|かがくしょう}{授与|じゅよ}　{生命|せいめい}の「{片手|かたて}」の{謎|なぞ}に{迫|せま}る",
+      "paragraphs": [
+        "2026{年|ねん}のノーベル{賞|しょう}{授賞式|じゅしょうしき}が{現地時間|げんちじかん}10{日|とおか}、ストックホルムのコンサートホールで{挙行|きょこう}され、{化学賞|かがくしょう}を{受賞|じゅしょう}した{東京理科大学|とうきょうりかだいがく}{栄誉教授|えいよきょうじゅ}の{硤合憲三|そあいけんぞう}{氏|し}（76）に、カール16{世|せい}グスタフ{国王|こくおう}からメダルと{水彩画|すいさいが}の{描|えが}かれた{賞状|しょうじょう}が{授与|じゅよ}された。{日本人|にほんじん}の{化学賞|かがくしょう}{受賞|じゅしょう}は、{昨年|さくねん}の{北川進|きたがわすすむ}{氏|し}に{続|つづ}き10{人目|にんめ}となる。",
+        "{授賞|じゅしょう}{理由|りゆう}は「{不斉|ふせい}{有機合成|ゆうきごうせい}における{非線形効果|ひせんけいこうか}と{自己触媒|じこしょくばい}の{発見|はっけん}」。{硤合|そあい}{氏|し}は1995{年|ねん}、{鏡像|きょうぞう}{関係|かんけい}にある{分子|ぶんし}の{一方|いっぽう}が{自|みずか}らの{生成|せいせい}を{触媒|しょくばい}し、ごくわずかな{偏|かたよ}りを{飛躍的|ひやくてき}に{増幅|ぞうふく}する「{硤合反応|そあいはんのう}」を{報告|ほうこく}した。{生体|せいたい}を{構成|こうせい}する{分子|ぶんし}がなぜ{一方|いっぽう}の{型|かた}に{偏|かたよ}っているのかという、パスツール{以来|いらい}の{難問|なんもん}に{実験|じっけん}で{光|ひかり}を{当|あ}てた{点|てん}が{評価|ひょうか}された。{共同|きょうどう}{受賞者|じゅしょうしゃ}のアンリ・カガン{氏|し}（95）は、その{前提|ぜんてい}となる{非線形効果|ひせんけいこうか}を1986{年|ねん}に{見|み}いだしている。",
+        "{式後|しきご}に{市庁舎|しちょうしゃ}で{催|もよお}された{晩餐会|ばんさんかい}は4{時間|じかん}に{及|およ}び、{王室|おうしつ}{関係者|かんけいしゃ}や{各国|かっこく}の{要人|ようじん}が{列席|れっせき}した。125{年前|ねんまえ}の{第|だい}1{回|かい}{晩餐会|ばんさんかい}にちなんだうずらの{料理|りょうり}も{供|きょう}された。{硤合|そあい}{氏|し}はスピーチで「{若者|わかもの}が{将来|しょうらい}、さまざまな{分野|ぶんや}で{研究|けんきゅう}に{取|と}り{組|く}んでくれることを{心|こころ}から{願|ねが}っている。できれば{化学|かがく}の{分野|ぶんや}で」と{述|の}べ、{次世代|じせだい}にエールを{送|おく}った。",
+        "{式|しき}の{後|あと}、{報道陣|ほうどうじん}にメダルと{賞状|しょうじょう}を{披露|ひろう}した{硤合|そあい}{氏|し}は、{賞|しょう}の{重|おも}みについて「{重厚|じゅうこう}な{賞|しょう}で{重|おも}い」と{感慨|かんがい}を{口|くち}にした。"
+      ],
+      "vocab": [
+        {
+          "word": "{挙行|きょこう}する",
+          "meaning": {
+            "fr": "célébrer (une cérémonie)",
+            "en": "to hold (a ceremony)"
+          }
+        },
+        {
+          "word": "{授与|じゅよ}",
+          "meaning": {
+            "fr": "remise (d'un prix)",
+            "en": "conferment"
+          }
+        },
+        {
+          "word": "{鏡像|きょうぞう}",
+          "meaning": {
+            "fr": "image miroir",
+            "en": "mirror image"
+          }
+        },
+        {
+          "word": "{飛躍的|ひやくてき}に",
+          "meaning": {
+            "fr": "de façon spectaculaire",
+            "en": "dramatically"
+          }
+        },
+        {
+          "word": "{難問|なんもん}",
+          "meaning": {
+            "fr": "problème épineux",
+            "en": "difficult problem"
+          }
+        },
+        {
+          "word": "{列席|れっせき}する",
+          "meaning": {
+            "fr": "assister (à une cérémonie)",
+            "en": "to attend"
+          }
+        },
+        {
+          "word": "{供|きょう}する",
+          "meaning": {
+            "fr": "servir, offrir",
+            "en": "to serve"
+          }
+        },
+        {
+          "word": "{感慨|かんがい}",
+          "meaning": {
+            "fr": "émotion profonde",
+            "en": "deep emotion"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{硤合|そあい}{氏|し}が「{硤合反応|そあいはんのう}」を{報告|ほうこく}したのは{何年|なんねん}か。",
+          "choices": [
+            "1986{年|ねん}",
+            "1995{年|ねん}",
+            "2026{年|ねん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il l'a publiée en 1995 (1986, c'est la découverte de Kagan).",
+            "en": "He reported it in 1995 (1986 is Kagan's discovery)."
+          }
+        },
+        {
+          "question": "カガン{氏|し}の{業績|ぎょうせき}として{本文|ほんぶん}の{内容|ないよう}に{合|あ}うものはどれか。",
+          "choices": [
+            "{非線形効果|ひせんけいこうか}を{見|み}いだした",
+            "{晩餐会|ばんさんかい}を{主催|しゅさい}した",
+            "{賞状|しょうじょう}の{水彩画|すいさいが}を{描|えが}いた"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Kagan a découvert l'effet non linéaire.",
+            "en": "Kagan discovered the non-linear effect."
+          }
+        },
+        {
+          "question": "{本文|ほんぶん}によると、{硤合|そあい}{氏|し}の{研究|けんきゅう}が{評価|ひょうか}された{点|てん}は{何|なに}か。",
+          "choices": [
+            "{生体分子|せいたいぶんし}が{一方|いっぽう}の{型|かた}に{偏|かたよ}る{謎|なぞ}に{実験|じっけん}で{光|ひかり}を{当|あ}てた{点|てん}",
+            "{新|あたら}しい{金属|きんぞく}を{合成|ごうせい}した{点|てん}",
+            "{宇宙|うちゅう}で{分子|ぶんし}を{発見|はっけん}した{点|てん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Il a éclairé par l'expérience pourquoi les molécules du vivant n'ont qu'une seule « main ».",
+            "en": "He shed experimental light on why life's molecules favour one handedness."
+          }
+        }
+      ]
+    }
+  }
+}
