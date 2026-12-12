@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-12",
+      "file": "cover.webp",
+      "credit": "Photo : Mc681 / CC BY-SA 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Osaka_Central_Public_Hall_at_Night_in_201412_001.JPG",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Osaka_Central_Public_Hall_at_Night_in_201412_001.JPG",
+      "origin": "Wikimedia Commons",
+      "author": "Mc681",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-11",
       "file": "cover.webp",
       "credit": "Photo : Karen Zhou / CC BY-SA 4.0",

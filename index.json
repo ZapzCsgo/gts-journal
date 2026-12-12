@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-12",
+      "title": "Osaka : un bâtiment centenaire devient écran géant, avec Kobukuro et les héros d'USJ !",
+      "category": "culture",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-11",
       "title": "Nobel de chimie : Kenso Soai reçoit sa médaille des mains du roi de Suède !",
       "category": "tech",

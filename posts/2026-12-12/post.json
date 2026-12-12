@@ -1,0 +1,550 @@
+{
+  "date": "2026-12-12",
+  "newsDate": "2026-12-11",
+  "category": "culture",
+  "title": "Osaka : un bâtiment centenaire devient écran géant, avec Kobukuro et les héros d'USJ !",
+  "summary": {
+    "fr": "Le 11 décembre, la salle publique centrale d'Osaka, un bâtiment historique, a lancé son spectacle de projections de Noël, avec le duo Kobukuro venu chanter en direct. Cette année, les personnages d'Universal Studios Japan s'invitent aussi sur la façade, jusqu'au 25 décembre.",
+    "en": "On December 11, Osaka's historic Central Public Hall launched its Christmas projection mapping show, with the duo Kobukuro singing live. This year, Universal Studios Japan characters also appear on the facade, until December 25."
+  },
+  "sources": [
+    {
+      "name": "Lmaga.jp, 11 décembre 2026",
+      "url": "https://www.lmaga.jp/news/2026/12/1129136/"
+    },
+    {
+      "name": "OSAKA光のルネサンス (site officiel)",
+      "url": "https://hikari-renaissance.com/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "La façade en briques rouges et pierre de la salle publique centrale d'Osaka, la nuit, couverte d'images colorées projetées pendant le festival des lumières",
+      "caption": "La salle publique centrale d'Osaka transformée en écran géant (ici lors du festival de 2014).",
+      "credit": "Photo : Mc681 / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Osaka_Central_Public_Hall_at_Night_in_201412_001.JPG",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Osaka_Central_Public_Hall_at_Night_in_201412_001.JPG",
+        "origin": "Wikimedia Commons",
+        "author": "Mc681",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{大阪|おおさか}の たてものが ひかります！",
+      "paragraphs": [
+        "12{月|がつ}11{日|にち}、{大阪|おおさか}で ひかりの イベントが はじまりました。",
+        "ふるい たてものの かべに、きれいな えが うつります。",
+        "ゆきや ほしや サンタクロースも でます。",
+        "コブクロと いう {二人|ふたり}の かしゅが きて、うたを うたいました。",
+        "イベントは 12{月|がつ}25{日|にち}までです。"
+      ],
+      "vocab": [
+        {
+          "word": "ひかり",
+          "meaning": {
+            "fr": "lumière",
+            "en": "light"
+          }
+        },
+        {
+          "word": "たてもの",
+          "meaning": {
+            "fr": "bâtiment",
+            "en": "building"
+          }
+        },
+        {
+          "word": "かべ",
+          "meaning": {
+            "fr": "mur",
+            "en": "wall"
+          }
+        },
+        {
+          "word": "ゆき",
+          "meaning": {
+            "fr": "neige",
+            "en": "snow"
+          }
+        },
+        {
+          "word": "ほし",
+          "meaning": {
+            "fr": "étoile",
+            "en": "star"
+          }
+        },
+        {
+          "word": "かしゅ",
+          "meaning": {
+            "fr": "chanteur, chanteuse",
+            "en": "singer"
+          }
+        },
+        {
+          "word": "うたう",
+          "meaning": {
+            "fr": "chanter",
+            "en": "to sing"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "イベントは どこで はじまりましたか。",
+          "choices": [
+            "{東京|とうきょう}",
+            "{大阪|おおさか}",
+            "{京都|きょうと}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'événement a commencé à Osaka.",
+            "en": "The event started in Osaka."
+          }
+        },
+        {
+          "question": "かべに なにが うつりますか。",
+          "choices": [
+            "きれいな え",
+            "ふるい くるま",
+            "おおきな さかな"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "On projette de belles images sur le mur.",
+            "en": "Beautiful pictures are projected on the wall."
+          }
+        },
+        {
+          "question": "イベントは いつまでですか。",
+          "choices": [
+            "12{月|がつ}11{日|にち}",
+            "12{月|がつ}31{日|にち}",
+            "12{月|がつ}25{日|にち}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le spectacle dure jusqu'au 25 décembre.",
+            "en": "The show runs until December 25."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{大阪|おおさか}の{古|ふる}い{建物|たてもの}にクリスマスの{映像|えいぞう}",
+      "paragraphs": [
+        "12{月|がつ}11{日|にち}、{大阪市|おおさかし}の{中央公会堂|ちゅうおうこうかいどう}で、プロジェクションマッピングが{始|はじ}まりました。",
+        "プロジェクションマッピングは、{建物|たてもの}の{壁|かべ}に{映像|えいぞう}を{映|うつ}すショーです。",
+        "{壁|かべ}には、{光|ひか}る{窓|まど}や{雪|ゆき}や{星|ほし}、{空|そら}を{走|はし}るサンタクロースが{出|で}てきます。",
+        "{始|はじ}まりの{日|ひ}には、{人気|にんき}の{歌手|かしゅ}コブクロが{来|き}て、「{流星|りゅうせい}」という{歌|うた}を{歌|うた}いました。",
+        "{今年|ことし}は、ユニバーサル・スタジオ・ジャパン（USJ）のキャラクターも{壁|かべ}に{出|で}てきます。",
+        "ショーは{毎日|まいにち}{夕方|ゆうがた}5{時|じ}30{分|ぷん}から{夜|よる}9{時|じ}30{分|ぷん}まで{見|み}ることができます。"
+      ],
+      "vocab": [
+        {
+          "word": "{建物|たてもの}",
+          "meaning": {
+            "fr": "bâtiment",
+            "en": "building"
+          }
+        },
+        {
+          "word": "{映像|えいぞう}",
+          "meaning": {
+            "fr": "images, vidéo",
+            "en": "images, video"
+          }
+        },
+        {
+          "word": "{映|うつ}す",
+          "meaning": {
+            "fr": "projeter",
+            "en": "to project"
+          }
+        },
+        {
+          "word": "{窓|まど}",
+          "meaning": {
+            "fr": "fenêtre",
+            "en": "window"
+          }
+        },
+        {
+          "word": "{歌手|かしゅ}",
+          "meaning": {
+            "fr": "chanteur",
+            "en": "singer"
+          }
+        },
+        {
+          "word": "{人気|にんき}",
+          "meaning": {
+            "fr": "populaire",
+            "en": "popular"
+          }
+        },
+        {
+          "word": "{夕方|ゆうがた}",
+          "meaning": {
+            "fr": "fin d'après-midi",
+            "en": "early evening"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "プロジェクションマッピングは{何|なん}ですか。",
+          "choices": [
+            "{壁|かべ}に{映像|えいぞう}を{映|うつ}すショー",
+            "{川|かわ}で{見|み}る{花火|はなび}",
+            "{雪|ゆき}で{作|つく}る{家|いえ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est un spectacle d'images projetées sur un mur.",
+            "en": "It is a show that projects images onto a wall."
+          }
+        },
+        {
+          "question": "{始|はじ}まりの{日|ひ}に{歌|うた}を{歌|うた}ったのはだれですか。",
+          "choices": [
+            "USJのキャラクター",
+            "サンタクロース",
+            "コブクロ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le duo Kobukuro a chanté le premier soir.",
+            "en": "The duo Kobukuro sang on the first night."
+          }
+        },
+        {
+          "question": "{今年|ことし}、{新|あたら}しく{出|で}てくるのは{何|なん}ですか。",
+          "choices": [
+            "{動物園|どうぶつえん}の{動物|どうぶつ}",
+            "USJのキャラクター",
+            "{古|ふる}い{電車|でんしゃ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Cette année, les personnages d'USJ font leur apparition.",
+            "en": "This year, USJ characters appear."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "{中央公会堂|ちゅうおうこうかいどう}で{光|ひかり}のショー開幕　コブクロが{生|なま}で「{流星|りゅうせい}」",
+      "paragraphs": [
+        "{大阪|おおさか}の{冬|ふゆ}の{風物詩|ふうぶつし}、{大阪市中央公会堂|おおさかしちゅうおうこうかいどう}のプロジェクションマッピングが12{月|がつ}11{日|にち}に{始|はじ}まった。{点灯式|てんとうしき}には、メジャーデビュー25{周年|しゅうねん}を{迎|むか}えたコブクロが{登場|とうじょう}し、ヒット{曲|きょく}「{流星|りゅうせい}」を{生|なま}で{歌|うた}った。{二人|ふたり}は「{外|そと}で{暗|くら}い{中|なか}で{歌|うた}ったことはほとんどないかもしれない。すごく{気持|きも}ちいい」と{笑顔|えがお}を{見|み}せた。",
+        "このショーは「OSAKA{光|ひかり}のルネサンス2026」の{中心|ちゅうしん}となるイベントで、{重要文化財|じゅうようぶんかざい}の{美|うつく}しい{壁|かべ}をスクリーンとして{使|つか}う。{今年|ことし}は{通常|つうじょう}のプログラムに{加|くわ}えて、USJとのコラボも{上映|じょうえい}される。{期間|きかん}は12{月|がつ}25{日|にち}までで、{雨|あめ}でも{行|おこな}われるという。"
+      ],
+      "vocab": [
+        {
+          "word": "{風物詩|ふうぶつし}",
+          "meaning": {
+            "fr": "tradition de saison",
+            "en": "seasonal tradition"
+          }
+        },
+        {
+          "word": "{点灯式|てんとうしき}",
+          "meaning": {
+            "fr": "cérémonie d'allumage",
+            "en": "lighting ceremony"
+          }
+        },
+        {
+          "word": "{登場|とうじょう}する",
+          "meaning": {
+            "fr": "apparaître, monter sur scène",
+            "en": "to appear"
+          }
+        },
+        {
+          "word": "{生|なま}で",
+          "meaning": {
+            "fr": "en direct, en live",
+            "en": "live"
+          }
+        },
+        {
+          "word": "{重要文化財|じゅうようぶんかざい}",
+          "meaning": {
+            "fr": "bien culturel important",
+            "en": "important cultural property"
+          }
+        },
+        {
+          "word": "{上映|じょうえい}する",
+          "meaning": {
+            "fr": "projeter, diffuser",
+            "en": "to screen"
+          }
+        },
+        {
+          "word": "{期間|きかん}",
+          "meaning": {
+            "fr": "période",
+            "en": "period"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "コブクロは{今年|ことし}、デビュー{何周年|なんしゅうねん}ですか。",
+          "choices": [
+            "10{周年|しゅうねん}",
+            "25{周年|しゅうねん}",
+            "50{周年|しゅうねん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Kobukuro fête ses 25 ans de carrière.",
+            "en": "Kobukuro celebrates 25 years since debut."
+          }
+        },
+        {
+          "question": "ショーのスクリーンになるのは{何|なん}ですか。",
+          "choices": [
+            "{重要文化財|じゅうようぶんかざい}の{壁|かべ}",
+            "{川|かわ}の{水|みず}",
+            "{大|おお}きなテレビ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "On utilise la façade du bâtiment classé comme écran.",
+            "en": "The wall of the cultural property is used as a screen."
+          }
+        },
+        {
+          "question": "{雨|あめ}の{日|ひ}はどうなりますか。",
+          "choices": [
+            "{中止|ちゅうし}になる",
+            "{次|つぎ}の{日|ひ}になる",
+            "{雨|あめ}でも{行|おこな}われる"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le spectacle a lieu même sous la pluie.",
+            "en": "The show goes on even in the rain."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{歴史的建築|れきしてきけんちく}が{光|ひかり}のキャンバスに　{大阪|おおさか}・{中央公会堂|ちゅうおうこうかいどう}でUSJとのコラボ{映像|えいぞう}も",
+      "paragraphs": [
+        "{大阪|おおさか}の{冬|ふゆ}を{彩|いろど}る{恒例|こうれい}のイベント、{大阪市中央公会堂|おおさかしちゅうおうこうかいどう}のプロジェクションマッピングが12{月|がつ}11{日|にち}に{開幕|かいまく}した。{点灯式|てんとうしき}には「{大阪来|おおさかき}てな{大使|たいし}」を{務|つと}めるコブクロが{登場|とうじょう}し、{代表曲|だいひょうきょく}「{流星|りゅうせい}」を{披露|ひろう}。カウントダウンで{会場|かいじょう}を{盛|も}り{上|あ}げた。",
+        "このイベントは「OSAKA{光|ひかり}のルネサンス2026」の{目玉|めだま}の{一|ひと}つだ。ネオ・ルネサンス{様式|ようしき}の{壁面|へきめん}をスクリーンに{見立|みた}て、「{大阪|おおさか}、{光|ひかり}の{祝夜祭|しゅくやさい}」をテーマに、きらめく{窓|まど}や{降|ふ}り{注|そそ}ぐ{雪|ゆき}と{星|ほし}、{夜空|よぞら}を{駆|か}けるサンタクロースなどが{次々|つぎつぎ}と{映|うつ}し{出|だ}される。",
+        "{今年|ことし}ならではの{見|み}どころは、ユニバーサル・スタジオ・ジャパンとの{連携|れんけい}プログラムだ。Vaundyが{書|か}き{下|お}ろしたパーク25{周年|しゅうねん}のテーマソングに{合|あ}わせ、おなじみのキャラクターや{人気|にんき}アトラクションが{壁面|へきめん}に{登場|とうじょう}する。{上映|じょうえい}は25{日|にち}まで、{毎日|まいにち}17{時|じ}30{分|ぷん}から21{時|じ}30{分|ぷん}までとなっている。"
+      ],
+      "vocab": [
+        {
+          "word": "{恒例|こうれい}",
+          "meaning": {
+            "fr": "habituel, annuel",
+            "en": "customary, annual"
+          }
+        },
+        {
+          "word": "{開幕|かいまく}する",
+          "meaning": {
+            "fr": "s'ouvrir, commencer",
+            "en": "to open, to begin"
+          }
+        },
+        {
+          "word": "{披露|ひろう}する",
+          "meaning": {
+            "fr": "présenter, interpréter",
+            "en": "to perform, to show"
+          }
+        },
+        {
+          "word": "{目玉|めだま}",
+          "meaning": {
+            "fr": "attraction phare",
+            "en": "main attraction"
+          }
+        },
+        {
+          "word": "{見立|みた}てる",
+          "meaning": {
+            "fr": "considérer comme, utiliser en guise de",
+            "en": "to treat as"
+          }
+        },
+        {
+          "word": "{連携|れんけい}",
+          "meaning": {
+            "fr": "collaboration",
+            "en": "collaboration"
+          }
+        },
+        {
+          "word": "{書|か}き{下|お}ろす",
+          "meaning": {
+            "fr": "écrire spécialement",
+            "en": "to write specially"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "コブクロは{点灯式|てんとうしき}で{何|なに}をしましたか。",
+          "choices": [
+            "「{流星|りゅうせい}」を{歌|うた}った",
+            "{映像|えいぞう}を{作|つく}った",
+            "USJのアトラクションに{乗|の}った"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Kobukuro a chanté « Ryūsei » et lancé le compte à rebours.",
+            "en": "Kobukuro sang \"Ryusei\" and led the countdown."
+          }
+        },
+        {
+          "question": "USJのテーマソングを{書|か}いたのはだれですか。",
+          "choices": [
+            "コブクロ",
+            "Vaundy",
+            "サンタクロース"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La chanson des 25 ans d'USJ a été écrite par Vaundy.",
+            "en": "Vaundy wrote USJ's 25th anniversary song."
+          }
+        },
+        {
+          "question": "{公会堂|こうかいどう}の{壁面|へきめん}は{何|なに}{様式|ようしき}ですか。",
+          "choices": [
+            "{和風|わふう}{様式|ようしき}",
+            "ゴシック{様式|ようしき}",
+            "ネオ・ルネサンス{様式|ようしき}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La façade est de style néo-Renaissance.",
+            "en": "The facade is neo-Renaissance style."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{重文|じゅうぶん}の{壁面|へきめん}に{冬|ふゆ}の{光|ひかり}の{祝祭|しゅくさい}　{中之島|なかのしま}でプロジェクションマッピング{開幕|かいまく}、USJ{連携|れんけい}{企画|きかく}も",
+      "paragraphs": [
+        "{大阪|おおさか}・{中之島|なかのしま}の{冬|ふゆ}の{風物詩|ふうぶつし}として{定着|ていちゃく}した{大阪市中央公会堂|おおさかしちゅうおうこうかいどう}のプロジェクションマッピングが11{日|にち}、{幕|まく}を{開|あ}けた。{点灯式|てんとうしき}にはメジャーデビュー25{周年|しゅうねん}の{節目|ふしめ}を{迎|むか}えたコブクロが{駆|か}けつけ、{代表曲|だいひょうきょく}「{流星|りゅうせい}」を{生|なま}で{披露|ひろう}。「{屋外|おくがい}の{暗|くら}がりで{歌|うた}ったことはほとんどないかもしれない」と{感慨|かんがい}を{口|くち}にしつつ、カウントダウンで{観衆|かんしゅう}を{沸|わ}かせた。",
+        "{同|どう}イベントは、{大阪|おおさか}・{光|ひかり}の{饗宴|きょうえん}{実行委員会|じっこういいんかい}が{主催|しゅさい}する「OSAKA{光|ひかり}のルネサンス2026」の{中核|ちゅうかく}をなす{催|もよお}しだ。{国|くに}の{重要文化財|じゅうようぶんかざい}に{指定|してい}されたネオ・ルネサンス{様式|ようしき}の{壁面|へきめん}をスクリーンに{見立|みた}て、「{大阪|おおさか}、{光|ひかり}の{祝夜祭|しゅくやさい}」と{題|だい}した{壮大|そうだい}な{映像|えいぞう}を{投影|とうえい}する。{煌|きら}めく{窓|まど}や{降|ふ}りしきる{雪|ゆき}と{星|ほし}、{夜空|よぞら}を{駆|か}けるサンタクロースが、{歴史|れきし}ある{意匠|いしょう}と{重|かさ}なり{合|あ}う。",
+        "{今年|ことし}の{呼|よ}び{物|もの}は、ユニバーサル・スタジオ・ジャパンとの{連携|れんけい}プログラムだ。Vaundyが{手掛|てが}けたパーク25{周年|しゅうねん}のテーマソング「Destiny Journeys」に{乗|の}せ、{同|どう}パークのキャラクターや{人気|にんき}アトラクションが{次々|つぎつぎ}と{壁面|へきめん}を{彩|いろど}る。{伝統|でんとう}{建築|けんちく}と{最先端|さいせんたん}の{娯楽|ごらく}が{融合|ゆうごう}した、{今季|こんき}{限|かぎ}りの{演出|えんしゅつ}といえる。",
+        "{会期|かいき}は25{日|にち}まで。{毎日|まいにち}{午後|ごご}5{時|じ}30{分|ぷん}から9{時|じ}30{分|ぷん}まで、12{分|ふん}ごとに{上映|じょうえい}される。{雨天|うてん}{決行|けっこう}だが、{荒天|こうてん}{時|じ}は{一時|いちじ}{中断|ちゅうだん}や{中止|ちゅうし}もあり{得|え}るという。"
+      ],
+      "vocab": [
+        {
+          "word": "{定着|ていちゃく}する",
+          "meaning": {
+            "fr": "s'ancrer, devenir une habitude",
+            "en": "to become established"
+          }
+        },
+        {
+          "word": "{節目|ふしめ}",
+          "meaning": {
+            "fr": "étape marquante",
+            "en": "milestone"
+          }
+        },
+        {
+          "word": "{観衆|かんしゅう}を{沸|わ}かせる",
+          "meaning": {
+            "fr": "enthousiasmer le public",
+            "en": "to excite the crowd"
+          }
+        },
+        {
+          "word": "{中核|ちゅうかく}をなす",
+          "meaning": {
+            "fr": "constituer le cœur",
+            "en": "to form the core"
+          }
+        },
+        {
+          "word": "{投影|とうえい}する",
+          "meaning": {
+            "fr": "projeter",
+            "en": "to project"
+          }
+        },
+        {
+          "word": "{呼|よ}び{物|もの}",
+          "meaning": {
+            "fr": "clou du spectacle",
+            "en": "highlight"
+          }
+        },
+        {
+          "word": "{雨天決行|うてんけっこう}",
+          "meaning": {
+            "fr": "maintenu même sous la pluie",
+            "en": "held rain or shine"
+          }
+        },
+        {
+          "word": "{荒天|こうてん}",
+          "meaning": {
+            "fr": "tempête, mauvais temps",
+            "en": "stormy weather"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このプロジェクションマッピングを{含|ふく}むイベント{全体|ぜんたい}の{名称|めいしょう}は{何|なに}か。",
+          "choices": [
+            "OSAKA{光|ひかり}のルネサンス2026",
+            "{大阪|おおさか}・{光|ひかり}の{饗宴|きょうえん}{実行委員会|じっこういいんかい}",
+            "Destiny Journeys"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le spectacle fait partie de « OSAKA Hikari no Renaissance 2026 ».",
+            "en": "The show is part of \"OSAKA Hikari no Renaissance 2026\"."
+          }
+        },
+        {
+          "question": "{記事|きじ}によると、USJ{連携|れんけい}プログラムはどのような{演出|えんしゅつ}か。",
+          "choices": [
+            "{例年|れいねん}{通|どお}りの{定番|ていばん}{企画|きかく}",
+            "{今季|こんき}{限|かぎ}りの{特別|とくべつ}な{演出|えんしゅつ}",
+            "{来年|らいねん}から{始|はじ}まる{企画|きかく}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La collaboration avec USJ n'existe que cette saison.",
+            "en": "The USJ program is a one-season special."
+          }
+        },
+        {
+          "question": "{荒天|こうてん}の{場合|ばあい}、ショーはどうなる{可能性|かのうせい}があるか。",
+          "choices": [
+            "{必|かなら}ず{延期|えんき}される",
+            "{会場|かいじょう}が{変更|へんこう}される",
+            "{一時|いちじ}{中断|ちゅうだん}や{中止|ちゅうし}となる"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "En cas de tempête, la séance peut être interrompue ou annulée.",
+            "en": "In stormy weather it may be paused or cancelled."
+          }
+        }
+      ]
+    }
+  }
+}
