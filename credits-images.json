@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-13",
+      "file": "cover.webp",
+      "credit": "Photo : Raita Futo / CC BY 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Zao_onsen_ski_area_(51843960715).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Zao_onsen_ski_area_%2851843960715%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Raita Futo from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-12",
       "file": "cover.webp",
       "credit": "Photo : Mc681 / CC BY-SA 4.0",

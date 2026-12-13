@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-13",
+  "newsDate": "2026-12-12",
+  "category": "meteo",
+  "title": "Zao fête l'ouverture du ski... mais pas une seule piste n'est ouverte !",
+  "summary": {
+    "fr": "Le 12 décembre, la station de Zao Onsen (Yamagata) a fait sa fête d'ouverture comme prévu, mais faute de neige, aucune piste n'était skiable. Le même jour, la station d'Appi (Iwate) a enfin ouvert, avec une semaine de retard et un seul télésiège.",
+    "en": "On December 12, Zao Onsen ski resort (Yamagata) held its opening ceremony as planned, but with too little snow, no slope could be skied. The same day, Appi (Iwate) finally opened, one week late and with a single lift."
+  },
+  "sources": [
+    {
+      "name": "TRILL, 11 décembre 2026 (annonce de l'office du tourisme de Zao Onsen)",
+      "url": "https://trilltrill.jp/articles/5191796"
+    },
+    {
+      "name": "Station de ski d'Appi Kogen (site officiel), 11 décembre 2026",
+      "url": "https://appi.co.jp/snow-mountain-resort/news/2026/20261211news/"
+    },
+    {
+      "name": "TimeToJapan, point neige du 12 décembre 2026",
+      "url": "https://www.timetojapan.com/snow-season-forecast"
+    },
+    {
+      "name": "TV Asahi, 10 décembre 2026",
+      "url": "https://news.tv-asahi.co.jp/news_society/articles/900206371.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Les pistes du domaine skiable de Zao Onsen, dans la préfecture de Yamagata, recouvertes d'une épaisse neige blanche en plein hiver",
+      "caption": "Zao Onsen bien enneigé, ici en février 2021. Cette année, la neige se fait attendre !",
+      "credit": "Photo : Raita Futo / CC BY 2.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Zao_onsen_ski_area_(51843960715).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Zao_onsen_ski_area_%2851843960715%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Raita Futo from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "スキーじょうが あきました。でも ゆきが ありません！",
+      "paragraphs": [
+        "12{月|がつ}12{日|にち}は、スキーの シーズンが はじまる {日|ひ}でした。",
+        "やまがたけんの ざおうでは、スキーじょうの おまつりが ありました。",
+        "でも、ゆきが すくないです。だれも すべることが できませんでした。",
+        "いわてけんの あっぴでは、{一週間|いっしゅうかん} おそく スキーじょうが あきました。",
+        "みんな ゆきを まっています。"
+      ],
+      "vocab": [
+        {
+          "word": "スキーじょう",
+          "meaning": {
+            "fr": "station de ski",
+            "en": "ski resort"
+          }
+        },
+        {
+          "word": "ゆき",
+          "meaning": {
+            "fr": "neige",
+            "en": "snow"
+          }
+        },
+        {
+          "word": "すくない",
+          "meaning": {
+            "fr": "peu nombreux, peu",
+            "en": "few, little"
+          }
+        },
+        {
+          "word": "すべる",
+          "meaning": {
+            "fr": "glisser, skier",
+            "en": "to slide, to ski"
+          }
+        },
+        {
+          "word": "おそく",
+          "meaning": {
+            "fr": "en retard, tard",
+            "en": "late"
+          }
+        },
+        {
+          "word": "まつ",
+          "meaning": {
+            "fr": "attendre",
+            "en": "to wait"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ざおうで スキーが できましたか。",
+          "choices": [
+            "はい、できました",
+            "いいえ、できませんでした",
+            "わかりません"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Non : il n'y avait pas assez de neige, personne n'a pu skier.",
+            "en": "No: there was not enough snow, nobody could ski."
+          }
+        },
+        {
+          "question": "あっぴの スキーじょうは どう なりましたか。",
+          "choices": [
+            "{一週間|いっしゅうかん} おそく あきました",
+            "あきませんでした",
+            "{一週間|いっしゅうかん} はやく あきました"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La station d'Appi a ouvert avec une semaine de retard.",
+            "en": "Appi ski resort opened one week late."
+          }
+        },
+        {
+          "question": "みんなは なにを まっていますか。",
+          "choices": [
+            "あめ",
+            "はる",
+            "ゆき"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Tout le monde attend la neige.",
+            "en": "Everyone is waiting for snow."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{雪|ゆき}が{足|た}りない！{滑|すべ}れない「スキー{場|じょう}{開|びら}き」",
+      "paragraphs": [
+        "12{月|がつ}12{日|にち}、{山形県|やまがたけん}の{蔵王温泉|ざおうおんせん}スキー{場|じょう}で、「スキー{場|じょう}{開|びら}き」の{式|しき}がありました。",
+        "けがをしないで{楽|たの}しく{滑|すべ}れるように、みんなでお{祈|いの}りをする{式|しき}です。",
+        "でも、{今年|ことし}は{雪|ゆき}が{足|た}りなくて、どのコースも{滑|すべ}ることができませんでした。",
+        "12{月|がつ}の{初|はじ}めに{暖|あたた}かい{日|ひ}が{続|つづ}いて、{雪|ゆき}がとけてしまったのです。",
+        "{岩手県|いわてけん}の{安比高原|あっぴこうげん}スキー{場|じょう}は、{予定|よてい}より1{週間|しゅうかん}{遅|おく}れて、この{日|ひ}にやっとオープンしました。",
+        "{最初|さいしょ}の{日|ひ}に{動|うご}いたリフトは、1つだけでした。",
+        "スキーが{好|す}きな{人|ひと}たちは、{早|はや}く{雪|ゆき}が{降|ふ}ってほしいと{思|おも}っています。"
+      ],
+      "vocab": [
+        {
+          "word": "お{祈|いの}り",
+          "meaning": {
+            "fr": "prière",
+            "en": "prayer"
+          }
+        },
+        {
+          "word": "{足|た}りない",
+          "meaning": {
+            "fr": "ne pas suffire, manquer",
+            "en": "to be not enough"
+          }
+        },
+        {
+          "word": "{滑|すべ}る",
+          "meaning": {
+            "fr": "glisser, skier",
+            "en": "to slide, to ski"
+          }
+        },
+        {
+          "word": "とける",
+          "meaning": {
+            "fr": "fondre",
+            "en": "to melt"
+          }
+        },
+        {
+          "word": "{予定|よてい}",
+          "meaning": {
+            "fr": "prévision, programme",
+            "en": "plan, schedule"
+          }
+        },
+        {
+          "word": "{遅|おく}れる",
+          "meaning": {
+            "fr": "être en retard",
+            "en": "to be late"
+          }
+        },
+        {
+          "word": "{降|ふ}る",
+          "meaning": {
+            "fr": "tomber (pluie, neige)",
+            "en": "to fall (rain, snow)"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{蔵王温泉|ざおうおんせん}スキー{場|じょう}で、できなかったことは{何|なん}ですか。",
+          "choices": [
+            "{式|しき}をすること",
+            "{滑|すべ}ること",
+            "お{祈|いの}りをすること"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La cérémonie a bien eu lieu, mais on ne pouvait pas skier.",
+            "en": "The ceremony took place, but nobody could ski."
+          }
+        },
+        {
+          "question": "どうして{雪|ゆき}がとけてしまいましたか。",
+          "choices": [
+            "{暖|あたた}かい{日|ひ}が{続|つづ}いたから",
+            "{風|かぜ}が{強|つよ}かったから",
+            "{人|ひと}が{多|おお}すぎたから"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Des journées douces se sont enchaînées début décembre.",
+            "en": "Warm days continued in early December."
+          }
+        },
+        {
+          "question": "{安比高原|あっぴこうげん}スキー{場|じょう}は、{予定|よてい}よりどのくらい{遅|おく}れましたか。",
+          "choices": [
+            "1{日|にち}",
+            "1か{月|げつ}",
+            "1{週間|しゅうかん}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Prévue le 5 décembre, l'ouverture a eu lieu le 12 : une semaine de retard.",
+            "en": "Planned for December 5, it opened on the 12th: one week late."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "{雪不足|ゆきぶそく}で{全|ぜん}コース{滑走|かっそう}できず　{蔵王|ざおう}で「スキー{場|じょう}{開|びら}き」",
+      "paragraphs": [
+        "12{月|がつ}12{日|にち}、{山形県|やまがたけん}の{蔵王温泉|ざおうおんせん}スキー{場|じょう}で、{毎年|まいとし}{恒例|こうれい}の「スキー{場|じょう}{開|びら}き」が{行|おこな}われ、{冬山|ふゆやま}の{安全|あんぜん}を{祈|いの}る{安全祈願祭|あんぜんきがんさい}も{予定|よてい}どおり{開|ひら}かれた。しかし、{雪|ゆき}が{少|すく}ないため、すべてのゲレンデで{滑|すべ}ることができないままのスタートとなった。ロープウェイは{観光|かんこう}{用|よう}として{動|うご}いている。{蔵王温泉観光協会|ざおうおんせんかんこうきょうかい}はSNSで「{今後|こんご}の{雪|ゆき}に{期待|きたい}しましょう！」と{呼|よ}びかけている。",
+        "12{月|がつ}の{初|はじ}めは{全国|ぜんこく}で{気温|きおん}の{高|たか}い{日|ひ}が{続|つづ}き、{各地|かくち}のスキー{場|じょう}では、一{度|ど}{積|つ}もった{雪|ゆき}がとけてしまった。{岩手県|いわてけん}の{安比高原|あっぴこうげん}スキー{場|じょう}は、{雪不足|ゆきぶそく}でオープンを12{月|がつ}5{日|か}から1{週間|しゅうかん}{延期|えんき}し、12{日|にち}にようやく{営業|えいぎょう}を{始|はじ}めた。{初日|しょにち}に{動|うご}いたリフトは1{本|ぽん}だけで、リフト{券|けん}も{特別|とくべつ}に2200{円|えん}だった。"
+      ],
+      "vocab": [
+        {
+          "word": "{恒例|こうれい}",
+          "meaning": {
+            "fr": "habituel, traditionnel",
+            "en": "customary, annual"
+          }
+        },
+        {
+          "word": "{安全|あんぜん}",
+          "meaning": {
+            "fr": "sécurité",
+            "en": "safety"
+          }
+        },
+        {
+          "word": "{祈|いの}る",
+          "meaning": {
+            "fr": "prier",
+            "en": "to pray"
+          }
+        },
+        {
+          "word": "{雪不足|ゆきぶそく}",
+          "meaning": {
+            "fr": "manque de neige",
+            "en": "lack of snow"
+          }
+        },
+        {
+          "word": "{延期|えんき}する",
+          "meaning": {
+            "fr": "reporter",
+            "en": "to postpone"
+          }
+        },
+        {
+          "word": "ようやく",
+          "meaning": {
+            "fr": "enfin, finalement",
+            "en": "finally, at last"
+          }
+        },
+        {
+          "word": "{期待|きたい}する",
+          "meaning": {
+            "fr": "espérer, compter sur",
+            "en": "to hope for, to expect"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{安全祈願祭|あんぜんきがんさい}は、{何|なに}を{祈|いの}る{式|しき}ですか。",
+          "choices": [
+            "{冬山|ふゆやま}の{安全|あんぜん}",
+            "お{米|こめ}がたくさんとれること",
+            "{試験|しけん}に{合格|ごうかく}すること"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "On y prie pour la sécurité en montagne pendant l'hiver.",
+            "en": "People pray for safety on the winter mountain."
+          }
+        },
+        {
+          "question": "{蔵王|ざおう}で、12{日|にち}に{動|うご}いていたものは{何|なん}ですか。",
+          "choices": [
+            "すべてのリフト",
+            "{観光|かんこう}{用|よう}のロープウェイ",
+            "{何|なに}も{動|うご}いていなかった"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les téléphériques tournaient pour les touristes, mais pas pour skier.",
+            "en": "The ropeways ran for sightseeing, not for skiing."
+          }
+        },
+        {
+          "question": "{安比高原|あっぴこうげん}スキー{場|じょう}が{営業|えいぎょう}を{始|はじ}めたのはいつですか。",
+          "choices": [
+            "12{月|がつ}5{日|か}",
+            "12{月|がつ}19{日|にち}",
+            "12{月|がつ}12{日|にち}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Appi a ouvert le 12 décembre, au lieu du 5.",
+            "en": "Appi opened on December 12 instead of the 5th."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{記録的|きろくてき}な{暖|あたた}かさの{影響|えいきょう}　{滑|すべ}れない「スキー{場|じょう}{開|びら}き」",
+      "paragraphs": [
+        "{山形県|やまがたけん}の{蔵王温泉|ざおうおんせん}スキー{場|じょう}で12{日|にち}、シーズンの{幕開|まくあ}けを{告|つ}げる「スキー{場|じょう}{開|びら}き」が{行|おこな}われた。{冬山|ふゆやま}での{事故|じこ}がないよう{願|ねが}う{安全祈願祭|あんぜんきがんさい}は{予定|よてい}どおり{開|ひら}かれたものの、{積雪|せきせつ}{不足|ぶそく}のため{全|ぜん}ゲレンデが{滑走|かっそう}{不可|ふか}という{異例|いれい}の{事態|じたい}となった。{観光協会|かんこうきょうかい}は「{今後|こんご}の{雪|ゆき}に{期待|きたい}しましょう！」と{前向|まえむ}きなメッセージを{発信|はっしん}している。",
+        "{同|おな}じ{日|ひ}、{岩手県|いわてけん}の{安比高原|あっぴこうげん}スキー{場|じょう}は、{当初|とうしょ}の{予定|よてい}から1{週間|しゅうかん}{遅|おく}れてようやくオープンにこぎつけた。とはいえ、{稼働|かどう}したリフトは1{本|ぽん}のみで、{積雪|せきせつ}は20センチほど。ところどころ{地面|じめん}や{草木|くさき}が{見|み}えている{状態|じょうたい}だという。",
+        "{背景|はいけい}にあるのは、12{月|がつ}{上旬|じょうじゅん}の{記録的|きろくてき}な{暖|あたた}かさだ。{東京都心|とうきょうとしん}では8{日|か}に{気温|きおん}が20{度|ど}を{超|こ}え、{一度|いちど}{積|つ}もった{雪|ゆき}も{各地|かくち}でとけてしまった。{人工降雪機|じんこうこうせつき}は{気温|きおん}が{氷点下|ひょうてんか}にならなければ{使|つか}えないため、{打|う}つ{手|て}がない。{群馬県|ぐんまけん}のあるスキー{場|じょう}では、{雪不足|ゆきぶそく}によるオープン{延期|えんき}は10{年|ねん}ぶりだという。{年末年始|ねんまつねんし}を{前|まえ}に、{関係者|かんけいしゃ}は{本格的|ほんかくてき}な{雪|ゆき}を{待|ま}ち{望|のぞ}んでいる。"
+      ],
+      "vocab": [
+        {
+          "word": "{幕開|まくあ}け",
+          "meaning": {
+            "fr": "ouverture, lever de rideau",
+            "en": "opening, start"
+          }
+        },
+        {
+          "word": "{積雪|せきせつ}",
+          "meaning": {
+            "fr": "couche de neige",
+            "en": "snow cover"
+          }
+        },
+        {
+          "word": "{滑走|かっそう}{不可|ふか}",
+          "meaning": {
+            "fr": "ski impossible",
+            "en": "skiing not possible"
+          }
+        },
+        {
+          "word": "{異例|いれい}",
+          "meaning": {
+            "fr": "exceptionnel, inhabituel",
+            "en": "unusual, exceptional"
+          }
+        },
+        {
+          "word": "こぎつける",
+          "meaning": {
+            "fr": "parvenir enfin à",
+            "en": "to manage to reach"
+          }
+        },
+        {
+          "word": "{人工降雪機|じんこうこうせつき}",
+          "meaning": {
+            "fr": "canon à neige",
+            "en": "snow machine"
+          }
+        },
+        {
+          "word": "{氷点下|ひょうてんか}",
+          "meaning": {
+            "fr": "en dessous de zéro",
+            "en": "below freezing"
+          }
+        },
+        {
+          "word": "{待|ま}ち{望|のぞ}む",
+          "meaning": {
+            "fr": "attendre avec impatience",
+            "en": "to long for"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{蔵王温泉|ざおうおんせん}スキー{場|じょう}のスキー{場|じょう}{開|びら}きは、どのような{状況|じょうきょう}でしたか。",
+          "choices": [
+            "{式|しき}は{中止|ちゅうし}されたが、{滑走|かっそう}はできた",
+            "{式|しき}は{行|おこな}われたが、{滑走|かっそう}はできなかった",
+            "{式|しき}も{滑走|かっそう}も{延期|えんき}された"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La cérémonie a eu lieu, mais toutes les pistes étaient fermées.",
+            "en": "The ceremony took place, but all slopes were closed."
+          }
+        },
+        {
+          "question": "{人工降雪機|じんこうこうせつき}が{使|つか}えない{理由|りゆう}は{何|なん}ですか。",
+          "choices": [
+            "{電気|でんき}が{足|た}りないから",
+            "{水|みず}が{足|た}りないから",
+            "{気温|きおん}が{氷点下|ひょうてんか}にならないから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Les canons à neige ne marchent que si la température descend sous zéro.",
+            "en": "Snow machines only work when it is below freezing."
+          }
+        },
+        {
+          "question": "{安比高原|あっぴこうげん}スキー{場|じょう}のオープン{初日|しょにち}について、{正|ただ}しいものはどれですか。",
+          "choices": [
+            "リフトは1{本|ぽん}だけ{動|うご}いた",
+            "すべてのコースが{滑|すべ}れた",
+            "{積雪|せきせつ}は2メートルあった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un seul télésiège tournait, sur environ 20 cm de neige.",
+            "en": "Only one lift ran, on about 20 cm of snow."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{暖冬|だんとう}でスキー{場|じょう}{開|びら}きも「{滑走|かっそう}{不可|ふか}」　{雪|ゆき}{待|ま}ちのゲレンデ、{書|か}き{入|い}れ{時|どき}を{前|まえ}に{気|き}をもむ",
+      "paragraphs": [
+        "{山形県|やまがたけん}の{蔵王温泉|ざおうおんせん}スキー{場|じょう}で12{日|にち}、{恒例|こうれい}の「スキー{場|じょう}{開|びら}き」が{行|おこな}われ、{関係者|かんけいしゃ}がシーズン{中|ちゅう}の{安全|あんぜん}を{祈願|きがん}した。ただ、{記録的|きろくてき}な{暖|あたた}かさで{積雪|せきせつ}が{伸|の}び{悩|なや}み、{当日|とうじつ}は{全|ぜん}ゲレンデが{滑走|かっそう}{不可|ふか}という{異例|いれい}の{船出|ふなで}となった。ロープウェイは{観光|かんこう}{目的|もくてき}に{限|かぎ}って{運行|うんこう}しており、{地元|じもと}の{観光協会|かんこうきょうかい}は「{今後|こんご}の{雪|ゆき}に{期待|きたい}しましょう」と{呼|よ}びかけている。",
+        "{東北|とうほく}では{同日|どうじつ}、{岩手県|いわてけん}の{安比高原|あっぴこうげん}スキー{場|じょう}が、{雪不足|ゆきぶそく}を{理由|りゆう}に{当初予定|とうしょよてい}の5{日|か}から1{週間|しゅうかん}{延期|えんき}していた{営業|えいぎょう}をようやく{開始|かいし}した。もっとも、{稼働|かどう}したのはリフト1{基|き}にとどまり、{初日|しょにち}に{限|かぎ}ってリフト{券|けん}を2200{円|えん}の{特別価格|とくべつかかく}とする{苦肉|くにく}の{策|さく}も{講|こう}じられた。",
+        "12{月|がつ}{上旬|じょうじゅん}は{全国的|ぜんこくてき}に{季節外|きせつはず}れの{高温|こうおん}が{続|つづ}き、{東京都心|とうきょうとしん}では{最高気温|さいこうきおん}が20{度|ど}を{上回|うわまわ}った。11{月|がつ}{下旬|げじゅん}に{積|つ}もった{雪|ゆき}が{解|と}けたゲレンデも{少|すく}なくなく、{氷点下|ひょうてんか}でなければ{稼働|かどう}できない{人工降雪機|じんこうこうせつき}も{出番|でばん}がないままだ。{群馬県|ぐんまけん}では、{雪不足|ゆきぶそく}によるオープン{延期|えんき}が10{年|ねん}ぶりというスキー{場|じょう}もある。",
+        "10{日|か}{以降|いこう}は{寒気|かんき}が{流|なが}れ{込|こ}み、{北海道|ほっかいどう}では{今季|こんき}{最低|さいてい}の{氷点下|ひょうてんか}22.6{度|ど}を{観測|かんそく}するなど、ようやく{冬|ふゆ}らしさが{戻|もど}りつつある。{年末年始|ねんまつねんし}の{書|か}き{入|い}れ{時|どき}を{目前|もくぜん}に{控|ひか}え、{各地|かくち}のスキー{場|じょう}は{空模様|そらもよう}を{見守|みまも}る{日々|ひび}が{続|つづ}きそうだ。"
+      ],
+      "vocab": [
+        {
+          "word": "{暖冬|だんとう}",
+          "meaning": {
+            "fr": "hiver doux",
+            "en": "mild winter"
+          }
+        },
+        {
+          "word": "{伸|の}び{悩|なや}む",
+          "meaning": {
+            "fr": "stagner, peiner à progresser",
+            "en": "to stagnate"
+          }
+        },
+        {
+          "word": "{船出|ふなで}",
+          "meaning": {
+            "fr": "départ, lancement",
+            "en": "start, launch"
+          }
+        },
+        {
+          "word": "{苦肉|くにく}の{策|さく}",
+          "meaning": {
+            "fr": "solution de dernier recours",
+            "en": "desperate measure"
+          }
+        },
+        {
+          "word": "{書|か}き{入|い}れ{時|どき}",
+          "meaning": {
+            "fr": "haute saison commerciale",
+            "en": "peak business season"
+          }
+        },
+        {
+          "word": "{気|き}をもむ",
+          "meaning": {
+            "fr": "s'inquiéter, se ronger les sangs",
+            "en": "to fret, to worry"
+          }
+        },
+        {
+          "word": "{出番|でばん}",
+          "meaning": {
+            "fr": "tour d'entrer en scène",
+            "en": "one's turn, time to act"
+          }
+        },
+        {
+          "word": "{目前|もくぜん}に{控|ひか}える",
+          "meaning": {
+            "fr": "être imminent",
+            "en": "to be just ahead"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{蔵王温泉|ざおうおんせん}スキー{場|じょう}の12{日|にち}の{様子|ようす}として{正|ただ}しいものはどれか。",
+          "choices": [
+            "{安全祈願|あんぜんきがん}は{行|おこな}われたが、{全|ぜん}ゲレンデで{滑走|かっそう}できなかった",
+            "{雪|ゆき}が{多|おお}すぎてロープウェイが{止|と}まった",
+            "{安全祈願|あんぜんきがん}が{雪不足|ゆきぶそく}で{中止|ちゅうし}された"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La prière pour la sécurité a eu lieu, mais aucune piste n'était skiable.",
+            "en": "The safety ceremony was held, but no slope was skiable."
+          }
+        },
+        {
+          "question": "{安比高原|あっぴこうげん}スキー{場|じょう}の「{苦肉|くにく}の{策|さく}」とは{何|なに}か。",
+          "choices": [
+            "{営業|えいぎょう}を{来年|らいねん}まで{見送|みおく}ること",
+            "{初日|しょにち}のリフト{券|けん}を{特別価格|とくべつかかく}にすること",
+            "{人工降雪機|じんこうこうせつき}を{増|ふ}やすこと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le premier jour, le forfait était vendu au prix spécial de 2200 yens.",
+            "en": "On the first day, lift tickets were sold at a special price of 2,200 yen."
+          }
+        },
+        {
+          "question": "{記事|きじ}の{最後|さいご}で、スキー{場|じょう}が「{空模様|そらもよう}を{見守|みまも}る」のはなぜか。",
+          "choices": [
+            "{雨|あめ}で{客|きゃく}が{来|こ}ないから",
+            "{観光協会|かんこうきょうかい}に{言|い}われたから",
+            "{年末年始|ねんまつねんし}の{書|か}き{入|い}れ{時|どき}が{近|ちか}いから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Les fêtes de fin d'année, période la plus rentable, approchent : tout le monde espère de la neige d'ici là.",
+            "en": "The busy year-end holidays are near, so everyone hopes for snow by then."
+          }
+        }
+      ]
+    }
+  }
+}

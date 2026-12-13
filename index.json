@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-13",
+      "title": "Zao fête l'ouverture du ski... mais pas une seule piste n'est ouverte !",
+      "category": "meteo",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-12",
       "title": "Osaka : un bâtiment centenaire devient écran géant, avec Kobukuro et les héros d'USJ !",
       "category": "culture",
