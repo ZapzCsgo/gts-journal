@@ -1,0 +1,567 @@
+{
+  "date": "2026-12-14",
+  "newsDate": "2026-12-13",
+  "category": "culture",
+  "title": "« Omedetō-san dosu ! » : à Kyoto, les maiko lancent déjà la nouvelle année",
+  "summary": {
+    "fr": "Le 13 décembre, jour du « kotohajime » qui ouvre les préparatifs du Nouvel An, les geiko et maiko de Gion ont rendu visite à leurs maîtres pour les remercier de l'année. Chez Yachiyo Inoue, grande maîtresse de danse et trésor national vivant, elles ont reçu un éventail de danse et quelques encouragements bien sentis.",
+    "en": "On December 13, the day of \"kotohajime\" when New Year preparations begin, the geiko and maiko of Gion visited their teachers to thank them for the year. At the home of dance master and Living National Treasure Yachiyo Inoue, they received a dance fan and some firm words of encouragement."
+  },
+  "sources": [
+    {
+      "name": "Asahi Shimbun, 13 décembre 2026",
+      "url": "https://www.asahi.com/articles/ASVDF1PSMVDFPQIP008M.html"
+    },
+    {
+      "name": "TBS NEWS DIG (MBS), 13 décembre 2026",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3153947"
+    },
+    {
+      "name": "Kyoto Kankō Navi (site officiel de la ville de Kyoto), fiche « Kotohajime »",
+      "url": "https://ja.kyoto.travel/event/single.php?event_id=5153"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Le canal Shirakawa à Gion, Kyoto, longé par l'arrière de maisons de thé traditionnelles en bois, avec de la verdure au bord de l'eau",
+      "caption": "Le canal Shirakawa et ses maisons de thé (ochaya), au cœur de Gion, le quartier des maiko.",
+      "credit": "Photo : MichaelMaggs / CC BY-SA 2.5",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Shirakara_Canal,_Gion,_Kyoto.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Shirakara_Canal%2C_Gion%2C_Kyoto.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "MichaelMaggs",
+        "license": "CC BY-SA 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{京都|きょうと}の まいこさんが 「おめでとう」と いいました",
+      "paragraphs": [
+        "12{月|がつ}13{日|にち}は 「ことはじめ」の {日|ひ}でした。",
+        "{京都|きょうと}の ぎおんで、まいこさんたちが {先生|せんせい}の うちへ いきました。",
+        "まいこさんたちは 「おめでとうさんどす」と いいました。",
+        "{先生|せんせい}は まいこさんたちに おうぎを あげました。",
+        "もうすぐ {新|あたら}しい {年|とし}です。"
+      ],
+      "vocab": [
+        {
+          "word": "まいこさん",
+          "meaning": {
+            "fr": "maiko, apprentie geisha",
+            "en": "maiko, apprentice geisha"
+          }
+        },
+        {
+          "word": "{先生|せんせい}",
+          "meaning": {
+            "fr": "professeur, maître",
+            "en": "teacher, master"
+          }
+        },
+        {
+          "word": "うち",
+          "meaning": {
+            "fr": "maison",
+            "en": "house, home"
+          }
+        },
+        {
+          "word": "いく",
+          "meaning": {
+            "fr": "aller",
+            "en": "to go"
+          }
+        },
+        {
+          "word": "おうぎ",
+          "meaning": {
+            "fr": "éventail",
+            "en": "folding fan"
+          }
+        },
+        {
+          "word": "あげる",
+          "meaning": {
+            "fr": "donner (à quelqu'un)",
+            "en": "to give"
+          }
+        },
+        {
+          "word": "{新|あたら}しい {年|とし}",
+          "meaning": {
+            "fr": "la nouvelle année",
+            "en": "the new year"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "まいこさんたちは どこへ いきましたか。",
+          "choices": [
+            "がっこう",
+            "{先生|せんせい}の うち",
+            "えき"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les maiko sont allées chez leur professeur.",
+            "en": "The maiko went to their teacher's house."
+          }
+        },
+        {
+          "question": "まいこさんたちは なんと いいましたか。",
+          "choices": [
+            "「おめでとうさんどす」",
+            "「さようなら」",
+            "「いただきます」"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Elles ont dit « omedetō-san dosu », « félicitations » en dialecte de Kyoto.",
+            "en": "They said \"omedetō-san dosu\", \"congratulations\" in Kyoto dialect."
+          }
+        },
+        {
+          "question": "{先生|せんせい}は なにを あげましたか。",
+          "choices": [
+            "おかし",
+            "はな",
+            "おうぎ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le professeur leur a donné un éventail.",
+            "en": "The teacher gave them a fan."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{京都|きょうと}・{祇園|ぎおん}で 「{事始|ことはじ}め」 {舞妓|まいこ}さんが {先生|せんせい}に あいさつ",
+      "paragraphs": [
+        "12{月|がつ}13{日|にち}は、お{正月|しょうがつ}の {準備|じゅんび}を {始|はじ}める 「{事始|ことはじ}め」の {日|ひ}です。",
+        "{京都|きょうと}の {祇園|ぎおん}では、{芸妓|げいこ}さんや {舞妓|まいこ}さんが、{踊|おど}りの {先生|せんせい}や お{茶屋|ちゃや}さんに あいさつに {行|い}きました。",
+        "{先生|せんせい}の {家|いえ}には、{舞妓|まいこ}さんたちが {送|おく}った {鏡餅|かがみもち}が {飾|かざ}って ありました。",
+        "{舞妓|まいこ}さんたちは {一人|ひとり}ずつ 「おめでとうさんどす」と {言|い}いました。",
+        "{先生|せんせい}は 「がんばってください」と {言|い}って、{踊|おど}りで {使|つか}う {扇|おうぎ}を わたしました。",
+        "5{月|がつ}に {舞妓|まいこ}さんに なったばかりの {人|ひと}は、「{来年|らいねん}は もっと {練習|れんしゅう}を がんばりたいです」と {話|はな}しました。"
+      ],
+      "vocab": [
+        {
+          "word": "{準備|じゅんび}",
+          "meaning": {
+            "fr": "préparation",
+            "en": "preparation"
+          }
+        },
+        {
+          "word": "{始|はじ}める",
+          "meaning": {
+            "fr": "commencer",
+            "en": "to begin"
+          }
+        },
+        {
+          "word": "{踊|おど}り",
+          "meaning": {
+            "fr": "danse",
+            "en": "dance"
+          }
+        },
+        {
+          "word": "{鏡餅|かがみもち}",
+          "meaning": {
+            "fr": "kagami mochi, gâteau de riz du Nouvel An",
+            "en": "kagami mochi, New Year rice cake"
+          }
+        },
+        {
+          "word": "{飾|かざ}る",
+          "meaning": {
+            "fr": "décorer, exposer",
+            "en": "to decorate, to display"
+          }
+        },
+        {
+          "word": "{一人|ひとり}ずつ",
+          "meaning": {
+            "fr": "une personne à la fois",
+            "en": "one person at a time"
+          }
+        },
+        {
+          "word": "{練習|れんしゅう}",
+          "meaning": {
+            "fr": "entraînement, pratique",
+            "en": "practice"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「{事始|ことはじ}め」は なんの {日|ひ}ですか。",
+          "choices": [
+            "お{正月|しょうがつ}の {準備|じゅんび}を {始|はじ}める {日|ひ}",
+            "{夏|なつ}の まつりの {日|ひ}",
+            "{学校|がっこう}が {始|はじ}まる {日|ひ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le kotohajime est le jour où l'on commence à préparer le Nouvel An.",
+            "en": "Kotohajime is the day when New Year preparations begin."
+          }
+        },
+        {
+          "question": "{先生|せんせい}の {家|いえ}には なにが {飾|かざ}って ありましたか。",
+          "choices": [
+            "クリスマスツリー",
+            "{鏡餅|かがみもち}",
+            "{花火|はなび}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Des kagami mochi envoyés par les geiko et les maiko étaient exposés.",
+            "en": "Kagami mochi sent by the geiko and maiko were on display."
+          }
+        },
+        {
+          "question": "5{月|がつ}に {舞妓|まいこ}さんに なった {人|ひと}は {来年|らいねん} なにを したいですか。",
+          "choices": [
+            "{旅行|りょこう}を したい",
+            "{休|やす}みたい",
+            "もっと {練習|れんしゅう}を がんばりたい"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Elle veut travailler encore plus dur à ses leçons l'an prochain.",
+            "en": "She wants to work even harder at her lessons next year."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "「おめでとうさんどす」{祇園|ぎおん}で{事始|ことはじ}め、{芸舞妓|げいまいこ}が{師匠|ししょう}に{一年|いちねん}のお{礼|れい}",
+      "paragraphs": [
+        "お{正月|しょうがつ}を{迎|むか}える{準備|じゅんび}を{始|はじ}める「{事始|ことはじ}め」の13{日|にち}、{京都|きょうと}・{祇園|ぎおん}などの{花街|かがい}では、{芸妓|げいこ}や{舞妓|まいこ}たちが{踊|おど}りの{師匠|ししょう}やなじみのお{茶屋|ちゃや}を{回|まわ}り、{一年|いちねん}のお{礼|れい}を{伝|つた}えた。{京舞|きょうまい}{井上流|いのうえりゅう}の{家元|いえもと}で、{人間国宝|にんげんこくほう}の{井上八千代|いのうえやちよ}さん（70）の{稽古場|けいこば}には、{芸舞妓|げいまいこ}から{届|とど}いた{鏡餅|かがみもち}がひな{壇|だん}に{並|なら}べられ、ひと{足|あし}{早|はや}くお{正月|しょうがつ}のような{雰囲気|ふんいき}になった。",
+        "{祇園甲部|ぎおんこうぶ}の{芸舞妓|げいまいこ}たちは{一列|いちれつ}に{並|なら}び、{一人|ひとり}ずつ{手|て}をついて「おめでとうさんどす」とあいさつした。{井上|いのうえ}さんは「{気張|きば}ってください」「{油断|ゆだん}したらあかんよ」と{声|こえ}をかけ、お{祝|いわ}いの{舞扇|まいおうぎ}を{手渡|てわた}した。5{月|がつ}に{舞妓|まいこ}になったばかりの{少女|しょうじょ}は「あっという{間|ま}でした。{来年|らいねん}は『{都|みやこ}をどり』もあるので、{気持|きも}ちを{新|あたら}しくして、もっとお{稽古|けいこ}をがんばりたい」と{話|はな}した。"
+      ],
+      "vocab": [
+        {
+          "word": "{迎|むか}える",
+          "meaning": {
+            "fr": "accueillir, se préparer à recevoir",
+            "en": "to welcome, to greet"
+          }
+        },
+        {
+          "word": "{師匠|ししょう}",
+          "meaning": {
+            "fr": "maître (d'un art)",
+            "en": "master, teacher of an art"
+          }
+        },
+        {
+          "word": "お{礼|れい}",
+          "meaning": {
+            "fr": "remerciement",
+            "en": "thanks, gratitude"
+          }
+        },
+        {
+          "word": "{人間国宝|にんげんこくほう}",
+          "meaning": {
+            "fr": "trésor national vivant",
+            "en": "Living National Treasure"
+          }
+        },
+        {
+          "word": "{稽古|けいこ}",
+          "meaning": {
+            "fr": "leçon, entraînement (arts traditionnels)",
+            "en": "practice, lesson (traditional arts)"
+          }
+        },
+        {
+          "word": "{雰囲気|ふんいき}",
+          "meaning": {
+            "fr": "ambiance",
+            "en": "atmosphere"
+          }
+        },
+        {
+          "word": "{油断|ゆだん}する",
+          "meaning": {
+            "fr": "relâcher son attention",
+            "en": "to let one's guard down"
+          }
+        },
+        {
+          "word": "あっという{間|ま}",
+          "meaning": {
+            "fr": "en un clin d'œil",
+            "en": "in the blink of an eye"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{芸舞妓|げいまいこ}たちは{何|なん}のために{師匠|ししょう}を{訪|たず}ねましたか。",
+          "choices": [
+            "{一年|いちねん}のお{礼|れい}を{伝|つた}えるため",
+            "{新|あたら}しい{着物|きもの}を{買|か}うため",
+            "{試験|しけん}を{受|う}けるため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Elles sont venues remercier leur maître pour l'année écoulée.",
+            "en": "They came to thank their master for the past year."
+          }
+        },
+        {
+          "question": "{井上八千代|いのうえやちよ}さんは{芸舞妓|げいまいこ}に{何|なに}を{手渡|てわた}しましたか。",
+          "choices": [
+            "{鏡餅|かがみもち}",
+            "{舞扇|まいおうぎ}",
+            "お{年玉|としだま}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Elle leur a remis un éventail de danse (maiōgi). Les kagami mochi, eux, venaient des geiko et des maiko.",
+            "en": "She handed them a dance fan (maiōgi). The kagami mochi came from the geiko and maiko."
+          }
+        },
+        {
+          "question": "「{油断|ゆだん}したらあかんよ」はどういう{意味|いみ}ですか。",
+          "choices": [
+            "{休|やす}んでもいいよ",
+            "もう{来|こ}なくていいよ",
+            "{気|き}を{抜|ぬ}いてはいけないよ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "En dialecte de Kyoto, cela veut dire « ne relâche pas ton attention ».",
+            "en": "In Kyoto dialect, it means \"don't let your guard down\"."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{祇園|ぎおん}に{一足|ひとあし}{早|はや}い{正月|しょうがつ}　{芸舞妓|げいまいこ}が{師匠|ししょう}のもとへ「{事始|ことはじ}め」のあいさつ",
+      "paragraphs": [
+        "{正月|しょうがつ}の{準備|じゅんび}に{取|と}りかかる「{事始|ことはじ}め」にあたる13{日|にち}、{京都市|きょうとし}の{祇園|ぎおん}をはじめとする{花街|かがい}では、{芸妓|げいこ}や{舞妓|まいこ}が{日頃|ひごろ}{世話|せわ}になっている{師匠|ししょう}やお{茶屋|ちゃや}を{訪|たず}ね、{一年|いちねん}の{感謝|かんしゃ}を{伝|つた}えるとともに、{芸事|げいごと}への{精進|しょうじん}を{誓|ちか}った。12{月|がつ}13{日|にち}を{一年|いちねん}の{区切|くぎ}りとするこの{習|なら}わしは、{花街|かがい}の{師走|しわす}を{代表|だいひょう}する{風物詩|ふうぶつし}だ。",
+        "{京舞|きょうまい}{井上流|いのうえりゅう}五{世|せい}{家元|いえもと}で{人間国宝|にんげんこくほう}の{井上八千代|いのうえやちよ}さん（70）の{稽古場|けいこば}（{東山区|ひがしやまく}）では、{芸舞妓|げいまいこ}から{届|とど}けられた{鏡餅|かがみもち}がひな{壇|だん}を{埋|う}め{尽|つ}くし、{華|はな}やかな{空気|くうき}に{包|つつ}まれた。{祇園甲部|ぎおんこうぶ}の{芸舞妓|げいまいこ}が{縦|たて}一{列|れつ}に{並|なら}んで{順番|じゅんばん}に「おめでとうさんどす」と{頭|あたま}を{下|さ}げると、{井上|いのうえ}さんは「{気張|きば}ってください」「{油断|ゆだん}したらあかんよ」と{励|はげ}ましながら、{祝儀|しゅうぎ}の{舞扇|まいおうぎ}を{一人|ひとり}ひとりに{手渡|てわた}した。",
+        "{今年|ことし}5{月|がつ}に{舞妓|まいこ}としてデビューしたばかりの{少女|しょうじょ}は、「あっという{間|ま}の{一年|いちねん}でした。{来年|らいねん}は『{都|みやこ}をどり』もあるので、{気分|きぶん}を{一新|いっしん}してお{稽古|けいこ}にいっそう{励|はげ}みたい」と{抱負|ほうふ}を{語|かた}った。{一年|いちねん}の{締|し}めくくりと{新年|しんねん}への{決意|けつい}が{交差|こうさ}する、{花街|かがい}らしい{一日|いちにち}となった。"
+      ],
+      "vocab": [
+        {
+          "word": "{取|と}りかかる",
+          "meaning": {
+            "fr": "se mettre à, entamer",
+            "en": "to set about, to start on"
+          }
+        },
+        {
+          "word": "{日頃|ひごろ}",
+          "meaning": {
+            "fr": "d'habitude, au quotidien",
+            "en": "usually, day-to-day"
+          }
+        },
+        {
+          "word": "{精進|しょうじん}",
+          "meaning": {
+            "fr": "application, effort assidu",
+            "en": "devotion, diligent effort"
+          }
+        },
+        {
+          "word": "{誓|ちか}う",
+          "meaning": {
+            "fr": "jurer, faire le vœu de",
+            "en": "to vow, to swear"
+          }
+        },
+        {
+          "word": "{区切|くぎ}り",
+          "meaning": {
+            "fr": "étape, coupure, jalon",
+            "en": "milestone, break point"
+          }
+        },
+        {
+          "word": "{風物詩|ふうぶつし}",
+          "meaning": {
+            "fr": "tradition emblématique d'une saison",
+            "en": "seasonal tradition, sign of the season"
+          }
+        },
+        {
+          "word": "{励|はげ}ます",
+          "meaning": {
+            "fr": "encourager",
+            "en": "to encourage"
+          }
+        },
+        {
+          "word": "{抱負|ほうふ}",
+          "meaning": {
+            "fr": "résolution, ambition",
+            "en": "aspiration, resolution"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{事始|ことはじ}めの{習|なら}わしについて、{記事|きじ}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "12{月|がつ}13{日|にち}を{一年|いちねん}の{区切|くぎ}りとする",
+            "{去年|きょねん}{始|はじ}まった{新|あたら}しい{行事|ぎょうじ}だ",
+            "{観光客|かんこうきゃく}のためのショーだ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le 13 décembre marque la fin de l'année : c'est le jour où l'on commence à préparer le Nouvel An.",
+            "en": "December 13 marks the end of the year: it is the day New Year preparations begin."
+          }
+        },
+        {
+          "question": "{井上|いのうえ}さんの{稽古場|けいこば}のひな{壇|だん}には{何|なに}があったか。",
+          "choices": [
+            "{舞扇|まいおうぎ}",
+            "{芸舞妓|げいまいこ}から{届|とど}いた{鏡餅|かがみもち}",
+            "{着物|きもの}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'estrade était couverte de kagami mochi envoyés par les geiko et les maiko.",
+            "en": "The tiered stand was filled with kagami mochi sent by the geiko and maiko."
+          }
+        },
+        {
+          "question": "5{月|がつ}にデビューした{舞妓|まいこ}は{来年|らいねん}どうしたいと{語|かた}ったか。",
+          "choices": [
+            "{舞妓|まいこ}をやめたい",
+            "{海外|かいがい}で{踊|おど}りたい",
+            "{気分|きぶん}を{一新|いっしん}して{稽古|けいこ}に{励|はげ}みたい"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Elle veut repartir à neuf et s'appliquer encore plus à ses leçons, avec le spectacle « Miyako Odori » en ligne de mire.",
+            "en": "She wants a fresh start and to work even harder at her lessons, with the \"Miyako Odori\" show ahead."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{花街|かがい}に{響|ひび}く「おめでとうさんどす」　{京都|きょうと}で{事始|ことはじ}め、{人間国宝|にんげんこくほう}・{井上八千代|いのうえやちよ}さんが{芸舞妓|げいまいこ}に{精進|しょうじん}{促|うなが}す",
+      "paragraphs": [
+        "{正月|しょうがつ}を{迎|むか}える{支度|したく}に{入|はい}る「{事始|ことはじ}め」の13{日|にち}、{京都|きょうと}・{祇園|ぎおん}などの{花街|かがい}で、{芸妓|げいこ}や{舞妓|まいこ}が{芸事|げいごと}の{師匠|ししょう}やなじみのお{茶屋|ちゃや}を{回|まわ}り、{一年|いちねん}の{謝意|しゃい}を{表|あらわ}すとともに{来|きた}る{年|とし}の{精進|しょうじん}を{誓|ちか}った。12{月|がつ}13{日|にち}を{一年|いちねん}の{節目|ふしめ}とし、{本家|ほんけ}や{得意先|とくいさき}、{師匠|ししょう}のもとへあいさつに{赴|おもむ}く{習|なら}わしは、{古都|こと}の{旧家|きゅうか}や{花街|かがい}に{今|いま}なお{息|いき}づいている。",
+        "{京舞|きょうまい}{井上流|いのうえりゅう}五{世|せい}{家元|いえもと}で{人間国宝|にんげんこくほう}の{井上八千代|いのうえやちよ}さん（70）の{稽古場|けいこば}（{京都市|きょうとし}{東山区|ひがしやまく}）では、{芸舞妓|げいまいこ}から{事前|じぜん}に{届|とど}けられた{鏡餅|かがみもち}がひな{壇|だん}に{所狭|ところせま}しと{飾|かざ}られ、{一足|ひとあし}{早|はや}い{新春|しんしゅん}の{趣|おもむき}に{包|つつ}まれた。{縦|たて}一{列|れつ}に{控|ひか}えた{祇園甲部|ぎおんこうぶ}の{芸舞妓|げいまいこ}が{一人|ひとり}ずつ{手|て}をつき、「おめでとうさんどす」と{深々|ふかぶか}と{頭|こうべ}を{垂|た}れると、{井上|いのうえ}さんは「{気張|きば}ってください」「{油断|ゆだん}したらあかんよ」と{言葉|ことば}をかけ、{祝儀|しゅうぎ}の{舞扇|まいおうぎ}を{授|さず}けた。",
+        "{今年|ことし}5{月|がつ}に{店出|みせだ}しを{果|は}たしたばかりの{若|わか}い{舞妓|まいこ}は「あっという{間|ま}でした。{来年|らいねん}は『{都|みやこ}をどり』も{控|ひか}えておりますので、{気分|きぶん}を{一新|いっしん}し、お{稽古事|けいこごと}にいっそう{気張|きば}らせてもらいたい」と{初々|ういうい}しく{抱負|ほうふ}を{述|の}べた。{格式|かくしき}と{師弟|してい}の{礼節|れいせつ}を{重|おも}んじる{花街|かがい}ならではの{光景|こうけい}は、{慌|あわ}ただしい{師走|しわす}の{古都|こと}に{凛|りん}とした{彩|いろど}りを{添|そ}えている。"
+      ],
+      "vocab": [
+        {
+          "word": "{支度|したく}",
+          "meaning": {
+            "fr": "préparatifs",
+            "en": "preparations"
+          }
+        },
+        {
+          "word": "{謝意|しゃい}",
+          "meaning": {
+            "fr": "gratitude (style soutenu)",
+            "en": "gratitude (formal)"
+          }
+        },
+        {
+          "word": "{節目|ふしめ}",
+          "meaning": {
+            "fr": "tournant, jalon",
+            "en": "turning point, milestone"
+          }
+        },
+        {
+          "word": "{息|いき}づく",
+          "meaning": {
+            "fr": "rester vivant, perdurer",
+            "en": "to live on, to breathe"
+          }
+        },
+        {
+          "word": "{所狭|ところせま}しと",
+          "meaning": {
+            "fr": "en remplissant tout l'espace",
+            "en": "filling every inch of space"
+          }
+        },
+        {
+          "word": "{授|さず}ける",
+          "meaning": {
+            "fr": "remettre, conférer",
+            "en": "to bestow, to confer"
+          }
+        },
+        {
+          "word": "{店出|みせだ}し",
+          "meaning": {
+            "fr": "débuts officiels d'une maiko",
+            "en": "a maiko's official debut"
+          }
+        },
+        {
+          "word": "{初々|ういうい}しい",
+          "meaning": {
+            "fr": "d'une fraîcheur candide, novice",
+            "en": "fresh, innocent, youthful"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{本文|ほんぶん}によると、{事始|ことはじ}めのあいさつ{回|まわ}りの{習|なら}わしが{残|のこ}っているのはどこか。",
+          "choices": [
+            "{古都|こと}の{旧家|きゅうか}や{花街|かがい}",
+            "{東京|とうきょう}の{官庁|かんちょう}",
+            "{全国|ぜんこく}の{小学校|しょうがっこう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La coutume perdure dans les vieilles familles et les quartiers des geiko de Kyoto.",
+            "en": "The custom lives on in Kyoto's old families and geisha districts."
+          }
+        },
+        {
+          "question": "「{頭|こうべ}を{垂|た}れる」に{最|もっと}も{近|ちか}い{意味|いみ}はどれか。",
+          "choices": [
+            "{首|くび}を{横|よこ}に{振|ふ}る",
+            "{深|ふか}くお{辞儀|じぎ}をする",
+            "{顔|かお}を{上|あ}げる"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "« Kōbe wo tareru » signifie s'incliner profondément.",
+            "en": "\"Kōbe wo tareru\" means to bow deeply."
+          }
+        },
+        {
+          "question": "{筆者|ひっしゃ}は{事始|ことはじ}めの{光景|こうけい}をどのように{評|ひょう}しているか。",
+          "choices": [
+            "{観光|かんこう}{向|む}けに{派手|はで}になりすぎた",
+            "{時代遅|じだいおく}れで{寂|さび}しい",
+            "{慌|あわ}ただしい{師走|しわす}に{凛|りん}とした{彩|いろど}りを{添|そ}える"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "L'auteur y voit une touche de dignité dans l'agitation de décembre.",
+            "en": "The writer sees it as adding a dignified touch to the bustle of December."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-14",
+      "file": "cover.webp",
+      "credit": "Photo : MichaelMaggs / CC BY-SA 2.5",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Shirakara_Canal,_Gion,_Kyoto.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Shirakara_Canal%2C_Gion%2C_Kyoto.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "MichaelMaggs",
+      "license": "CC BY-SA 2.5",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-13",
       "file": "cover.webp",
       "credit": "Photo : Raita Futo / CC BY 2.0",
