@@ -1,0 +1,144 @@
+{
+  "date": "2026-12-15",
+  "newsDate": "2026-12-14",
+  "category": "culture",
+  "title": "Le kanji de 2026 est « arashi » : une tempête, et le nom d'un groupe culte !",
+  "summary": {
+    "fr": "Le 14 décembre, l'association du Kanji Kentei a dévoilé le caractère de l'année 2026 : 嵐 (arashi), « tempête ». Le mot évoque à la fois la fin des activités du groupe de pop Arashi et les turbulences de l'année ; 45 473 personnes l'ont choisi parmi 218 570 votes.",
+    "en": "On December 14, the Kanji Kentei association unveiled Japan's 2026 kanji of the year: 嵐 (arashi), meaning storm. The word recalls both the pop group Arashi's farewell and the year's turbulence; it received 45,473 votes out of 218,570."
+  },
+  "sources": [
+    {"name": "Association japonaise du Kanji Kentei, résultats 2026 annoncés le 14 décembre", "url": "https://www.kanken.or.jp/kotoshinokanji/former/2026.html"},
+    {"name": "Association japonaise du Kanji Kentei, fonctionnement et cérémonie au Kiyomizu-dera", "url": "https://www.kanken.or.jp/kotoshinokanji/about/"}
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Le temple Kiyomizu-dera à Kyoto, avec ses bâtiments traditionnels au milieu des arbres",
+      "caption": "Le Kiyomizu-dera de Kyoto, où le caractère de l'année est dévoilé. Photo d'illustration, non prise lors de l'annonce de 2026.",
+      "credit": "Photo : Grueslayer / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:JAP_Kyoto_Kiyomizu-dera.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/JAP_Kyoto_Kiyomizu-dera.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Grueslayer",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{今年|ことし}の {漢字|かんじ}は 「{嵐|あらし}」です",
+      "paragraphs": [
+        "12{月|がつ}14{日|にち}、{今年|ことし}の {漢字|かんじ}が {出|で}ました。",
+        "{漢字|かんじ}は 「{嵐|あらし}」です。{風|かぜ}が とても {強|つよ}い ときの ことです。",
+        "「{嵐|あらし}」は {日本|にほん}の {音楽|おんがく}グループの {名前|なまえ}でも あります。",
+        "{京都|きょうと}の お{寺|てら}で この {漢字|かんじ}を {見|み}せました。"
+      ],
+      "vocab": [
+        {"word": "{今年|ことし}", "meaning": {"fr": "cette année", "en": "this year"}},
+        {"word": "{漢字|かんじ}", "meaning": {"fr": "caractère japonais d'origine chinoise", "en": "kanji character"}},
+        {"word": "{嵐|あらし}", "meaning": {"fr": "tempête ; aussi le nom du groupe Arashi", "en": "storm; also the band Arashi"}},
+        {"word": "{風|かぜ}", "meaning": {"fr": "vent", "en": "wind"}},
+        {"word": "{強|つよ}い", "meaning": {"fr": "fort", "en": "strong"}},
+        {"word": "{名前|なまえ}", "meaning": {"fr": "nom", "en": "name"}}
+      ],
+      "quiz": [
+        {"question": "{今年|ことし}の {漢字|かんじ}は なんですか。", "choices": ["{雨|あめ}", "{嵐|あらし}", "{金|かね}"], "answer": 1, "explain": {"fr": "Le caractère choisi est 嵐, arashi.", "en": "The chosen character is 嵐, arashi."}},
+        {"question": "「{嵐|あらし}」は どんな ときですか。", "choices": ["{風|かぜ}が とても {強|つよ}い とき", "とても {暑|あつ}い とき", "{雪|ゆき}が ない とき"], "answer": 0, "explain": {"fr": "Arashi désigne une tempête avec un vent très fort.", "en": "Arashi means a storm with very strong wind."}},
+        {"question": "この {漢字|かんじ}を どこで {見|み}せましたか。", "choices": ["{学校|がっこう}", "{駅|えき}", "{京都|きょうと}の お{寺|てら}"], "answer": 2, "explain": {"fr": "La présentation a eu lieu dans un temple de Kyoto.", "en": "The unveiling took place at a temple in Kyoto."}}
+      ]
+    },
+    "N4": {
+      "title": "{今年|ことし}の{漢字|かんじ}は「{嵐|あらし}」、{京都|きょうと}のお{寺|てら}で{発表|はっぴょう}",
+      "paragraphs": [
+        "12{月|がつ}14{日|にち}、2026{年|ねん}の「{今年|ことし}の{漢字|かんじ}」が{発表|はっぴょう}されました。",
+        "{選|えら}ばれた{字|じ}は「{嵐|あらし}」です。{嵐|あらし}は、{強|つよ}い{風|かぜ}が{吹|ふ}くことです。",
+        "「{嵐|あらし}」は{日本|にほん}で{有名|ゆうめい}な{音楽|おんがく}グループの{名前|なまえ}でもあります。",
+        "このグループは{今年|ことし}、{活動|かつどう}を{終|お}えました。",
+        "{全国|ぜんこく}からたくさんの{人|ひと}が{漢字|かんじ}を{送|おく}り、「{嵐|あらし}」が{一番|いちばん}{多|おお}く{選|えら}ばれました。",
+        "{漢字|かんじ}は{京都|きょうと}の{清水寺|きよみずでら}で{大|おお}きく{書|か}かれました。"
+      ],
+      "vocab": [
+        {"word": "{発表|はっぴょう}する", "meaning": {"fr": "annoncer publiquement", "en": "to announce"}},
+        {"word": "{選|えら}ぶ", "meaning": {"fr": "choisir", "en": "to choose"}},
+        {"word": "{嵐|あらし}", "meaning": {"fr": "tempête", "en": "storm"}},
+        {"word": "{活動|かつどう}", "meaning": {"fr": "activités", "en": "activities"}},
+        {"word": "{全国|ぜんこく}", "meaning": {"fr": "tout le pays", "en": "the whole country"}},
+        {"word": "{清水寺|きよみずでら}", "meaning": {"fr": "temple Kiyomizu-dera", "en": "Kiyomizu-dera temple"}}
+      ],
+      "quiz": [
+        {"question": "{発表|はっぴょう}された{漢字|かんじ}は{何|なん}ですか。", "choices": ["{嵐|あらし}", "{高|たか}", "{雨|あめ}"], "answer": 0, "explain": {"fr": "Le kanji annoncé est 嵐.", "en": "The announced kanji is 嵐."}},
+        {"question": "{音楽|おんがく}グループ「{嵐|あらし}」は{今年|ことし}どうしましたか。", "choices": ["{新|あたら}しい{歌|うた}を{出|だ}しました", "{活動|かつどう}を{終|お}えました", "{名前|なまえ}を{変|か}えました"], "answer": 1, "explain": {"fr": "Le groupe Arashi a mis fin à ses activités cette année.", "en": "The band Arashi ended its activities this year."}},
+        {"question": "{漢字|かんじ}はどこで{書|か}かれましたか。", "choices": ["{東京|とうきょう}の{駅|えき}", "{大阪|おおさか}の{公園|こうえん}", "{京都|きょうと}の{清水寺|きよみずでら}"], "answer": 2, "explain": {"fr": "Le kanji a été calligraphié au Kiyomizu-dera.", "en": "The kanji was written at Kiyomizu-dera."}}
+      ]
+    },
+    "N3": {
+      "title": "2026{年|ねん}の「{今年|ことし}の{漢字|かんじ}」は{嵐|あらし}、アイドルグループの{活動終了|かつどうしゅうりょう}も{理由|りゆう}に",
+      "paragraphs": [
+        "{日本漢字能力検定協会|にほんかんじのうりょくけんていきょうかい}は14{日|か}、2026{年|ねん}の「{今年|ことし}の{漢字|かんじ}」が「{嵐|あらし}」に{決|き}まったと{発表|はっぴょう}した。{全国|ぜんこく}から{集|あつ}まった21{万|まん}8570{票|ひょう}のうち、4{万|まん}5473{票|ひょう}を{集|あつ}め、{初|はじ}めて1{位|い}になった。{選|えら}ばれた{字|じ}は、{京都|きょうと}の{清水寺|きよみずでら}で{大|おお}きく{書|か}かれた。",
+        "「{嵐|あらし}」は{強|つよ}い{風|かぜ}を{意味|いみ}する{一方|いっぽう}、{人気|にんき}アイドルグループの{名前|なまえ}でもある。グループが{今年|ことし}{活動|かつどう}を{終|お}えたことに{加|くわ}え、{大雨|おおあめ}や{物価|ぶっか}の{上昇|じょうしょう}など、{生活|せいかつ}を{揺|ゆ}らす{出来事|できごと}も{選|えら}ばれた{理由|りゆう}として{挙|あ}げられた。{二|に}{位|い}は「{高|たか}」、{三|さん}{位|い}は「{雨|あめ}」だった。{同|おな}じ{一字|いちじ}でも、{思|おも}い{浮|う}かべることは{人|ひと}によって{違|ちが}う。"
+      ],
+      "vocab": [
+        {"word": "{票|ひょう}", "meaning": {"fr": "voix, bulletin de vote", "en": "vote"}},
+        {"word": "{活動終了|かつどうしゅうりょう}", "meaning": {"fr": "fin des activités", "en": "end of activities"}},
+        {"word": "{一方|いっぽう}", "meaning": {"fr": "d'un autre côté", "en": "on the other hand"}},
+        {"word": "{物価|ぶっか}", "meaning": {"fr": "prix (des biens)", "en": "consumer prices"}},
+        {"word": "{上昇|じょうしょう}", "meaning": {"fr": "hausse", "en": "rise"}},
+        {"word": "{挙|あ}げる", "meaning": {"fr": "citer, mentionner", "en": "to cite, mention"}},
+        {"word": "{思|おも}い{浮|う}かべる", "meaning": {"fr": "évoquer mentalement", "en": "to call to mind"}}
+      ],
+      "quiz": [
+        {"question": "「{嵐|あらし}」は{何|なん}{票|ひょう}を{集|あつ}めましたか。", "choices": ["21{万|まん}8570{票|ひょう}", "4{万|まん}5473{票|ひょう}", "1{万|まん}7076{票|ひょう}"], "answer": 1, "explain": {"fr": "嵐 a obtenu 45 473 voix sur un total de 218 570.", "en": "嵐 received 45,473 votes out of 218,570."}},
+        {"question": "{嵐|あらし}が{選|えら}ばれた{理由|りゆう}の{一|ひと}つは{何|なん}ですか。", "choices": ["グループ「{嵐|あらし}」が{活動|かつどう}を{終|お}えたこと", "{新|あたら}しい{電車|でんしゃ}が{走|はし}ったこと", "{学校|がっこう}が{休|やす}みになったこと"], "answer": 0, "explain": {"fr": "La fin des activités du groupe Arashi a compté parmi les raisons citées.", "en": "The band Arashi's farewell was one reason cited."}},
+        {"question": "{三|さん}{位|い}の{漢字|かんじ}は{何|なん}ですか。", "choices": ["{金|かね}", "{高|たか}", "{雨|あめ}"], "answer": 2, "explain": {"fr": "雨, la pluie, est arrivé troisième.", "en": "雨, rain, placed third."}}
+      ]
+    },
+    "N2": {
+      "title": "「{今年|ことし}の{漢字|かんじ}」に{嵐|あらし}、グループの{幕引|まくひ}きと{社会|しゃかい}の{激動|げきどう}を{映|うつ}す",
+      "paragraphs": [
+        "{日本漢字能力検定協会|にほんかんじのうりょくけんていきょうかい}は12{月|がつ}14{日|か}、2026{年|ねん}の{世相|せそう}を{表|あらわ}す「{今年|ことし}の{漢字|かんじ}」に「{嵐|あらし}」が{選|えら}ばれたと{発表|はっぴょう}した。{応募総数|おうぼそうすう}21{万|まん}8570{票|ひょう}のうち4{万|まん}5473{票|ひょう}を{獲得|かくとく}し、{全体|ぜんたい}の20.80%を{占|し}めた。{全国|ぜんこく}から{寄|よ}せられた{一字|いちじ}のうち、{最多|さいた}の{支持|しじ}を{集|あつ}めたことになる。",
+        "{名前|なまえ}を{同|おな}じくする{人気|にんき}グループ「{嵐|あらし}」が5{月|がつ}に{活動|かつどう}を{終|お}えたことが、{選出理由|せんしゅつりゆう}の{一|ひと}つに{挙|あ}げられた。{一方|いっぽう}、{記録的|きろくてき}な{豪雨|ごうう}や{台風|たいふう}に{加|くわ}え、{値上|ねあ}げが{相次|あいつ}ぐ{様子|ようす}も「{嵐|あらし}」になぞらえられた。{一|ひと}つの{字|じ}が{娯楽|ごらく}と{暮|く}らしの{双方|そうほう}を{映|うつ}している。",
+        "{協会|きょうかい}によると、2{位|い}は「{高|たか}」、3{位|い}は「{雨|あめ}」。{恒例|こうれい}の{発表|はっぴょう}では、{京都|きょうと}の{清水寺|きよみずでら}で{最多得票|さいたとくひょう}の{漢字|かんじ}を{揮毫|きごう}する。{投票|とうひょう}した{人々|ひとびと}の{視点|してん}を{比|くら}べると、{同|おな}じ{一字|いちじ}の{裏|うら}に{異|こと}なる{一年|いちねん}の{記憶|きおく}が{重|かさ}なっていることが{分|わ}かる。"
+      ],
+      "vocab": [
+        {"word": "{世相|せそう}", "meaning": {"fr": "état de la société, air du temps", "en": "social climate"}},
+        {"word": "{応募総数|おうぼそうすう}", "meaning": {"fr": "nombre total de candidatures ou votes", "en": "total number of entries"}},
+        {"word": "{獲得|かくとく}する", "meaning": {"fr": "obtenir", "en": "to obtain"}},
+        {"word": "{相次|あいつ}ぐ", "meaning": {"fr": "se succéder", "en": "to occur one after another"}},
+        {"word": "なぞらえる", "meaning": {"fr": "comparer à, assimiler à", "en": "to liken to"}},
+        {"word": "{恒例|こうれい}", "meaning": {"fr": "traditionnel, récurrent", "en": "customary, annual"}},
+        {"word": "{揮毫|きごう}する", "meaning": {"fr": "calligraphier (solennellement)", "en": "to write in calligraphy"}}
+      ],
+      "quiz": [
+        {"question": "「{嵐|あらし}」の{得票率|とくひょうりつ}はどのくらいですか。", "choices": ["{約|やく}5%", "{約|やく}21%", "{約|やく}50%"], "answer": 1, "explain": {"fr": "45 473 voix représentent 20,80 % du total.", "en": "45,473 votes were 20.80% of the total."}},
+        {"question": "{本文|ほんぶん}では{値上|ねあ}げをどのように{表現|ひょうげん}していますか。", "choices": ["{静|しず}かな{春|はる}", "{長|なが}い{夏|なつ}", "「{嵐|あらし}」になぞらえられた"], "answer": 2, "explain": {"fr": "Les hausses de prix successives sont comparées à une tempête.", "en": "The succession of price increases is likened to a storm."}},
+        {"question": "{発表|はっぴょう}の{際|さい}、{漢字|かんじ}はどこで{揮毫|きごう}されますか。", "choices": ["{京都|きょうと}の{清水寺|きよみずでら}", "{東京|とうきょう}の{国会|こっかい}", "{大阪|おおさか}の{駅|えき}"], "answer": 0, "explain": {"fr": "La cérémonie de calligraphie se déroule au Kiyomizu-dera de Kyoto.", "en": "The calligraphy ceremony takes place at Kyoto's Kiyomizu-dera."}}
+      ]
+    },
+    "N1": {
+      "title": "{今年|ことし}の{漢字|かんじ}に「{嵐|あらし}」、{国民的|こくみんてき}グループの{終幕|しゅうまく}と{激動|げきどう}の{世相|せそう}が{交錯|こうさく}",
+      "paragraphs": [
+        "{日本漢字能力検定協会|にほんかんじのうりょくけんていきょうかい}は14{日|か}、2026{年|ねん}を{象徴|しょうちょう}する「{今年|ことし}の{漢字|かんじ}」に「{嵐|あらし}」が{選|えら}ばれたと{発表|はっぴょう}した。{公募|こうぼ}に{寄|よ}せられた21{万|まん}8570{票|ひょう}のうち、4{万|まん}5473{票|ひょう}、{全体|ぜんたい}の20.80%を{獲得|かくとく}。{同字|どうじ}が{首位|しゅい}に{立|た}つのは{初|はじ}めてで、2{位|い}の「{高|たか}」、3{位|い}の「{雨|あめ}」を{大|おお}きく{引|ひ}き{離|はな}した。",
+        "{選出|せんしゅつ}の{背景|はいけい}には、{長年|ながねん}{親|した}しまれたアイドルグループ「{嵐|あらし}」が5{月|がつ}に{活動|かつどう}を{終|お}えたことがある。{名称|めいしょう}そのものが{時代|じだい}の{節目|ふしめ}を{想起|そうき}させる{一方|いっぽう}、{字義|じぎ}である{激|はげ}しい{風|かぜ}は、{各地|かくち}を{襲|おそ}った{豪雨|ごうう}や{台風|たいふう}にも{重|かさ}なる。{協会|きょうかい}は{物価高|ぶっかだか}やサイバー{攻撃|こうげき}など、{暮|く}らしを{揺|ゆ}さぶった{事象|じしょう}も{選択理由|せんたくりゆう}に{挙|あ}げている。",
+        "{応募者|おうぼしゃ}が{託|たく}した{意味|いみ}は、{別|わか}れの{寂|さび}しさから{気象|きしょう}への{不安|ふあん}、{熱狂|ねっきょう}の{比喩|ひゆ}まで{一様|いちよう}ではない。{一字|いちじ}という{極|きわ}めて{短|みじか}い{表現|ひょうげん}に、{異|こと}なる{記憶|きおく}が{折|お}り{重|かさ}なるところに、この{企画|きかく}の{面白|おもしろ}さがある。{年末|ねんまつ}の{風物詩|ふうぶつし}となった{京都|きょうと}・{清水寺|きよみずでら}での{揮毫|きごう}は、{漢字|かんじ}を{通|つう}じて{一年|いちねん}を{振|ふ}り{返|かえ}る{機会|きかい}ともなっている。"
+      ],
+      "vocab": [
+        {"word": "{世相|せそう}", "meaning": {"fr": "climat social", "en": "state of society"}},
+        {"word": "{交錯|こうさく}する", "meaning": {"fr": "s'entrecroiser", "en": "to intertwine"}},
+        {"word": "{終幕|しゅうまく}", "meaning": {"fr": "fin, tombée de rideau", "en": "final curtain, ending"}},
+        {"word": "{想起|そうき}させる", "meaning": {"fr": "évoquer, rappeler", "en": "to call to mind"}},
+        {"word": "{字義|じぎ}", "meaning": {"fr": "sens littéral d'un caractère", "en": "literal meaning of a character"}},
+        {"word": "{託|たく}す", "meaning": {"fr": "confier, investir (d'un sens)", "en": "to entrust, to imbue"}},
+        {"word": "{一様|いちよう}ではない", "meaning": {"fr": "ne pas être uniforme", "en": "to vary, not to be uniform"}},
+        {"word": "{揮毫|きごう}", "meaning": {"fr": "calligraphie cérémonielle", "en": "ceremonial calligraphy"}}
+      ],
+      "quiz": [
+        {"question": "「{嵐|あらし}」の{得票|とくひょう}について{正|ただ}しいものはどれか。", "choices": ["{初|はじ}めて{首位|しゅい}となり、{全体|ぜんたい}の20.80%を{占|し}めた", "{過去|かこ}に{何度|なんど}も{首位|しゅい}となっている", "2{位|い}の「{高|たか}」と{同数|どうすう}だった"], "answer": 0, "explain": {"fr": "嵐 est arrivé premier pour la première fois, avec 20,80 % des voix.", "en": "嵐 came first for the first time, with 20.80% of the votes."}},
+        {"question": "{本文|ほんぶん}の「{字義|じぎ}」は{何|なに}を{指|さ}すか。", "choices": ["グループの{活動期間|かつどうきかん}", "{漢字|かんじ}{自体|じたい}の{本来|ほんらい}の{意味|いみ}", "{応募者|おうぼしゃ}の{出身地|しゅっしんち}"], "answer": 1, "explain": {"fr": "字義 désigne le sens propre du caractère, ici le vent violent.", "en": "字義 is the character's literal meaning, here a violent wind."}},
+        {"question": "{筆者|ひっしゃ}がこの{企画|きかく}を{面白|おもしろ}いと{捉|とら}える{理由|りゆう}は{何|なに}か。", "choices": ["{全員|ぜんいん}が{同|おな}じ{理由|りゆう}で{投票|とうひょう}するから", "{毎年|まいとし}{必|かなら}ず{天候|てんこう}に{関|かん}する{字|じ}が{選|えら}ばれるから", "{一字|いちじ}に{異|こと}なる{人々|ひとびと}の{記憶|きおく}が{重|かさ}なるから"], "answer": 2, "explain": {"fr": "Le même caractère condense des souvenirs différents selon les votants.", "en": "One character holds different memories for different voters."}}
+      ]
+    }
+  }
+}
