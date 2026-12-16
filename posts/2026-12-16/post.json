@@ -1,0 +1,540 @@
+{
+  "date": "2026-12-16",
+  "newsDate": "2026-12-15",
+  "category": "insolite",
+  "title": "Des oignons à la place des peluches : au Japon, les machines à pince se transforment en supermarché !",
+  "summary": {
+    "fr": "Au Japon, de plus en plus de jeux de pince (« UFO catcher ») proposent des légumes, de la lessive ou du papier toilette à gagner, pour 100 yens la partie. Avec la hausse des prix, ces salles façon supermarché attirent familles, retraités et parents au foyer.",
+    "en": "In Japan, more and more claw machines offer vegetables, detergent or toilet paper as prizes, for 100 yen a try. With rising prices, these supermarket-style arcades are drawing families, retirees and homemakers."
+  },
+  "sources": [
+    {
+      "name": "Nippon.com (dépêche Jiji Press du 15 décembre 2026) : Crane Games in Japan Offering Supermarket-Like Prizes",
+      "url": "https://nippon.com/en/articles/-/58971"
+    },
+    {
+      "name": "Jiji.com : クレーンゲームでタマネギや洗剤、まるでスーパー、専門店人気",
+      "url": "https://www.jiji.com/jc/article?g=eco&k=2026121200147"
+    },
+    {
+      "name": "PR TIMES, communiqué de la société Toyo (Everyday Gyoda) : ロマネスコキャッチャー",
+      "url": "https://prtimes.jp/main/html/rd/p/000000416.000024989.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Une rangée de machines à pince « UFO catcher » éclairées dans une salle de jeux GiGO à Akihabara, Tokyo",
+      "caption": "Des UFO catcher dans une salle d'arcade d'Akihabara. Photo d'illustration, sans lien avec les salles citées dans l'article.",
+      "credit": "Photo : BWard 1997 / CC BY 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:GiGO_Akihabara_UFO_Catcher_Machines_15-09-2024.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/GiGO_Akihabara_UFO_Catcher_Machines_15-09-2024.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "BWard 1997",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{野菜|やさい}が とれる ゲーム",
+      "paragraphs": [
+        "{日本|にほん}の ゲームセンターに、おもしろい クレーンゲームが あります。",
+        "{中|なか}に ぬいぐるみでは なくて、{野菜|やさい}や トイレットペーパーが あります。",
+        "1{回|かい} 100{円|えん}です。",
+        "ある {人|ひと}は 200{円|えん}で たまねぎを 8つ とりました。",
+        "「スーパーより {安|やす}いです」と {言|い}いました。"
+      ],
+      "vocab": [
+        {
+          "word": "ゲームセンター",
+          "meaning": {
+            "fr": "salle de jeux d'arcade",
+            "en": "game arcade"
+          }
+        },
+        {
+          "word": "{野菜|やさい}",
+          "meaning": {
+            "fr": "légumes",
+            "en": "vegetables"
+          }
+        },
+        {
+          "word": "{中|なか}",
+          "meaning": {
+            "fr": "intérieur, dedans",
+            "en": "inside"
+          }
+        },
+        {
+          "word": "{円|えん}",
+          "meaning": {
+            "fr": "yen",
+            "en": "yen"
+          }
+        },
+        {
+          "word": "たまねぎ",
+          "meaning": {
+            "fr": "oignon",
+            "en": "onion"
+          }
+        },
+        {
+          "word": "{安|やす}い",
+          "meaning": {
+            "fr": "pas cher",
+            "en": "cheap"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "クレーンゲームの {中|なか}に なにが ありますか。",
+          "choices": [
+            "{野菜|やさい}や トイレットペーパー",
+            "{車|くるま}",
+            "{本|ほん}だけ"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Dans ces machines, on trouve des légumes et du papier toilette.",
+            "en": "These machines hold vegetables and toilet paper."
+          }
+        },
+        {
+          "question": "1{回|かい} いくらですか。",
+          "choices": [
+            "10{円|えん}",
+            "100{円|えん}",
+            "1000{円|えん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Une partie coûte 100 yens.",
+            "en": "One try costs 100 yen."
+          }
+        },
+        {
+          "question": "たまねぎを いくつ とりましたか。",
+          "choices": [
+            "2つ",
+            "5つ",
+            "8つ"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La personne a gagné 8 oignons pour 200 yens.",
+            "en": "The person won 8 onions for 200 yen."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "クレーンゲームで{野菜|やさい}や{洗剤|せんざい}がもらえる！",
+      "paragraphs": [
+        "{最近|さいきん}、{日本|にほん}のゲームセンターで、{食|た}べ{物|もの}や{日用品|にちようひん}がとれるクレーンゲームが{増|ふ}えています。",
+        "{埼玉県|さいたまけん}{行田市|ぎょうだし}の{店|みせ}には、このようなゲーム{機|き}が{約|やく}130{台|だい}あります。",
+        "1{回|かい}100{円|えん}で、{野菜|やさい}やお{菓子|かし}、トイレットペーパーなどがとれます。",
+        "30{代|だい}の{夫婦|ふうふ}は、2{回目|かいめ}でたまねぎ8{個|こ}をとりました。",
+        "60{代|だい}の{男性|だんせい}は「スーパーに{行|い}くより{楽|たの}しい」と{話|はな}しています。",
+        "{物|もの}の{値段|ねだん}が{上|あ}がっているので、このゲームが{人気|にんき}になっているようです。"
+      ],
+      "vocab": [
+        {
+          "word": "{日用品|にちようひん}",
+          "meaning": {
+            "fr": "produits du quotidien",
+            "en": "daily necessities"
+          }
+        },
+        {
+          "word": "{増|ふ}える",
+          "meaning": {
+            "fr": "augmenter",
+            "en": "to increase"
+          }
+        },
+        {
+          "word": "{台|だい}",
+          "meaning": {
+            "fr": "compteur des machines",
+            "en": "counter for machines"
+          }
+        },
+        {
+          "word": "{夫婦|ふうふ}",
+          "meaning": {
+            "fr": "couple marié",
+            "en": "married couple"
+          }
+        },
+        {
+          "word": "{値段|ねだん}",
+          "meaning": {
+            "fr": "prix",
+            "en": "price"
+          }
+        },
+        {
+          "word": "{人気|にんき}",
+          "meaning": {
+            "fr": "popularité",
+            "en": "popularity"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{行田市|ぎょうだし}の{店|みせ}にはゲーム{機|き}が{何台|なんだい}ありますか。",
+          "choices": [
+            "{約|やく}30{台|だい}",
+            "{約|やく}130{台|だい}",
+            "{約|やく}600{台|だい}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le magasin de Gyoda compte environ 130 machines.",
+            "en": "The Gyoda arcade has about 130 machines."
+          }
+        },
+        {
+          "question": "{夫婦|ふうふ}は{何|なに}をとりましたか。",
+          "choices": [
+            "たまねぎ8{個|こ}",
+            "ぬいぐるみ",
+            "ラーメン"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le couple a gagné 8 oignons.",
+            "en": "The couple won 8 onions."
+          }
+        },
+        {
+          "question": "どうしてこのゲームが{人気|にんき}ですか。",
+          "choices": [
+            "{店|みせ}が{新|あたら}しいから",
+            "{雪|ゆき}が{多|おお}いから",
+            "{物|もの}の{値段|ねだん}が{上|あ}がっているから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Les prix augmentent, alors gagner ses courses pour 100 yens séduit.",
+            "en": "Prices are rising, so winning groceries for 100 yen is appealing."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "ぬいぐるみよりたまねぎ？{生活用品|せいかつようひん}が{取|と}れるクレーンゲームが{人気|にんき}",
+      "paragraphs": [
+        "{物価高|ぶっかだか}が{続|つづ}く{中|なか}、ぬいぐるみの{代|か}わりに{野菜|やさい}や{洗剤|せんざい}などの{生活必需品|せいかつひつじゅひん}を{景品|けいひん}にするクレーンゲームが{増|ふ}えている。{埼玉県|さいたまけん}{行田市|ぎょうだし}のゲームセンターでは、10{月|がつ}に2{階|かい}をスーパーのような{売|う}り{場|ば}に{変|か}え、{約|やく}130{台|だい}の{機械|きかい}に{食品|しょくひん}やティッシュなどを{並|なら}べた。1{回|かい}100{円|えん}で{遊|あそ}べるため、{高齢者|こうれいしゃ}や{主婦|しゅふ}の{客|きゃく}が{増|ふ}えたという。",
+        "30{代|だい}の{夫婦|ふうふ}は、2{回目|かいめ}でたまねぎ8{個|こ}{入|い}りの{袋|ふくろ}を{取|と}り、「スーパーより{安|やす}く{手|て}に{入|はい}った」と{喜|よろこ}んだ。{月|つき}に2{回|かい}ほど{来|く}るという60{代|だい}の{男性|だんせい}は、{約|やく}5000{円|えん}でお{菓子|かし}やラーメン、トイレットペーパーをかごいっぱいに{集|あつ}めた。「コツがわかると{取|と}れるので、スーパーより{楽|たの}しい」と{話|はな}す。"
+      ],
+      "vocab": [
+        {
+          "word": "{物価高|ぶっかだか}",
+          "meaning": {
+            "fr": "vie chère, hausse des prix",
+            "en": "high prices"
+          }
+        },
+        {
+          "word": "{代|か}わりに",
+          "meaning": {
+            "fr": "à la place de",
+            "en": "instead of"
+          }
+        },
+        {
+          "word": "{生活必需品|せいかつひつじゅひん}",
+          "meaning": {
+            "fr": "produits de première nécessité",
+            "en": "daily necessities"
+          }
+        },
+        {
+          "word": "{景品|けいひん}",
+          "meaning": {
+            "fr": "lot, prix à gagner",
+            "en": "prize"
+          }
+        },
+        {
+          "word": "{高齢者|こうれいしゃ}",
+          "meaning": {
+            "fr": "personnes âgées",
+            "en": "elderly people"
+          }
+        },
+        {
+          "word": "コツ",
+          "meaning": {
+            "fr": "astuce, coup de main",
+            "en": "knack"
+          }
+        },
+        {
+          "word": "{喜|よろこ}ぶ",
+          "meaning": {
+            "fr": "se réjouir",
+            "en": "to be delighted"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{行田市|ぎょうだし}の{店|みせ}は10{月|がつ}に{何|なに}をしたか。",
+          "choices": [
+            "2{階|かい}をスーパーのような{売|う}り{場|ば}にした",
+            "{新|あたら}しい{店|みせ}を{東京|とうきょう}に{作|つく}った",
+            "ゲームを{全部|ぜんぶ}やめた"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "En octobre, le 2e étage est devenu un espace façon supermarché.",
+            "en": "In October, the second floor became a supermarket-style area."
+          }
+        },
+        {
+          "question": "60{代|だい}の{男性|だんせい}はいくら{使|つか}ったか。",
+          "choices": [
+            "{約|やく}200{円|えん}",
+            "{約|やく}5000{円|えん}",
+            "{約|やく}1{万|まん}{円|えん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il a dépensé environ 5 000 yens.",
+            "en": "He spent about 5,000 yen."
+          }
+        },
+        {
+          "question": "どんな{客|きゃく}が{増|ふ}えたか。",
+          "choices": [
+            "{小学生|しょうがくせい}だけ",
+            "{外国人|がいこくじん}{観光客|かんこうきゃく}",
+            "{高齢者|こうれいしゃ}や{主婦|しゅふ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ce sont surtout les personnes âgées et les parents au foyer qui viennent en plus.",
+            "en": "More elderly people and homemakers have been coming."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "「{景品|けいひん}は{野菜|やさい}と{洗剤|せんざい}」　スーパー{型|がた}クレーンゲームが{物価高|ぶっかだか}で{脚光|きゃっこう}",
+      "paragraphs": [
+        "{物価|ぶっか}の{上昇|じょうしょう}が{家計|かけい}を{圧迫|あっぱく}する{中|なか}、{野菜|やさい}や{洗剤|せんざい}、トイレットペーパーといった{日用品|にちようひん}を{景品|けいひん}にしたクレーンゲームが{各地|かくち}で{広|ひろ}がっている。1{回|かい}100{円|えん}という{手軽|てがる}さもあり、ぬいぐるみ{目当|めあ}ての{若者|わかもの}に{限|かぎ}らず、{幅広|はばひろ}い{世代|せだい}の{客|きゃく}を{引|ひ}きつけている。",
+        "{埼玉県|さいたまけん}{行田市|ぎょうだし}のゲームセンターでは、{運営|うんえい}する{東洋|とうよう}が10{月|がつ}、2{階|かい}にスーパーさながらの{品|しな}ぞろえのコーナーを{設|もう}けた。{約|やく}130{台|だい}の{機械|きかい}に{食品|しょくひん}やティッシュが{並|なら}び、それ{以来|いらい}、{高齢者|こうれいしゃ}や{主婦|しゅふ}の{来店|らいてん}が{目立|めだ}つようになったという。12{月|がつ}27{日|にち}までは、{見|み}た{目|め}がクリスマスツリーのような{野菜|やさい}「ロマネスコ」を{狙|ねら}える{企画|きかく}も{行|おこな}われている。",
+        "{大手|おおて}も{参入|さんにゅう}を{進|すす}めている。イオンファンタジーは11{月|がつ}、{神奈川県|かながわけん}{相模原市|さがみはらし}に600{台|だい}のクレーンゲームを{備|そな}えた{店|みせ}を{開|ひら}き、{一|ひと}つの{会場|かいじょう}としての{台数|だいすう}で{世界最多|せかいさいた}とギネス{世界記録|せかいきろく}に{認定|にんてい}された。{景品|けいひん}は{約|やく}1400{種類|しゅるい}に{上|のぼ}る。{遊|あそ}びと{買|か}い{物|もの}の{境目|さかいめ}は、{少|すこ}しずつ{薄|うす}れつつあると{言|い}えそうだ。"
+      ],
+      "vocab": [
+        {
+          "word": "{家計|かけい}",
+          "meaning": {
+            "fr": "budget du ménage",
+            "en": "household budget"
+          }
+        },
+        {
+          "word": "{圧迫|あっぱく}する",
+          "meaning": {
+            "fr": "peser sur, comprimer",
+            "en": "to put pressure on"
+          }
+        },
+        {
+          "word": "{手軽|てがる}さ",
+          "meaning": {
+            "fr": "facilité, accessibilité",
+            "en": "ease, convenience"
+          }
+        },
+        {
+          "word": "{目当|めあ}て",
+          "meaning": {
+            "fr": "but, ce que l'on vise",
+            "en": "aim, what one is after"
+          }
+        },
+        {
+          "word": "さながら",
+          "meaning": {
+            "fr": "tout comme, à la manière de",
+            "en": "just like"
+          }
+        },
+        {
+          "word": "{参入|さんにゅう}",
+          "meaning": {
+            "fr": "entrée sur un marché",
+            "en": "market entry"
+          }
+        },
+        {
+          "word": "{認定|にんてい}する",
+          "meaning": {
+            "fr": "reconnaître officiellement",
+            "en": "to certify"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "このクレーンゲームが{幅広|はばひろ}い{世代|せだい}を{引|ひ}きつける{理由|りゆう}の{一|ひと}つは{何|なに}か。",
+          "choices": [
+            "1{回|かい}100{円|えん}で{手軽|てがる}に{遊|あそ}べること",
+            "{景品|けいひん}が{全部|ぜんぶ}ぬいぐるみであること",
+            "{夜|よる}しか{開|あ}いていないこと"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le prix de 100 yens la partie rend le jeu très accessible.",
+            "en": "At 100 yen a try, the game is very accessible."
+          }
+        },
+        {
+          "question": "ロマネスコの{企画|きかく}はいつまでか。",
+          "choices": [
+            "11{月|がつ}{末|まつ}まで",
+            "12{月|がつ}27{日|にち}まで",
+            "{来年|らいねん}の{春|はる}まで"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'opération romanesco dure jusqu'au 27 décembre.",
+            "en": "The romanesco event runs until December 27."
+          }
+        },
+        {
+          "question": "イオンファンタジーの{店|みせ}について{正|ただ}しいのはどれか。",
+          "choices": [
+            "{埼玉県|さいたまけん}にある",
+            "{景品|けいひん}は100{種類|しゅるい}だけだ",
+            "600{台|だい}でギネス{世界記録|せかいきろく}に{認定|にんてい}された"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Avec 600 machines, la salle de Sagamihara détient un record Guinness.",
+            "en": "With 600 machines, the Sagamihara arcade holds a Guinness record."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "ぬいぐるみから{生活必需品|せいかつひつじゅひん}へ　クレーンゲームが{映|うつ}す{物価高|ぶっかだか}の{世相|せそう}",
+      "paragraphs": [
+        "ぬいぐるみやフィギュアに{代|か}わり、{野菜|やさい}や{洗剤|せんざい}、トイレットペーパーなどの{生活必需品|せいかつひつじゅひん}を{景品|けいひん}に{据|す}えるクレーンゲームが{全国|ぜんこく}で{増加|ぞうか}している。1{回|かい}100{円|えん}で{日用品|にちようひん}を{手|て}にできる{可能性|かのうせい}があるとして、{物価高|ぶっかだか}に{直面|ちょくめん}する{幅広|はばひろ}い{層|そう}の{支持|しじ}を{集|あつ}めている。",
+        "{埼玉県|さいたまけん}{行田市|ぎょうだし}のゲームセンターでは、{運営元|うんえいもと}の{東洋|とうよう}が10{月|がつ}、2{階|かい}にスーパーを{模|も}した{売|う}り{場|ば}を{開設|かいせつ}し、{約|やく}130{台|だい}に{食品|しょくひん}や{日用品|にちようひん}を{詰|つ}め{込|こ}んだ。{以降|いこう}、{高齢者|こうれいしゃ}や{主婦層|しゅふそう}の{来店|らいてん}が{増|ふ}えたという。30{代|だい}の{夫婦|ふうふ}は2{回目|かいめ}の{挑戦|ちょうせん}でたまねぎ8{個|こ}{入|い}りの{袋|ふくろ}を{獲得|かくとく}し、{計|けい}200{円|えん}と{店頭価格|てんとうかかく}を{下回|したまわ}ったことに{顔|かお}をほころばせた。{月|つき}2{回|かい}ほど{通|かよ}う60{代|だい}の{男性|だんせい}は{約|やく}5000{円|えん}を{投|とう}じ、{菓子|かし}や{箱入|はこい}りラーメン、{洗剤|せんざい}などで{買|か}い{物|もの}かごを{満|み}たした。",
+        "{業界大手|ぎょうかいおおて}の{動|うご}きも{活発|かっぱつ}だ。ダイナムジャパンホールディングスは6{月|がつ}、{郊外|こうがい}の{大型|おおがた}パチンコ{店|てん}を{転用|てんよう}する{形|かたち}でこの{分野|ぶんや}に{参入|さんにゅう}。イオンファンタジーは11{月|がつ}、{神奈川県|かながわけん}{相模原市|さがみはらし}に600{台|だい}を{擁|よう}する{店舗|てんぽ}を{開業|かいぎょう}し、{単一会場|たんいつかいじょう}のクレーンゲーム{台数|だいすう}でギネス{世界記録|せかいきろく}に{認定|にんてい}された。",
+        "「コツをつかめば{取|と}れるから、スーパーより{面白|おもしろ}い」という{利用者|りようしゃ}の{声|こえ}が{示|しめ}すように、{節約|せつやく}と{娯楽|ごらく}を{兼|か}ね{備|そな}えた{新業態|しんぎょうたい}は、{物価高|ぶっかだか}の{時代|じだい}の{消費者心理|しょうひしゃしんり}を{巧|たく}みに{捉|とら}えていると{言|い}えよう。"
+      ],
+      "vocab": [
+        {
+          "word": "{据|す}える",
+          "meaning": {
+            "fr": "placer, installer (au centre)",
+            "en": "to set, to place"
+          }
+        },
+        {
+          "word": "{直面|ちょくめん}する",
+          "meaning": {
+            "fr": "faire face à",
+            "en": "to face"
+          }
+        },
+        {
+          "word": "{模|も}す",
+          "meaning": {
+            "fr": "imiter, reproduire",
+            "en": "to imitate"
+          }
+        },
+        {
+          "word": "{顔|かお}をほころばせる",
+          "meaning": {
+            "fr": "laisser éclater un sourire",
+            "en": "to break into a smile"
+          }
+        },
+        {
+          "word": "{投|とう}じる",
+          "meaning": {
+            "fr": "dépenser, investir",
+            "en": "to spend, to invest"
+          }
+        },
+        {
+          "word": "{転用|てんよう}する",
+          "meaning": {
+            "fr": "réaffecter, reconvertir",
+            "en": "to repurpose"
+          }
+        },
+        {
+          "word": "{擁|よう}する",
+          "meaning": {
+            "fr": "compter, disposer de",
+            "en": "to have, to boast"
+          }
+        },
+        {
+          "word": "{兼|か}ね{備|そな}える",
+          "meaning": {
+            "fr": "réunir à la fois",
+            "en": "to combine"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{本文|ほんぶん}によると、この{種|しゅ}のクレーンゲームが{支持|しじ}される{背景|はいけい}は{何|なに}か。",
+          "choices": [
+            "{物価高|ぶっかだか}で{日用品|にちようひん}を{安|やす}く{手|て}に{入|い}れたい{人|ひと}が{多|おお}いこと",
+            "ぬいぐるみの{生産|せいさん}が{止|と}まったこと",
+            "スーパーが{全国|ぜんこく}で{閉店|へいてん}したこと"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Face à la vie chère, beaucoup veulent obtenir leurs produits du quotidien à moindre coût.",
+            "en": "With high prices, many want to get daily goods cheaply."
+          }
+        },
+        {
+          "question": "ダイナムジャパンホールディングスはどのように{参入|さんにゅう}したか。",
+          "choices": [
+            "{駅前|えきまえ}に{新|あたら}しいビルを{建|た}てた",
+            "{郊外|こうがい}の{大型|おおがた}パチンコ{店|てん}を{転用|てんよう}した",
+            "スーパーと{合併|がっぺい}した"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Dynam a reconverti de grandes salles de pachinko de banlieue.",
+            "en": "Dynam converted large suburban pachinko parlors."
+          }
+        },
+        {
+          "question": "{筆者|ひっしゃ}はこの{新業態|しんぎょうたい}をどう{評価|ひょうか}しているか。",
+          "choices": [
+            "{一時的|いちじてき}な{流行|りゅうこう}にすぎない",
+            "{高齢者|こうれいしゃ}には{向|む}かない",
+            "{節約|せつやく}と{娯楽|ごらく}を{兼|か}ね{備|そな}え、{消費者心理|しょうひしゃしんり}を{捉|とら}えている"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "L'auteur estime que ce format, à la fois économique et ludique, a bien compris les consommateurs.",
+            "en": "The writer thinks this format, both thrifty and fun, captures consumer sentiment."
+          }
+        }
+      ]
+    }
+  }
+}
