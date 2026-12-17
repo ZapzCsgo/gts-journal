@@ -1,0 +1,549 @@
+{
+  "date": "2026-12-17",
+  "newsDate": "2026-12-16",
+  "category": "societe",
+  "title": "Record de touristes en novembre au Japon : les Français n'ont jamais été aussi nombreux !",
+  "summary": {
+    "fr": "Le Japon a accueilli 3,62 millions de visiteurs étrangers en novembre 2026, un record pour ce mois, porté par la saison des feuilles d'automne. La Corée du Sud dépasse pour la première fois les 10 millions de visiteurs sur l'année, et la France bat déjà son record annuel.",
+    "en": "Japan welcomed 3.62 million foreign visitors in November 2026, a record for the month, boosted by the autumn leaves season. South Korea topped 10 million visitors in a year for the first time, and France has already beaten its annual record."
+  },
+  "sources": [
+    {
+      "name": "JNTO (Office national du tourisme japonais), communiqué du 16 décembre 2026 : 訪日外客数（2026年11月推計値）",
+      "url": "https://www.jnto.go.jp/news/press/20261216_monthly%20.html"
+    },
+    {
+      "name": "Kyodo News : Foreign visitors to Japan hit November record of 3.62 million",
+      "url": "https://english.kyodonews.net/articles/-/94759"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "La porte Kaminarimon du temple Sensō-ji, dans le quartier d'Asakusa à Tokyo, avec une foule de visiteurs devant",
+      "caption": "La porte Kaminarimon d'Asakusa, à Tokyo, l'un des lieux préférés des touristes. Photo d'illustration prise en octobre 2024.",
+      "credit": "Photo : Alexkom000 / CC BY 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:2024-10-20_Tokyo,_Sens%C5%8D-ji_5.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2024-10-20_Tokyo%2C_Sens%C5%8D-ji_5.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Alexkom000",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{日本|にほん}に {外国|がいこく}の {人|ひと}が たくさん {来|き}ました",
+      "paragraphs": [
+        "11{月|がつ}に、362{万|まん}{人|にん}の {外国|がいこく}の {人|ひと}が {日本|にほん}に {来|き}ました。",
+        "11{月|がつ}では、いままでで いちばん {多|おお}いです。",
+        "あかい はっぱを {見|み}に {来|く}る {人|ひと}が {多|おお}いです。",
+        "かんこくの {人|ひと}が いちばん {多|おお}かったです。",
+        "フランスの {人|ひと}も たくさん {来|き}ました。"
+      ],
+      "vocab": [
+        {
+          "word": "{外国|がいこく}",
+          "meaning": {
+            "fr": "pays étranger",
+            "en": "foreign country"
+          }
+        },
+        {
+          "word": "{来|く}る",
+          "meaning": {
+            "fr": "venir",
+            "en": "to come"
+          }
+        },
+        {
+          "word": "{多|おお}い",
+          "meaning": {
+            "fr": "nombreux",
+            "en": "many, a lot"
+          }
+        },
+        {
+          "word": "{万|まん}",
+          "meaning": {
+            "fr": "dix mille",
+            "en": "ten thousand"
+          }
+        },
+        {
+          "word": "いちばん",
+          "meaning": {
+            "fr": "le plus, numéro un",
+            "en": "the most, number one"
+          }
+        },
+        {
+          "word": "はっぱ",
+          "meaning": {
+            "fr": "feuille (d'arbre)",
+            "en": "leaf"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "11{月|がつ}に {日本|にほん}に {来|き}た {外国|がいこく}の {人|ひと}は {何|なん}{人|にん}ですか。",
+          "choices": [
+            "36{万|まん}{人|にん}",
+            "362{万|まん}{人|にん}",
+            "3620{万|まん}{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "362 man = 3,62 millions de personnes.",
+            "en": "362 man = 3.62 million people."
+          }
+        },
+        {
+          "question": "どこの {人|ひと}が いちばん {多|おお}かったですか。",
+          "choices": [
+            "フランス",
+            "アメリカ",
+            "かんこく"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ce sont les Sud-Coréens (かんこく) qui sont venus le plus nombreux.",
+            "en": "South Koreans (kankoku) came in the largest numbers."
+          }
+        },
+        {
+          "question": "{人|ひと}は {何|なに}を {見|み}に {来|き}ますか。",
+          "choices": [
+            "あかい はっぱ",
+            "うみ",
+            "ゆき"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Beaucoup viennent voir les feuilles rouges de l'automne.",
+            "en": "Many come to see the red autumn leaves."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "11{月|がつ}の{外国人|がいこくじん}{観光客|かんこうきゃく}、いちばん{多|おお}い{数|かず}に！",
+      "paragraphs": [
+        "{日本政府観光局|にほんせいふかんこうきょく}（JNTO）は12{月|がつ}16{日|にち}、11{月|がつ}に{日本|にほん}へ{来|き}た{外国人|がいこくじん}の{数|かず}を{発表|はっぴょう}しました。",
+        "{数|かず}は{約|やく}362{万|まん}{人|にん}で、{去年|きょねん}の11{月|がつ}より3%{増|ふ}えました。",
+        "11{月|がつ}としては、いままでで{一番|いちばん}{多|おお}い{数|かず}です。",
+        "{紅葉|こうよう}の{季節|きせつ}なので、{赤|あか}や{黄色|きいろ}の{葉|は}を{見|み}に{来|く}る{人|ひと}が{多|おお}かったそうです。",
+        "{国|くに}では{韓国|かんこく}が{一番|いちばん}{多|おお}く、{約|やく}97{万|まん}{人|にん}でした。",
+        "フランスから{来|く}る{人|ひと}も{増|ふ}えていて、11{月|がつ}までで、もう1{年|ねん}の{記録|きろく}を{超|こ}えました。"
+      ],
+      "vocab": [
+        {
+          "word": "{外国人|がいこくじん}",
+          "meaning": {
+            "fr": "étranger (personne)",
+            "en": "foreigner"
+          }
+        },
+        {
+          "word": "{発表|はっぴょう}する",
+          "meaning": {
+            "fr": "annoncer, publier",
+            "en": "to announce"
+          }
+        },
+        {
+          "word": "{増|ふ}える",
+          "meaning": {
+            "fr": "augmenter",
+            "en": "to increase"
+          }
+        },
+        {
+          "word": "{紅葉|こうよう}",
+          "meaning": {
+            "fr": "feuilles rouges de l'automne",
+            "en": "autumn leaves"
+          }
+        },
+        {
+          "word": "{季節|きせつ}",
+          "meaning": {
+            "fr": "saison",
+            "en": "season"
+          }
+        },
+        {
+          "word": "{記録|きろく}",
+          "meaning": {
+            "fr": "record",
+            "en": "record"
+          }
+        },
+        {
+          "word": "{約|やく}",
+          "meaning": {
+            "fr": "environ",
+            "en": "about, approximately"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "11{月|がつ}に{来|き}た{外国人|がいこくじん}は、{去年|きょねん}よりどうなりましたか。",
+          "choices": [
+            "3%{増|ふ}えた",
+            "3%{減|へ}った",
+            "{同|おな}じだった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le nombre a augmenté de 3 % par rapport à novembre de l'an dernier.",
+            "en": "The number rose 3% compared with last November."
+          }
+        },
+        {
+          "question": "11{月|がつ}に{一番|いちばん}{多|おお}く{来|き}たのは、どこの{国|くに}の{人|ひと}ですか。",
+          "choices": [
+            "{台湾|たいわん}",
+            "{韓国|かんこく}",
+            "アメリカ"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La Corée du Sud arrive en tête avec environ 970 000 visiteurs.",
+            "en": "South Korea came first with about 970,000 visitors."
+          }
+        },
+        {
+          "question": "どうして11{月|がつ}に{多|おお}くの{人|ひと}が{来|き}ましたか。",
+          "choices": [
+            "{雪|ゆき}が{降|ふ}ったから",
+            "{夏休|なつやす}みだから",
+            "{紅葉|こうよう}の{季節|きせつ}だから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "C'est la saison des feuilles rouges et jaunes de l'automne.",
+            "en": "It is the season of red and yellow autumn leaves."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "11{月|がつ}の{訪日客|ほうにちきゃく}362{万|まん}{人|にん}、11{月|がつ}として{過去|かこ}{最高|さいこう}",
+      "paragraphs": [
+        "{日本政府観光局|にほんせいふかんこうきょく}（JNTO）は16{日|にち}、11{月|がつ}に{日本|にほん}を{訪|おとず}れた{外国人|がいこくじん}{客|きゃく}が{推計|すいけい}で362{万|まん}3300{人|にん}だったと{発表|はっぴょう}した。{前|まえ}の{年|とし}の{同|おな}じ{月|つき}と{比|くら}べて3.0%{増|ふ}え、11{月|がつ}としては{過去|かこ}{最高|さいこう}となった。{先月|せんげつ}に{続|つづ}いて{紅葉|こうよう}シーズンの{人気|にんき}が{高|たか}く、{東南|とうなん}アジアの{一部|いちぶ}の{国|くに}では、{祝日|しゅくじつ}に{合|あ}わせて{日本|にほん}に{来|く}る{人|ひと}も{多|おお}かったという。",
+        "{国|くに}・{地域|ちいき}{別|べつ}では、{韓国|かんこく}が96{万|まん}7700{人|にん}で{最|もっと}も{多|おお}く、{台湾|たいわん}が60{万|まん}700{人|にん}で{続|つづ}いた。{韓国|かんこく}からの{客|きゃく}は1{月|がつ}から11{月|がつ}までの{合計|ごうけい}で1000{万|まん}{人|にん}を{超|こ}え、1つの{国|くに}・{地域|ちいき}としては{初|はじ}めての{記録|きろく}になった。フランスも、11{月|がつ}までの{合計|ごうけい}で、これまでの1{年間|ねんかん}の{記録|きろく}を{上回|うわまわ}った。"
+      ],
+      "vocab": [
+        {
+          "word": "{訪|おとず}れる",
+          "meaning": {
+            "fr": "visiter, se rendre à",
+            "en": "to visit"
+          }
+        },
+        {
+          "word": "{推計|すいけい}",
+          "meaning": {
+            "fr": "estimation",
+            "en": "estimate"
+          }
+        },
+        {
+          "word": "{比|くら}べる",
+          "meaning": {
+            "fr": "comparer",
+            "en": "to compare"
+          }
+        },
+        {
+          "word": "{過去|かこ}{最高|さいこう}",
+          "meaning": {
+            "fr": "record historique",
+            "en": "all-time high"
+          }
+        },
+        {
+          "word": "{祝日|しゅくじつ}",
+          "meaning": {
+            "fr": "jour férié",
+            "en": "public holiday"
+          }
+        },
+        {
+          "word": "{合計|ごうけい}",
+          "meaning": {
+            "fr": "total",
+            "en": "total"
+          }
+        },
+        {
+          "word": "{上回|うわまわ}る",
+          "meaning": {
+            "fr": "dépasser",
+            "en": "to exceed"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "11{月|がつ}に{日本|にほん}を{訪|おとず}れた{外国人|がいこくじん}{客|きゃく}は{何人|なんにん}でしたか。",
+          "choices": [
+            "{約|やく}262{万|まん}{人|にん}",
+            "{約|やく}362{万|まん}{人|にん}",
+            "{約|やく}462{万|まん}{人|にん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Environ 3,62 millions de visiteurs (362 man 3300).",
+            "en": "About 3.62 million visitors."
+          }
+        },
+        {
+          "question": "{韓国|かんこく}からの{客|きゃく}について、{正|ただ}しいのはどれですか。",
+          "choices": [
+            "11{月|がつ}までの{合計|ごうけい}で1000{万|まん}{人|にん}を{超|こ}えた",
+            "11{月|がつ}は{台湾|たいわん}より{少|すく}なかった",
+            "{前|まえ}の{年|とし}より{減|へ}った"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "De janvier à novembre, les visiteurs sud-coréens ont dépassé les 10 millions, une première.",
+            "en": "From January to November, South Korean visitors topped 10 million, a first."
+          }
+        },
+        {
+          "question": "{東南|とうなん}アジアの{一部|いちぶ}の{国|くに}から{客|きゃく}が{多|おお}かったのは、なぜですか。",
+          "choices": [
+            "{雪|ゆき}を{見|み}たいから",
+            "{祝日|しゅくじつ}があったから",
+            "{飛行機|ひこうき}が{安|やす}くなったから"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Des jours fériés dans certains pays d'Asie du Sud-Est ont poussé les gens à voyager au Japon.",
+            "en": "Public holidays in some Southeast Asian countries led people to travel to Japan."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{訪日客|ほうにちきゃく}、11{月|がつ}として{過去|かこ}{最多|さいた}　{韓国|かんこく}は{初|はつ}の{年間|ねんかん}1000{万|まん}{人|にん}{超|ご}え",
+      "paragraphs": [
+        "{日本政府観光局|にほんせいふかんこうきょく}（JNTO）が16{日|にち}に{発表|はっぴょう}した{推計値|すいけいち}によると、11{月|がつ}に{日本|にほん}を{訪|おとず}れた{外国人|がいこくじん}{旅行者|りょこうしゃ}は362{万|まん}3300{人|にん}で、{前年|ぜんねん}{同月|どうげつ}{比|ひ}3.0%{増|ぞう}となった。11{月|がつ}としては{過去|かこ}{最多|さいた}で、{韓国|かんこく}や{台湾|たいわん}、{米国|べいこく}、フランスなど17の{市場|しじょう}でも11{月|がつ}の{記録|きろく}を{更新|こうしん}した。",
+        "{好調|こうちょう}の{背景|はいけい}には、{前月|ぜんげつ}に{引|ひ}き{続|つづ}き、{紅葉|こうよう}シーズンによる{需要|じゅよう}の{高|たか}まりがある。{国|くに}・{地域|ちいき}{別|べつ}で{最多|さいた}の{韓国|かんこく}は96{万|まん}7700{人|にん}と17.4%{増|ふ}え、1{月|がつ}からの{累計|るいけい}は{約|やく}1027{万|まん}{人|にん}に{達|たっ}した。1つの{市場|しじょう}で{年間|ねんかん}1000{万|まん}{人|にん}を{超|こ}えるのは{初|はじ}めてだという。",
+        "ただし、1〜11{月|がつ}の{累計|るいけい}は{約|やく}3827{万|まん}{人|にん}で{前年|ぜんねん}{同期|どうき}を2.0%{下回|したまわ}っており、2025{年|ねん}の{年間|ねんかん}{記録|きろく}である4268{万|まん}{人|にん}に{届|とど}くのは{難|むずか}しい{見通|みとお}しだ。{政府|せいふ}は2030{年|ねん}に{年間|ねんかん}6000{万|まん}{人|にん}という{目標|もくひょう}を{掲|かか}げている。"
+      ],
+      "vocab": [
+        {
+          "word": "{前年|ぜんねん}{同月|どうげつ}{比|ひ}",
+          "meaning": {
+            "fr": "par rapport au même mois de l'année précédente",
+            "en": "year-on-year for the same month"
+          }
+        },
+        {
+          "word": "{更新|こうしん}する",
+          "meaning": {
+            "fr": "battre (un record), renouveler",
+            "en": "to break (a record), to renew"
+          }
+        },
+        {
+          "word": "{需要|じゅよう}",
+          "meaning": {
+            "fr": "demande",
+            "en": "demand"
+          }
+        },
+        {
+          "word": "{累計|るいけい}",
+          "meaning": {
+            "fr": "cumul, total cumulé",
+            "en": "cumulative total"
+          }
+        },
+        {
+          "word": "{達|たっ}する",
+          "meaning": {
+            "fr": "atteindre",
+            "en": "to reach"
+          }
+        },
+        {
+          "word": "{下回|したまわ}る",
+          "meaning": {
+            "fr": "être inférieur à",
+            "en": "to fall below"
+          }
+        },
+        {
+          "word": "{見通|みとお}し",
+          "meaning": {
+            "fr": "perspective, prévision",
+            "en": "outlook"
+          }
+        },
+        {
+          "word": "{掲|かか}げる",
+          "meaning": {
+            "fr": "afficher (un objectif)",
+            "en": "to set (a goal)"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "11{月|がつ}の{旅行者|りょこうしゃ}{数|すう}が{増|ふ}えた{主|おも}な{理由|りゆう}として{挙|あ}げられているのは{何|なに}か。",
+          "choices": [
+            "{円高|えんだか}",
+            "{紅葉|こうよう}シーズンの{需要|じゅよう}",
+            "{新|あたら}しい{空港|くうこう}の{開業|かいぎょう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le texte cite la forte demande liée à la saison des feuilles d'automne.",
+            "en": "The text cites strong demand from the autumn leaves season."
+          }
+        },
+        {
+          "question": "{韓国|かんこく}について、{本文|ほんぶん}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "11{月|がつ}は{前年|ぜんねん}より{減|へ}った",
+            "{累計|るいけい}は{約|やく}500{万|まん}{人|にん}だ",
+            "1つの{市場|しじょう}として{初|はじ}めて{年間|ねんかん}1000{万|まん}{人|にん}を{超|こ}えた"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Avec environ 10,27 millions de visiteurs depuis janvier, c'est une première pour un seul pays.",
+            "en": "With about 10.27 million visitors since January, it is a first for a single market."
+          }
+        },
+        {
+          "question": "1〜11{月|がつ}の{累計|るいけい}について{正|ただ}しいものはどれか。",
+          "choices": [
+            "{前年|ぜんねん}{同期|どうき}を{下回|したまわ}っている",
+            "2025{年|ねん}の{年間|ねんかん}{記録|きろく}をすでに{超|こ}えた",
+            "6000{万|まん}{人|にん}に{達|たっ}した"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le cumul de janvier à novembre est en baisse de 2,0 % sur un an.",
+            "en": "The January to November total is down 2.0% year on year."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "11{月|がつ}の{訪日|ほうにち}{外客数|がいきゃくすう}、362{万|まん}{人|にん}で{同月|どうげつ}{過去|かこ}{最高|さいこう}　{韓国|かんこく}、{単独|たんどく}{市場|しじょう}で{初|はじ}の1000{万|まん}{人|にん}{突破|とっぱ}",
+      "paragraphs": [
+        "{日本政府観光局|にほんせいふかんこうきょく}（JNTO）は16{日|にち}、11{月|がつ}の{訪日|ほうにち}{外客数|がいきゃくすう}（{推計値|すいけいち}）が{前年|ぜんねん}{同月|どうげつ}{比|ひ}3.0%{増|ぞう}の362{万|まん}3300{人|にん}となり、11{月|がつ}として{過去|かこ}{最高|さいこう}を{記録|きろく}したと{発表|はっぴょう}した。{前月|ぜんげつ}から{続|つづ}く{紅葉|こうよう}{需要|じゅよう}に{加|くわ}え、{東南|とうなん}アジアの{一部|いちぶ}{市場|しじょう}では{祝日|しゅくじつ}に{合|あ}わせた{訪日|ほうにち}が{見|み}られ、{幅広|はばひろ}い{国|くに}・{地域|ちいき}からの{誘客|ゆうきゃく}が{奏功|そうこう}した{格好|かっこう}だ。",
+        "{市場|しじょう}{別|べつ}では{韓国|かんこく}が96{万|まん}7700{人|にん}（17.4%{増|ぞう}）で{首位|しゅい}、{台湾|たいわん}が60{万|まん}700{人|にん}（10.8%{増|ぞう}）で{続|つづ}いた。{韓国|かんこく}は1〜11{月|がつ}の{累計|るいけい}が1026{万|まん}6200{人|にん}と2025{年|ねん}の{年計|ねんけい}を{上回|うわまわ}り、{単独|たんどく}{市場|しじょう}として{初|はじ}めて1000{万|まん}{人|にん}の{大台|おおだい}を{突破|とっぱ}した。11{月|がつ}までの{累計|るいけい}では、{台湾|たいわん}やフランス、スペインなど7{市場|しじょう}が{年間|ねんかん}の{過去|かこ}{最高|さいこう}を{塗|ぬ}り{替|か}えている。",
+        "もっとも、1〜11{月|がつ}の{累計|るいけい}は3826{万|まん}6500{人|にん}と{前年|ぜんねん}{同期|どうき}を2.0%{下回|したまわ}っており、{過去|かこ}{最高|さいこう}だった2025{年|ねん}の{年間|ねんかん}4268{万|まん}{人|にん}の{更新|こうしん}は{厳|きび}しい{情勢|じょうせい}だ。{政府|せいふ}は2030{年|ねん}に{年間|ねんかん}6000{万|まん}{人|にん}の{達成|たっせい}を{目指|めざ}しており、JNTOは{市場|しじょう}{動向|どうこう}を{綿密|めんみつ}に{分析|ぶんせき}しつつ、{戦略的|せんりゃくてき}な{訪日|ほうにち}{旅行|りょこう}プロモーションに{取|と}り{組|く}むとしている。"
+      ],
+      "vocab": [
+        {
+          "word": "{誘客|ゆうきゃく}",
+          "meaning": {
+            "fr": "attirer des visiteurs",
+            "en": "attracting visitors"
+          }
+        },
+        {
+          "word": "{奏功|そうこう}する",
+          "meaning": {
+            "fr": "porter ses fruits, réussir",
+            "en": "to pay off, to succeed"
+          }
+        },
+        {
+          "word": "{首位|しゅい}",
+          "meaning": {
+            "fr": "première place",
+            "en": "first place"
+          }
+        },
+        {
+          "word": "{大台|おおだい}",
+          "meaning": {
+            "fr": "seuil symbolique (chiffre rond)",
+            "en": "symbolic threshold, milestone"
+          }
+        },
+        {
+          "word": "{突破|とっぱ}する",
+          "meaning": {
+            "fr": "franchir, dépasser",
+            "en": "to break through"
+          }
+        },
+        {
+          "word": "{塗|ぬ}り{替|か}える",
+          "meaning": {
+            "fr": "battre (un record), réécrire",
+            "en": "to rewrite (a record)"
+          }
+        },
+        {
+          "word": "{情勢|じょうせい}",
+          "meaning": {
+            "fr": "situation, conjoncture",
+            "en": "situation, state of affairs"
+          }
+        },
+        {
+          "word": "{綿密|めんみつ}",
+          "meaning": {
+            "fr": "minutieux",
+            "en": "meticulous"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{本文|ほんぶん}によると、11{月|がつ}の{伸|の}びを{支|ささ}えた{要因|よういん}として{述|の}べられていないものはどれか。",
+          "choices": [
+            "{紅葉|こうよう}{需要|じゅよう}",
+            "{東南|とうなん}アジアの{祝日|しゅくじつ}",
+            "{大型|おおがた}{国際|こくさい}イベントの{開催|かいさい}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le texte ne parle d'aucun grand événement international : seulement des feuilles d'automne et des jours fériés.",
+            "en": "The text mentions no major international event, only autumn leaves and public holidays."
+          }
+        },
+        {
+          "question": "「1000{万|まん}{人|にん}の{大台|おおだい}を{突破|とっぱ}した」とは、ここではどういう{意味|いみ}か。",
+          "choices": [
+            "1000{万|まん}{人|にん}という{節目|ふしめ}の{数字|すうじ}を{超|こ}えた",
+            "{台湾|たいわん}を{抜|ぬ}いて{首位|しゅい}になった",
+            "{前年|ぜんねん}の{伸|の}び{率|りつ}を{上回|うわまわ}った"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le « ōdai » est un seuil symbolique : ici, la barre des 10 millions.",
+            "en": "An \"ōdai\" is a symbolic threshold: here, the 10 million mark."
+          }
+        },
+        {
+          "question": "{年間|ねんかん}の{見通|みとお}しについて、{本文|ほんぶん}の{内容|ないよう}に{合|あ}うものはどれか。",
+          "choices": [
+            "2025{年|ねん}の{記録|きろく}を{大幅|おおはば}に{上回|うわまわ}る",
+            "2025{年|ねん}の{記録|きろく}{更新|こうしん}は{厳|きび}しい",
+            "6000{万|まん}{人|にん}の{目標|もくひょう}はすでに{達成|たっせい}した"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le cumul étant en baisse de 2 %, battre le record de 2025 (42,68 millions) paraît difficile.",
+            "en": "With the total down 2%, beating the 2025 record (42.68 million) looks difficult."
+          }
+        }
+      ]
+    }
+  }
+}

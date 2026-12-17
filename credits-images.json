@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-17",
+      "file": "cover.webp",
+      "credit": "Photo : Alexkom000 / CC BY 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:2024-10-20_Tokyo,_Sens%C5%8D-ji_5.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/2024-10-20_Tokyo%2C_Sens%C5%8D-ji_5.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Alexkom000",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-16",
       "file": "cover.webp",
       "credit": "Photo : BWard 1997 / CC BY 4.0",
