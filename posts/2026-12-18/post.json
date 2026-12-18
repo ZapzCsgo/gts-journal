@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-18",
+  "newsDate": "2026-12-17",
+  "category": "culture",
+  "title": "Nara : la fête née en 1136 brave la pluie, même sans son grand défilé !",
+  "summary": {
+    "fr": "Le 17 décembre, la 891e On-matsuri du sanctuaire Kasuga-taisha, à Nara, a commencé à minuit par un rite dans le noir complet. La pluie a fait annuler le grand défilé en costumes d'époque, mais danses et musiques sacrées ont continué sous un toit provisoire jusque tard dans la nuit.",
+    "en": "On December 17, the 891st On-matsuri of Kasuga-taisha shrine in Nara began at midnight with a rite held in total darkness. Rain cancelled the big costume procession, but sacred dances and music went on under a temporary roof until late at night."
+  },
+  "sources": [
+    {
+      "name": "Kasuga-taisha (春日大社), avis du 17 décembre 2026 : 令和8年 春日若宮おん祭について",
+      "url": "https://www.kasugataisha.or.jp/news/2026/17091/"
+    },
+    {
+      "name": "Office du tourisme de Nara : 春日若宮おん祭／春日大社",
+      "url": "https://narashikanko.or.jp/event/detail_10230.html"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Une longue rangée de lanternes suspendues sous la galerie couverte du sanctuaire Kasuga-taisha, à Nara",
+      "caption": "Les lanternes du sanctuaire Kasuga-taisha, à Nara, où se déroule la fête On-matsuri. Photo d'illustration prise en juillet 2018.",
+      "credit": "Photo : Gzzz / CC BY-SA 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Lanterns_Kasuga-taisha_Nara.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Lanterns_Kasuga-taisha_Nara.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Gzzz",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "{奈良|なら}の おまつりの {日|ひ}に {雨|あめ}が ふりました",
+      "paragraphs": [
+        "12{月|がつ}17{日|にち}に、{奈良|なら}で {古|ふる}い おまつりが ありました。",
+        "この おまつりは 890{年|ねん}{前|まえ}から {毎年|まいとし} あります。",
+        "でも、この {日|ひ}は {雨|あめ}が ふりました。",
+        "{人|ひと}が まちを あるく ぎょうれつは ありませんでした。",
+        "よるまで、おどりや おんがくが ありました。"
+      ],
+      "vocab": [
+        {
+          "word": "おまつり",
+          "meaning": {
+            "fr": "fête traditionnelle",
+            "en": "festival"
+          }
+        },
+        {
+          "word": "{雨|あめ}",
+          "meaning": {
+            "fr": "pluie",
+            "en": "rain"
+          }
+        },
+        {
+          "word": "ふる",
+          "meaning": {
+            "fr": "tomber (pluie, neige)",
+            "en": "to fall (rain, snow)"
+          }
+        },
+        {
+          "word": "{古|ふる}い",
+          "meaning": {
+            "fr": "ancien, vieux",
+            "en": "old"
+          }
+        },
+        {
+          "word": "{毎年|まいとし}",
+          "meaning": {
+            "fr": "chaque année",
+            "en": "every year"
+          }
+        },
+        {
+          "word": "よる",
+          "meaning": {
+            "fr": "nuit, soir",
+            "en": "night"
+          }
+        },
+        {
+          "word": "おんがく",
+          "meaning": {
+            "fr": "musique",
+            "en": "music"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "おまつりは どこで ありましたか。",
+          "choices": [
+            "{東京|とうきょう}",
+            "{奈良|なら}",
+            "{大阪|おおさか}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "La fête a eu lieu à Nara.",
+            "en": "The festival took place in Nara."
+          }
+        },
+        {
+          "question": "17{日|にち}の てんきは なんでしたか。",
+          "choices": [
+            "はれ",
+            "ゆき",
+            "{雨|あめ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il a plu (あめ) ce jour-là.",
+            "en": "It rained (ame) that day."
+          }
+        },
+        {
+          "question": "よるまで なにが ありましたか。",
+          "choices": [
+            "おどりや おんがく",
+            "ぎょうれつ",
+            "サッカー"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Les danses et la musique ont continué jusqu'au soir.",
+            "en": "Dances and music went on until night."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{奈良|なら}の「おん{祭|まつり}」、{雨|あめ}で {行列|ぎょうれつ}が {中止|ちゅうし}に",
+      "paragraphs": [
+        "「{春日若宮|かすがわかみや}おん{祭|まつり}」は、{奈良|なら}の{春日大社|かすがたいしゃ}で{毎年|まいとし}12{月|がつ}に{行|おこな}われる{古|ふる}いお{祭|まつり}です。1136{年|ねん}に{始|はじ}まって、{一度|いちど}も{休|やす}んだことがありません。17{日|にち}の{夜|よる}0{時|じ}、{神様|かみさま}を{別|べつ}の{場所|ばしょ}へ{運|はこ}ぶ{儀式|ぎしき}がありました。{明|あか}かりを{全部|ぜんぶ}{消|け}すので、{写真|しゃしん}をとることもできません。",
+        "{昼|ひる}には、{昔|むかし}の{服|ふく}を{着|き}た{人|ひと}たちが{町|まち}を{歩|ある}く{行列|ぎょうれつ}の{予定|よてい}でした。しかし、{雨|あめ}が{降|ふ}ったので、{中止|ちゅうし}になりました。それでも、{屋根|やね}をつけた{舞台|ぶたい}で、{踊|おど}りや{音楽|おんがく}が{夜|よる}{遅|おそ}くまで{神様|かみさま}にささげられました。"
+      ],
+      "vocab": [
+        {
+          "word": "{行列|ぎょうれつ}",
+          "meaning": {
+            "fr": "procession, défilé",
+            "en": "procession"
+          }
+        },
+        {
+          "word": "{中止|ちゅうし}",
+          "meaning": {
+            "fr": "annulation",
+            "en": "cancellation"
+          }
+        },
+        {
+          "word": "{神様|かみさま}",
+          "meaning": {
+            "fr": "divinité",
+            "en": "deity, god"
+          }
+        },
+        {
+          "word": "{儀式|ぎしき}",
+          "meaning": {
+            "fr": "cérémonie",
+            "en": "ceremony"
+          }
+        },
+        {
+          "word": "{予定|よてい}",
+          "meaning": {
+            "fr": "programme, ce qui est prévu",
+            "en": "plan, schedule"
+          }
+        },
+        {
+          "word": "{屋根|やね}",
+          "meaning": {
+            "fr": "toit",
+            "en": "roof"
+          }
+        },
+        {
+          "word": "{舞台|ぶたい}",
+          "meaning": {
+            "fr": "scène",
+            "en": "stage"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "おん{祭|まつり}は いつ {始|はじ}まりましたか。",
+          "choices": [
+            "1136{年|ねん}",
+            "1868{年|ねん}",
+            "1945{年|ねん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La fête a commencé en 1136.",
+            "en": "The festival began in 1136."
+          }
+        },
+        {
+          "question": "{夜|よる}0{時|じ}の{儀式|ぎしき}で、できないことは{何|なん}ですか。",
+          "choices": [
+            "{歌|うた}うこと",
+            "{写真|しゃしん}をとること",
+            "{歩|ある}くこと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Toutes les lumières sont éteintes : impossible de prendre des photos.",
+            "en": "All lights are off: taking photos is not allowed."
+          }
+        },
+        {
+          "question": "{昼|ひる}の{行列|ぎょうれつ}は どうなりましたか。",
+          "choices": [
+            "{雨|あめ}で{中止|ちゅうし}になった",
+            "{予定|よてい}どおり{行|おこな}われた",
+            "{夜|よる}に{変|か}わった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le défilé a été annulé à cause de la pluie.",
+            "en": "The procession was cancelled because of the rain."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "891{回目|かいめ}の「おん{祭|まつり}」、{雨|あめ}の{中|なか}でも{伝統|でんとう}は{続|つづ}く",
+      "paragraphs": [
+        "{奈良市|ならし}の{春日大社|かすがたいしゃ}で17{日|にち}、「{春日若宮|かすがわかみや}おん{祭|まつり}」の{中心|ちゅうしん}となる{行事|ぎょうじ}が{行|おこな}われた。このお{祭|まつり}は{平安|へいあん}{時代|じだい}の1136{年|ねん}に{始|はじ}まり、それから{一度|いちど}も{途切|とぎ}れずに{続|つづ}いていて、{今年|ことし}で891{回目|かいめ}になる。{午前|ごぜん}0{時|じ}には、{神様|かみさま}を{本殿|ほんでん}から「お{旅所|たびしょ}」へ{移|うつ}す「{遷幸|せんこう}の{儀|ぎ}」があった。{明|あか}かりはすべて{消|け}され、{写真|しゃしん}を{撮|と}ることも{懐中電灯|かいちゅうでんとう}をつけることも{許|ゆる}されない。",
+        "{一番|いちばん}の{見|み}どころは、{昼|ひる}に{平安|へいあん}{時代|じだい}から{江戸|えど}{時代|じだい}までの{衣装|いしょう}を{着|き}た{人|ひと}たちが{町|まち}を{歩|ある}く「お{渡|わた}り{式|しき}」だ。ところが、この{日|ひ}は{雨|あめ}のため{中止|ちゅうし}になってしまった。それでも、お{旅所|たびしょ}では{仮|かり}の{屋根|やね}をつけた{芝|しば}の{舞台|ぶたい}で{祭|まつ}りが{行|おこな}われ、{神楽|かぐら}などの{芸能|げいのう}が{夜|よる}まで{神様|かみさま}にささげられた。"
+      ],
+      "vocab": [
+        {
+          "word": "{伝統|でんとう}",
+          "meaning": {
+            "fr": "tradition",
+            "en": "tradition"
+          }
+        },
+        {
+          "word": "{途切|とぎ}れる",
+          "meaning": {
+            "fr": "s'interrompre",
+            "en": "to be interrupted"
+          }
+        },
+        {
+          "word": "{移|うつ}す",
+          "meaning": {
+            "fr": "déplacer, transférer",
+            "en": "to move, to transfer"
+          }
+        },
+        {
+          "word": "{許|ゆる}す",
+          "meaning": {
+            "fr": "permettre, autoriser",
+            "en": "to allow"
+          }
+        },
+        {
+          "word": "{衣装|いしょう}",
+          "meaning": {
+            "fr": "costume",
+            "en": "costume"
+          }
+        },
+        {
+          "word": "{見|み}どころ",
+          "meaning": {
+            "fr": "le moment fort, ce qu'il faut voir",
+            "en": "highlight"
+          }
+        },
+        {
+          "word": "{仮|かり}の",
+          "meaning": {
+            "fr": "provisoire, temporaire",
+            "en": "temporary"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{今年|ことし}のおん{祭|まつり}は{何回目|なんかいめ}ですか。",
+          "choices": [
+            "89{回目|かいめ}",
+            "891{回目|かいめ}",
+            "1136{回目|かいめ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est la 891e édition : la fête n'a jamais été interrompue depuis 1136.",
+            "en": "It is the 891st edition: never interrupted since 1136."
+          }
+        },
+        {
+          "question": "「{遷幸|せんこう}の{儀|ぎ}」について{正|ただ}しいものはどれですか。",
+          "choices": [
+            "{写真|しゃしん}を{撮|と}ってもいい",
+            "{明|あか}かりをすべて{消|け}す",
+            "{昼|ひる}に{行|おこな}われる"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le rite a lieu à minuit, toutes lumières éteintes.",
+            "en": "The rite takes place at midnight with all lights off."
+          }
+        },
+        {
+          "question": "{雨|あめ}の{日|ひ}、お{旅所|たびしょ}の{舞台|ぶたい}はどうなっていましたか。",
+          "choices": [
+            "{仮|かり}の{屋根|やね}がつけられた",
+            "{使|つか}われなかった",
+            "{室内|しつない}に{移|うつ}された"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Un toit provisoire a été installé sur la scène de gazon.",
+            "en": "A temporary roof was put over the turf stage."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "「おん{祭|まつり}」、{雨天|うてん}でお{渡|わた}り{式|しき}{中止|ちゅうし}　{屋根|やね}{付|つ}きの{芝舞台|しばぶたい}で{芸能|げいのう}を{奉納|ほうのう}",
+      "paragraphs": [
+        "{奈良|なら}の{師走|しわす}の{風物詩|ふうぶつし}として{知|し}られる「{春日若宮|かすがわかみや}おん{祭|まつり}」の{中心|ちゅうしん}{行事|ぎょうじ}が17{日|にち}、{春日大社|かすがたいしゃ}（{奈良市|ならし}）で{行|おこな}われた。1136{年|ねん}に{関白|かんぱく}・{藤原忠通|ふじわらのただみち}が{五穀豊穣|ごこくほうじょう}などを{願|ねが}って{始|はじ}めたとされ、{以来|いらい}{一度|いちど}も{途絶|とだ}えることなく{続|つづ}いてきた。{今回|こんかい}で891{回目|かいめ}を{迎|むか}える。",
+        "{午前|ごぜん}0{時|じ}には、{若宮|わかみや}の{神様|かみさま}をお{旅所|たびしょ}へお{移|うつ}しする「{遷幸|せんこう}の{儀|ぎ}」が{営|いとな}まれた。{参道|さんどう}の{明|あか}かりはすべて{消|け}され、{撮影|さつえい}はもちろん{懐中電灯|かいちゅうでんとう}の{使用|しよう}も{禁|きん}じられる。{暗闇|くらやみ}の{中|なか}、{神職|しんしょく}らが「ヲー、ヲー」と{声|こえ}を{上|あ}げながら{進|すす}み、{参道|さんどう}は{厳|おごそ}かな{空気|くうき}に{包|つつ}まれた。",
+        "{一方|いっぽう}、{約|やく}1000{人|にん}と{馬|うま}{約|やく}50{頭|とう}が{時代|じだい}{衣装|いしょう}で{市内|しない}を{練|ね}り{歩|ある}く{予定|よてい}だった「お{渡|わた}り{式|しき}」は、{雨天|うてん}のため{中止|ちゅうし}となった。それでもお{旅所|たびしょ}では、{仮|かり}の{屋根|やね}を{設|もう}けた{芝舞台|しばぶたい}で{祭典|さいてん}が{行|おこな}われ、{神楽|かぐら}や{田楽|でんがく}、{舞楽|ぶがく}などが{夜|よる}{遅|おそ}くまで{奉納|ほうのう}された。18{日|にち}には{奉納相撲|ほうのうずもう}と{後宴能|ごえんのう}が{予定|よてい}されている。"
+      ],
+      "vocab": [
+        {
+          "word": "{風物詩|ふうぶつし}",
+          "meaning": {
+            "fr": "tradition qui annonce la saison",
+            "en": "seasonal tradition"
+          }
+        },
+        {
+          "word": "{途絶|とだ}える",
+          "meaning": {
+            "fr": "s'arrêter, s'interrompre",
+            "en": "to cease, to be interrupted"
+          }
+        },
+        {
+          "word": "{営|いとな}む",
+          "meaning": {
+            "fr": "célébrer (un rite), tenir",
+            "en": "to hold (a ceremony)"
+          }
+        },
+        {
+          "word": "{撮影|さつえい}",
+          "meaning": {
+            "fr": "prise de photos ou de vidéos",
+            "en": "photography, filming"
+          }
+        },
+        {
+          "word": "{雨天|うてん}",
+          "meaning": {
+            "fr": "temps pluvieux",
+            "en": "rainy weather"
+          }
+        },
+        {
+          "word": "{練|ね}り{歩|ある}く",
+          "meaning": {
+            "fr": "défiler",
+            "en": "to parade"
+          }
+        },
+        {
+          "word": "{奉納|ほうのう}する",
+          "meaning": {
+            "fr": "offrir (à une divinité)",
+            "en": "to dedicate (to a deity)"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "おん{祭|まつり}を{始|はじ}めたとされる{人物|じんぶつ}は{誰|だれ}か。",
+          "choices": [
+            "{藤原忠通|ふじわらのただみち}",
+            "{徳川家康|とくがわいえやす}",
+            "{聖徳太子|しょうとくたいし}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est le régent Fujiwara no Tadamichi, en 1136.",
+            "en": "It was the regent Fujiwara no Tadamichi, in 1136."
+          }
+        },
+        {
+          "question": "「{遷幸|せんこう}の{儀|ぎ}」で{禁|きん}じられていることは{何|なに}か。",
+          "choices": [
+            "{声|こえ}を{上|あ}げること",
+            "{懐中電灯|かいちゅうでんとう}を{使|つか}うこと",
+            "{参道|さんどう}を{歩|ある}くこと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les lampes de poche sont interdites ; les prêtres, eux, poussent des cris rituels.",
+            "en": "Flashlights are banned; the priests do call out."
+          }
+        },
+        {
+          "question": "お{渡|わた}り{式|しき}が{中止|ちゅうし}になった{理由|りゆう}は{何|なに}か。",
+          "choices": [
+            "{雪|ゆき}が{降|ふ}ったため",
+            "{雨天|うてん}のため",
+            "{見物客|けんぶつきゃく}が{少|すく}なかったため"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le défilé a été annulé pour cause de pluie.",
+            "en": "The procession was cancelled due to rain."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "{春日若宮|かすがわかみや}おん{祭|まつり}、891{回目|かいめ}　お{渡|わた}り{式|しき}は{雨天|うてん}{中止|ちゅうし}も、{仮屋根|かりやね}の{芝舞台|しばぶたい}で{神事芸能|しんじげいのう}を{奉納|ほうのう}",
+      "paragraphs": [
+        "{国|くに}の{重要無形民俗文化財|じゅうようむけいみんぞくぶんかざい}に{指定|してい}されている「{春日若宮|かすがわかみや}おん{祭|まつり}」の{中心|ちゅうしん}{神事|しんじ}が17{日|にち}、{奈良市|ならし}の{春日大社|かすがたいしゃ}で{執|と}り{行|おこな}われた。{平安|へいあん}{末期|まっき}の{保延|ほうえん}2{年|ねん}（1136{年|ねん}）、{時|とき}の{関白|かんぱく}・{藤原忠通|ふじわらのただみち}が{天下安泰|てんかあんたい}と{五穀豊穣|ごこくほうじょう}を{祈|いの}って{始|はじ}めたと{伝|つた}えられ、{以来|いらい}{一度|いちど}も{途絶|とだ}えることなく、{今回|こんかい}で891{回|かい}を{数|かぞ}える。",
+        "{同日|どうじつ}{午前|ごぜん}0{時|じ}、{摂社|せっしゃ}・{若宮神社|わかみやじんじゃ}の{祭神|さいじん}を{一之鳥居|いちのとりい}{近|ちか}くのお{旅所|たびしょ}へ{遷|うつ}す「{遷幸|せんこう}の{儀|ぎ}」が{営|いとな}まれた。{小雨|こさめ}が{降|ふ}る{中|なか}、{参道|さんどう}の{灯|あか}りはことごとく{消|け}され、{撮影|さつえい}はおろか{足元|あしもと}を{照|て}らすことさえ{許|ゆる}されない。{神職|しんしょく}らは{松明|たいまつ}や{香|こう}で{道|みち}を{清|きよ}め、「ヲー、ヲー」という{警蹕|けいひつ}の{声|こえ}とともに{約|やく}1キロの{参道|さんどう}を{進|すす}んだ。",
+        "{一方|いっぽう}、{祭礼|さいれい}の{白眉|はくび}とされ、{奉仕者|ほうししゃ}{約|やく}1000{人|にん}、{馬|うま}{約|やく}50{頭|とう}が{平安|へいあん}から{江戸|えど}に{至|いた}る{時代|じだい}{装束|しょうぞく}で{市中|しちゅう}を{練|ね}り{歩|ある}く「お{渡|わた}り{式|しき}」は、{雨天|うてん}のため{中止|ちゅうし}を{余儀|よぎ}なくされた。{春日大社|かすがたいしゃ}は{当日|とうじつ}{朝|あさ}に{中止|ちゅうし}を{発表|はっぴょう}し、{予定|よてい}していた{国道|こくどう}などでの{交通規制|こうつうきせい}も{取|と}りやめた。",
+        "それでも{神事|しんじ}そのものは{続|つづ}けられ、お{旅所祭|たびしょさい}は{開始|かいし}を{早|はや}めて{午後|ごご}1{時|じ}ごろから、{仮屋根|かりやね}を{設|もう}けた{芝舞台|しばぶたい}で{斎行|さいこう}された。{神楽|かぐら}や{東遊|あずまあそび}、{田楽|でんがく}、{細男|せいのお}、{舞楽|ぶがく}などが{次々|つぎつぎ}と{奉納|ほうのう}され、{九百年|きゅうひゃくねん}{近|ちか}くにわたり{受|う}け{継|つ}がれてきた{芸能|げいのう}が、{冬|ふゆ}の{雨|あめ}に{煙|けむ}る{古都|こと}を{夜更|よふ}けまで{彩|いろど}った。"
+      ],
+      "vocab": [
+        {
+          "word": "{白眉|はくび}",
+          "meaning": {
+            "fr": "le clou, le meilleur moment",
+            "en": "highlight, the finest part"
+          }
+        },
+        {
+          "word": "{余儀|よぎ}なくされる",
+          "meaning": {
+            "fr": "être contraint de",
+            "en": "to be forced to"
+          }
+        },
+        {
+          "word": "{警蹕|けいひつ}",
+          "meaning": {
+            "fr": "cri rituel pour écarter la foule devant le divin",
+            "en": "ritual cry clearing the way"
+          }
+        },
+        {
+          "word": "{斎行|さいこう}する",
+          "meaning": {
+            "fr": "célébrer solennellement (un rite shintô)",
+            "en": "to solemnly perform (a rite)"
+          }
+        },
+        {
+          "word": "{途絶|とだ}える",
+          "meaning": {
+            "fr": "s'interrompre",
+            "en": "to be interrupted"
+          }
+        },
+        {
+          "word": "{夜更|よふ}け",
+          "meaning": {
+            "fr": "tard dans la nuit",
+            "en": "late at night"
+          }
+        },
+        {
+          "word": "{受|う}け{継|つ}ぐ",
+          "meaning": {
+            "fr": "hériter, transmettre",
+            "en": "to inherit, to pass down"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{本文|ほんぶん}によると、{藤原忠通|ふじわらのただみち}がおん{祭|まつり}に{込|こ}めた{願|ねが}いとして{挙|あ}げられていないものはどれか。",
+          "choices": [
+            "{天下安泰|てんかあんたい}",
+            "{五穀豊穣|ごこくほうじょう}",
+            "{商売繁盛|しょうばいはんじょう}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Le texte cite la paix du pays et de bonnes récoltes, pas la prospérité des commerces.",
+            "en": "The text mentions peace in the land and good harvests, not business prosperity."
+          }
+        },
+        {
+          "question": "「{遷幸|せんこう}の{儀|ぎ}」について、{本文|ほんぶん}の{内容|ないよう}と{合|あ}うものはどれか。",
+          "choices": [
+            "{懐中電灯|かいちゅうでんとう}で{足元|あしもと}を{照|て}らして{進|すす}んだ",
+            "{灯|あか}りを{消|け}した{参道|さんどう}を{約|やく}1キロ{進|すす}んだ",
+            "{雨|あめ}のため{翌日|よくじつ}に{延期|えんき}された"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le cortège a parcouru environ 1 km dans l'allée plongée dans le noir, sous une petite pluie.",
+            "en": "The procession walked about 1 km along the darkened path, in light rain."
+          }
+        },
+        {
+          "question": "お{渡|わた}り{式|しき}の{中止|ちゅうし}に{伴|ともな}い、{春日大社|かすがたいしゃ}が{取|と}った{対応|たいおう}はどれか。",
+          "choices": [
+            "{予定|よてい}していた{交通規制|こうつうきせい}を{取|と}りやめた",
+            "{行列|ぎょうれつ}を{屋内|おくない}で{行|おこな}った",
+            "{祭|まつ}り{全体|ぜんたい}を{中止|ちゅうし}した"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le sanctuaire a levé les restrictions de circulation prévues ; le reste de la fête a été maintenu.",
+            "en": "The shrine lifted the planned traffic restrictions; the rest of the festival went ahead."
+          }
+        }
+      ]
+    }
+  }
+}
