@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-19",
+      "file": "cover.webp",
+      "credit": "Photo : www.Pixel.la Free Stock Photos / CC0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hands-coffee-smartphone-technology_%2823698591814%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "www.Pixel.la Free Stock Photos",
+      "license": "CC0",
+      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-18",
       "file": "cover.webp",
       "credit": "Photo : Gzzz / CC BY-SA 4.0",

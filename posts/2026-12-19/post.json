@@ -1,0 +1,551 @@
+{
+  "date": "2026-12-19",
+  "newsDate": "2026-12-18",
+  "category": "societe",
+  "title": "Réseaux sociaux et jeux en ligne : au Japon, il faudra bientôt prouver son âge !",
+  "summary": {
+    "fr": "Le 18 décembre, un comité d'experts de l'Agence japonaise de l'enfance a proposé d'obliger les grands réseaux sociaux et certains jeux en ligne (avec chat ou « gacha ») à vérifier sérieusement l'âge de leurs utilisateurs. Pas d'interdiction par âge pour autant : le gouvernement veut présenter une loi l'an prochain.",
+    "en": "On December 18, an expert panel of Japan's Children and Families Agency proposed requiring large social networks and some online games (with chat or gacha) to strictly check users' ages. There will be no blanket age ban, and the government plans to submit a bill next year."
+  },
+  "sources": [
+    {
+      "name": "Tokyo Shimbun, 18 décembre 2026 : 子どもの年齢確認義務付け ＳＮＳやゲーム運営事業者",
+      "url": "https://tokyo-np.co.jp/article/535698"
+    },
+    {
+      "name": "Sankei Shimbun, 18 décembre 2026 : 子供のSNS、年齢制限見送り 事業者に確認義務付け",
+      "url": "https://sankei.com/article/20261218-IITM4ZDXDVKS7BDGLDMTJ5WTXQ"
+    },
+    {
+      "name": "TBS NEWS DIG, 18 décembre 2026 : SNSやオンラインゲーム事業者に年齢確認などを義務づける",
+      "url": "https://newsdig.tbs.co.jp/articles/-/3166020"
+    },
+    {
+      "name": "Nippon TV News, 18 décembre 2026 : 「こどものSNS規制」報告書案まとまる",
+      "url": "https://news.ntv.co.jp/category/society/f3275e9dc9a44a53abc30c1c9071c883"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Deux mains tiennent un smartphone au-dessus d'une table, à côté d'une tasse de café",
+      "caption": "Bientôt, les grandes applis devront vérifier l'âge de leurs utilisateurs au Japon.",
+      "credit": "Photo : www.Pixel.la Free Stock Photos / CC0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Hands-coffee-smartphone-technology_(23698591814).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Hands-coffee-smartphone-technology_%2823698591814%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "www.Pixel.la Free Stock Photos",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "SNSと ゲームで ねんれいを チェック",
+      "paragraphs": [
+        "{日本|にほん}の くにの {人|ひと}たちが、こどもと SNSの はなしを しました。{大|おお}きい SNSの かいしゃと ゲームの かいしゃは、つかう {人|ひと}の ねんれいを よく しらべます。",
+        "でも、「{何|なん}さいまで だめ」と いう ルールは ありません。くには {来年|らいねん}、あたらしい ルールを つくりたいです。"
+      ],
+      "vocab": [
+        {
+          "word": "ねんれい",
+          "meaning": {
+            "fr": "âge",
+            "en": "age"
+          }
+        },
+        {
+          "word": "かいしゃ",
+          "meaning": {
+            "fr": "entreprise",
+            "en": "company"
+          }
+        },
+        {
+          "word": "しらべます",
+          "meaning": {
+            "fr": "vérifier, examiner",
+            "en": "to check"
+          }
+        },
+        {
+          "word": "ルール",
+          "meaning": {
+            "fr": "règle",
+            "en": "rule"
+          }
+        },
+        {
+          "word": "{来年|らいねん}",
+          "meaning": {
+            "fr": "l'année prochaine",
+            "en": "next year"
+          }
+        },
+        {
+          "word": "つかう",
+          "meaning": {
+            "fr": "utiliser",
+            "en": "to use"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "だれが ねんれいを しらべますか。",
+          "choices": [
+            "{大|おお}きい SNSと ゲームの かいしゃ",
+            "{学校|がっこう}の {先生|せんせい}",
+            "こどもの {母|はは}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Ce sont les grandes entreprises de réseaux sociaux et de jeux qui vérifient l'âge.",
+            "en": "Large social network and game companies check ages."
+          }
+        },
+        {
+          "question": "「{何|なん}さいまで だめ」の ルールは ありますか。",
+          "choices": [
+            "はい、あります",
+            "いいえ、ありません",
+            "わかりません"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il n'y a pas de règle « interdit avant tel âge ».",
+            "en": "There is no 'banned until age X' rule."
+          }
+        },
+        {
+          "question": "くには いつ あたらしい ルールを つくりたいですか。",
+          "choices": [
+            "{今日|きょう}",
+            "{来年|らいねん}",
+            "{十|じゅう}{年|ねん}あと"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le pays veut faire la nouvelle règle l'an prochain (来年).",
+            "en": "The country wants the new rule next year."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "SNSやゲームの{会社|かいしゃ}は、{年齢|ねんれい}を{調|しら}べることに",
+      "paragraphs": [
+        "12{月|がつ}18{日|にち}、こども{家庭庁|かていちょう}の {専門家|せんもんか}の {会議|かいぎ}が、こどもと SNSに ついての {考|かんが}えを まとめました。{大|おお}きい SNSの {会社|かいしゃ}や、ほかの {人|ひと}と {話|はな}せる オンラインゲームの {会社|かいしゃ}は、{使|つか}う {人|ひと}の {年齢|ねんれい}を しっかり {調|しら}べなければ なりません。マイナンバーカードなどを {使|つか}う {方法|ほうほう}が {考|かんが}えられて います。",
+        "でも、「{何歳|なんさい}までは {使|つか}っては いけない」と いう {決|き}まりは {作|つく}らない ことに なりました。{大切|たいせつ}な ルールを {守|まも}らない {会社|かいしゃ}は、お{金|かね}を {払|はら}わなければ なりません。{国|くに}は {来年|らいねん}、{新|あたら}しい {法律|ほうりつ}の {案|あん}を {出|だ}す {予定|よてい}です。"
+      ],
+      "vocab": [
+        {
+          "word": "{年齢|ねんれい}",
+          "meaning": {
+            "fr": "âge",
+            "en": "age"
+          }
+        },
+        {
+          "word": "{調|しら}べる",
+          "meaning": {
+            "fr": "vérifier, examiner",
+            "en": "to check, to look into"
+          }
+        },
+        {
+          "word": "{会議|かいぎ}",
+          "meaning": {
+            "fr": "réunion, comité",
+            "en": "meeting, panel"
+          }
+        },
+        {
+          "word": "{決|き}まり",
+          "meaning": {
+            "fr": "règle",
+            "en": "rule"
+          }
+        },
+        {
+          "word": "{法律|ほうりつ}",
+          "meaning": {
+            "fr": "loi",
+            "en": "law"
+          }
+        },
+        {
+          "word": "{予定|よてい}",
+          "meaning": {
+            "fr": "projet, ce qui est prévu",
+            "en": "plan, schedule"
+          }
+        },
+        {
+          "word": "{守|まも}る",
+          "meaning": {
+            "fr": "respecter",
+            "en": "to follow, to obey"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{年齢|ねんれい}を {調|しら}べるのは だれですか。",
+          "choices": [
+            "{大|おお}きい SNSや ゲームの {会社|かいしゃ}",
+            "こどもの {学校|がっこう}",
+            "{町|まち}の {警察|けいさつ}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Ce sont les grandes entreprises de réseaux sociaux et de jeux en ligne.",
+            "en": "It is the large social network and online game companies."
+          }
+        },
+        {
+          "question": "{年齢|ねんれい}を {調|しら}べるのに、{何|なに}を {使|つか}う {方法|ほうほう}が {考|かんが}えられて いますか。",
+          "choices": [
+            "{電車|でんしゃ}の きっぷ",
+            "マイナンバーカード",
+            "{学校|がっこう}の ノート"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "On pense notamment à la carte My Number (la carte d'identité japonaise).",
+            "en": "Using the My Number card is being considered."
+          }
+        },
+        {
+          "question": "「{何歳|なんさい}までは だめ」と いう {決|き}まりは どう なりましたか。",
+          "choices": [
+            "{作|つく}る ことに なった",
+            "{作|つく}らない ことに なった",
+            "もう ある"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le comité a décidé de ne pas créer cette règle.",
+            "en": "The panel decided not to create such a rule."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "{子|こ}どものネット{利用|りよう}　SNS・ゲームの{会社|かいしゃ}に{年齢確認|ねんれいかくにん}を{求|もと}める",
+      "paragraphs": [
+        "こども{家庭庁|かていちょう}の{専門家|せんもんか}の{会議|かいぎ}は12{月|がつ}18{日|にち}、{子|こ}どもがSNSを{安全|あんぜん}に{使|つか}うための{報告書|ほうこくしょ}の{案|あん}をまとめました。{利用者|りようしゃ}が{多|おお}いSNSや、チャットや「ガチャ」がついたオンラインゲームの{会社|かいしゃ}には、{自分|じぶん}で{言|い}うだけではない、{厳|きび}しい{年齢確認|ねんれいかくにん}が{求|もと}められます。マイナンバーカードや{身分証明書|みぶんしょうめいしょ}の{写真|しゃしん}を{送|おく}る{方法|ほうほう}などが{考|かんが}えられています。",
+        "{一方|いっぽう}で、{年齢|ねんれい}によって{全員|ぜんいん}の{使用|しよう}を{禁止|きんし}するルールは、{心|こころ}や{体|からだ}への{影響|えいきょう}の{根拠|こんきょ}が{十分|じゅうぶん}ではないとして、{見送|みおく}られました。{重大|じゅうだい}な{違反|いはん}をした{会社|かいしゃ}には、{罰金|ばっきん}などの{罰|ばつ}があります。{政府|せいふ}は{来年|らいねん}の{国会|こっかい}に、{法律|ほうりつ}を{変|か}える{案|あん}を{出|だ}すつもりです。"
+      ],
+      "vocab": [
+        {
+          "word": "{利用|りよう}",
+          "meaning": {
+            "fr": "utilisation",
+            "en": "use"
+          }
+        },
+        {
+          "word": "{年齢確認|ねんれいかくにん}",
+          "meaning": {
+            "fr": "vérification de l'âge",
+            "en": "age verification"
+          }
+        },
+        {
+          "word": "{求|もと}める",
+          "meaning": {
+            "fr": "exiger, demander",
+            "en": "to require, to ask for"
+          }
+        },
+        {
+          "word": "{禁止|きんし}",
+          "meaning": {
+            "fr": "interdiction",
+            "en": "ban, prohibition"
+          }
+        },
+        {
+          "word": "{違反|いはん}",
+          "meaning": {
+            "fr": "infraction",
+            "en": "violation"
+          }
+        },
+        {
+          "word": "{罰金|ばっきん}",
+          "meaning": {
+            "fr": "amende",
+            "en": "fine"
+          }
+        },
+        {
+          "word": "{政府|せいふ}",
+          "meaning": {
+            "fr": "gouvernement",
+            "en": "government"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{年齢確認|ねんれいかくにん}が{求|もと}められるのは、どんな{会社|かいしゃ}ですか。",
+          "choices": [
+            "{利用者|りようしゃ}が{多|おお}いSNSや、チャットやガチャのあるゲームの{会社|かいしゃ}",
+            "すべての{小|ちい}さいお{店|みせ}",
+            "{学校|がっこう}と{塾|じゅく}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Ce sont les réseaux sociaux très utilisés et les jeux avec chat ou gacha.",
+            "en": "Popular social networks and games with chat or gacha features."
+          }
+        },
+        {
+          "question": "{年齢|ねんれい}による{禁止|きんし}のルールが{見送|みおく}られた{理由|りゆう}は{何|なん}ですか。",
+          "choices": [
+            "お{金|かね}がかかるから",
+            "{影響|えいきょう}の{根拠|こんきょ}が{十分|じゅうぶん}ではないから",
+            "{子|こ}どもが{反対|はんたい}したから"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les preuves d'un effet sur le corps et l'esprit ne sont pas jugées suffisantes.",
+            "en": "The evidence of effects on mind and body was judged insufficient."
+          }
+        },
+        {
+          "question": "{政府|せいふ}はいつ{法律|ほうりつ}を{変|か}える{案|あん}を{出|だ}すつもりですか。",
+          "choices": [
+            "{来年|らいねん}の{国会|こっかい}",
+            "{今日|きょう}",
+            "10{年後|ねんご}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le gouvernement vise la session du Parlement de l'an prochain.",
+            "en": "The government aims for next year's Diet session."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "SNS・オンラインゲームに{厳格|げんかく}な{年齢確認|ねんれいかくにん}　{一律|いちりつ}の{利用制限|りようせいげん}は{見送|みおく}り",
+      "paragraphs": [
+        "こども{家庭庁|かていちょう}の{有識者会議|ゆうしきしゃかいぎ}は18{日|にち}、{子|こ}どものSNS{利用|りよう}をめぐる{規制|きせい}のあり{方|かた}について{報告書案|ほうこくしょあん}を{示|しめ}し、おおむね{了承|りょうしょう}された。{一定規模|いっていきぼ}{以上|いじょう}のSNSや、{利用者同士|りようしゃどうし}が{交流|こうりゅう}できるオンラインゲームの{運営会社|うんえいがいしゃ}に{対|たい}し、{自己申告|じこしんこく}に{頼|たよ}らない{厳格|げんかく}な{年齢確認|ねんれいかくにん}を{義務付|ぎむづ}けるという。",
+        "{規制|きせい}の{対象|たいしょう}を{決|き}める{際|さい}には、{動画|どうが}が{次々|つぎつぎ}に{表示|ひょうじ}される「{無限|むげん}スクロール」や、{面識|めんしき}のない{人|ひと}とつながる{機能|きのう}、{有料|ゆうりょう}のくじである「ガチャ{課金|かきん}」など、{子|こ}どもにとってリスクになり{得|う}る{機能|きのう}が{考慮|こうりょ}される。{保護者|ほごしゃ}に{無断|むだん}で{高額|こうがく}の{課金|かきん}をしてしまうトラブルも{背景|はいけい}にある。",
+        "{一方|いっぽう}、{年齢|ねんれい}による{一律|いちりつ}の{利用制限|りようせいげん}は、{心身|しんしん}への{影響|えいきょう}について{根拠|こんきょ}が{不十分|ふじゅうぶん}だとして{導入|どうにゅう}が{見送|みおく}られた。{生成|せいせい}AIも{今回|こんかい}は{対象外|たいしょうがい}となった。{政府|せいふ}は{来年|らいねん}の{通常国会|つうじょうこっかい}に{関連法|かんれんほう}の{改正案|かいせいあん}を{提出|ていしゅつ}する{方針|ほうしん}だ。"
+      ],
+      "vocab": [
+        {
+          "word": "{義務付|ぎむづ}ける",
+          "meaning": {
+            "fr": "rendre obligatoire",
+            "en": "to make mandatory"
+          }
+        },
+        {
+          "word": "{厳格|げんかく}",
+          "meaning": {
+            "fr": "strict, rigoureux",
+            "en": "strict"
+          }
+        },
+        {
+          "word": "{運営|うんえい}",
+          "meaning": {
+            "fr": "gestion, exploitation (d'un service)",
+            "en": "operation, running"
+          }
+        },
+        {
+          "word": "{対象|たいしょう}",
+          "meaning": {
+            "fr": "cible, champ d'application",
+            "en": "target, scope"
+          }
+        },
+        {
+          "word": "{課金|かきん}",
+          "meaning": {
+            "fr": "achat payant dans une appli",
+            "en": "in-app payment"
+          }
+        },
+        {
+          "word": "{根拠|こんきょ}",
+          "meaning": {
+            "fr": "fondement, preuve",
+            "en": "basis, evidence"
+          }
+        },
+        {
+          "word": "{見送|みおく}る",
+          "meaning": {
+            "fr": "renoncer, reporter",
+            "en": "to shelve, to forgo"
+          }
+        },
+        {
+          "word": "{提出|ていしゅつ}",
+          "meaning": {
+            "fr": "dépôt, présentation",
+            "en": "submission"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「ガチャ{課金|かきん}」とは{何|なに}か。",
+          "choices": [
+            "{有料|ゆうりょう}のくじ",
+            "{無料|むりょう}の{動画|どうが}",
+            "ゲームの{大会|たいかい}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le « gacha » est une loterie payante dans les jeux.",
+            "en": "Gacha is a paid lottery inside games."
+          }
+        },
+        {
+          "question": "{生成|せいせい}AIはどうなったか。",
+          "choices": [
+            "{最|もっと}も{厳|きび}しい{規制|きせい}の{対象|たいしょう}になった",
+            "{今回|こんかい}は{規制|きせい}の{対象外|たいしょうがい}になった",
+            "{子|こ}どもの{利用|りよう}が{禁止|きんし}された"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'IA générative reste en dehors des règles pour cette fois.",
+            "en": "Generative AI is left out of the rules this time."
+          }
+        },
+        {
+          "question": "{課金|かきん}をめぐって、どんなトラブルが{起|お}きているか。",
+          "choices": [
+            "ゲームが{遅|おそ}くなる",
+            "{子|こ}どもが{保護者|ほごしゃ}に{無断|むだん}で{高額|こうがく}の{課金|かきん}をする",
+            "{会社|かいしゃ}が{税金|ぜいきん}を{払|はら}わない"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Des enfants font de gros achats sans l'accord de leurs parents.",
+            "en": "Children make expensive purchases without their parents' permission."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "こども{家庭庁|かていちょう}{有識者会議|ゆうしきしゃかいぎ}、SNS{事業者|じぎょうしゃ}に{罰則付|ばっそくつ}き{年齢確認義務|ねんれいかくにんぎむ}　{一律規制|いちりつきせい}は{見送|みおく}り",
+      "paragraphs": [
+        "こども{家庭庁|かていちょう}の{有識者会議|ゆうしきしゃかいぎ}は18{日|にち}、SNSを{利用|りよう}する{子|こ}どもの{保護策|ほごさく}に{関|かん}する{報告書案|ほうこくしょあん}を{取|と}りまとめた。{大手|おおて}SNS{事業者|じぎょうしゃ}や、{利用者間|りようしゃかん}の{交流機能|こうりゅうきのう}を{備|そな}えたオンラインゲームの{運営会社|うんえいがいしゃ}に{対|たい}し、{厳格|げんかく}な{年齢確認|ねんれいかくにん}に{加|くわ}え、{自社|じしゃ}サービスが{及|およ}ぼすリスクの{評価|ひょうか}と{公表|こうひょう}を{義務付|ぎむづ}けることが{柱|はしら}だ。",
+        "{規制|きせい}は{事業規模|じぎょうきぼ}や{機能|きのう}に{応|おう}じた3{段階|だんかい}とし、{中小|ちゅうしょう}{事業者|じぎょうしゃ}には{努力義務|どりょくぎむ}、{大規模|だいきぼ}{事業者|じぎょうしゃ}には{罰則付|ばっそくつ}きの{義務|ぎむ}を{課|か}す。{特|とく}に{影響力|えいきょうりょく}の{大|おお}きい{事業者|じぎょうしゃ}については、{国|くに}が{取|と}り{組|く}みをモニタリングすることも{想定|そうてい}されている。{年齢確認|ねんれいかくにん}の{手段|しゅだん}としては、マイナンバーカードの{活用|かつよう}や{身分証明書|みぶんしょうめいしょ}の{画像送信|がぞうそうしん}が{挙|あ}げられた。",
+        "{一方|いっぽう}、{年齢|ねんれい}による{一律|いちりつ}の{利用制限|りようせいげん}については、{心身|しんしん}への{影響|えいきょう}を{示|しめ}す{根拠|こんきょ}が{不十分|ふじゅうぶん}だとして{導入|どうにゅう}を{見送|みおく}った。{急速|きゅうそく}に{普及|ふきゅう}する{生成|せいせい}AIも{規制|きせい}の{対象外|たいしょうがい}とし、{実態調査|じったいちょうさ}を{継続|けいぞく}する。",
+        "{政府|せいふ}は{報告書|ほうこくしょ}を{踏|ふ}まえ、{青少年|せいしょうねん}インターネット{環境整備法|かんきょうせいびほう}の{改正案|かいせいあん}を{来年|らいねん}の{通常国会|つうじょうこっかい}に{提出|ていしゅつ}する{方針|ほうしん}だ。{保護者|ほごしゃ}らの{参考|さんこう}となるよう、{適切|てきせつ}な{利用年齢|りようねんれい}などを{示|しめ}した{指針|ししん}も{策定|さくてい}する。"
+      ],
+      "vocab": [
+        {
+          "word": "{取|と}りまとめる",
+          "meaning": {
+            "fr": "compiler, finaliser",
+            "en": "to compile, to finalize"
+          }
+        },
+        {
+          "word": "{及|およ}ぼす",
+          "meaning": {
+            "fr": "exercer (un effet), causer",
+            "en": "to exert, to cause"
+          }
+        },
+        {
+          "word": "{努力義務|どりょくぎむ}",
+          "meaning": {
+            "fr": "obligation de moyens (sans sanction)",
+            "en": "duty to make efforts"
+          }
+        },
+        {
+          "word": "{課|か}す",
+          "meaning": {
+            "fr": "imposer",
+            "en": "to impose"
+          }
+        },
+        {
+          "word": "{想定|そうてい}",
+          "meaning": {
+            "fr": "envisager, prévoir",
+            "en": "to envisage, assumption"
+          }
+        },
+        {
+          "word": "{導入|どうにゅう}",
+          "meaning": {
+            "fr": "introduction, mise en place",
+            "en": "introduction, adoption"
+          }
+        },
+        {
+          "word": "{踏|ふ}まえる",
+          "meaning": {
+            "fr": "se fonder sur",
+            "en": "to be based on"
+          }
+        },
+        {
+          "word": "{策定|さくてい}",
+          "meaning": {
+            "fr": "élaboration (d'un plan, de règles)",
+            "en": "formulation, drafting"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{規制|きせい}は{何段階|なんだんかい}に{分|わ}けられるか。",
+          "choices": [
+            "2{段階|だんかい}",
+            "3{段階|だんかい}",
+            "5{段階|だんかい}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les règles sont graduées en 3 niveaux selon la taille et les fonctions du service.",
+            "en": "The rules have 3 tiers depending on size and features."
+          }
+        },
+        {
+          "question": "{中小|ちゅうしょう}{事業者|じぎょうしゃ}に{課|か}されるのはどれか。",
+          "choices": [
+            "{罰則付|ばっそくつ}きの{義務|ぎむ}",
+            "{努力義務|どりょくぎむ}",
+            "{営業停止|えいぎょうていし}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Les petites et moyennes entreprises ont seulement une obligation de moyens, sans sanction.",
+            "en": "Small and medium firms only have a duty to make efforts."
+          }
+        },
+        {
+          "question": "{政府|せいふ}が{改正|かいせい}を{目指|めざ}す{法律|ほうりつ}はどれか。",
+          "choices": [
+            "{青少年|せいしょうねん}インターネット{環境整備法|かんきょうせいびほう}",
+            "{個人情報保護法|こじんじょうほうほごほう}",
+            "{著作権法|ちょさくけんほう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est la loi sur l'environnement Internet des jeunes qui doit être révisée.",
+            "en": "It is the Act on the Internet Environment for Young People."
+          }
+        }
+      ]
+    }
+  }
+}
