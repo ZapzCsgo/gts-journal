@@ -1,0 +1,533 @@
+{
+  "date": "2026-12-20",
+  "newsDate": "2026-12-19",
+  "category": "societe",
+  "title": "Antarctique : après un an sur la glace, la base japonaise accueille les nouveaux en high five !",
+  "summary": {
+    "fr": "Le 19 décembre, le premier hélicoptère parti du brise-glace Shirase a déposé une partie de la 68e expédition japonaise à la base Shōwa, en Antarctique. Sous un ciel sans nuage, l'équipe qui y vivait depuis un an l'a accueillie en tapant dans les mains : « Enfin les bruits de la civilisation ! »",
+    "en": "On December 19, the first helicopter from the icebreaker Shirase flew part of Japan's 68th Antarctic expedition to Syowa Station. Under a cloudless sky, the team that had spent a year there greeted them with high fives: \"We finally heard the sounds of civilization again!\""
+  },
+  "sources": [
+    {
+      "name": "Institut national de recherche polaire (国立極地研究所), blog de l'expédition, 19 décembre 2026 : 68次隊、第一便昭和基地に到着",
+      "url": "https://nipr-blog.nipr.ac.jp/jare/2026121968-2.html"
+    },
+    {
+      "name": "Funeco, 19 décembre 2026 : 砕氷艦「しらせ」、昭和基地沖約16kmに到達",
+      "url": "https://funeco.jp/news/news-39972/"
+    },
+    {
+      "name": "Sankei / iza, 19 décembre 2026 : 68次南極観測隊が昭和基地到着「久しぶりに文明の音」",
+      "url": "https://www.iza.ne.jp/article/20261219-H5IIAURV7FLZ3O2JB7OP3GBXK4/"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Le brise-glace japonais Shirase, coque orange, immobilisé au milieu de la banquise blanche en Antarctique",
+      "caption": "Le brise-glace Shirase dans les glaces de l'Antarctique (photo de 2023).",
+      "credit": "Photo : Force maritime d'autodéfense du Japon (海上自衛隊) / CC BY 4.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:JS%22Shirase%22(AGB-5003)_01.jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/JS%22Shirase%22%28AGB-5003%29_01.jpg",
+        "origin": "海上自衛隊, via Wikimedia Commons",
+        "author": "海上自衛隊 (Force maritime d'autodéfense du Japon)",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "なんきょくの きちに あたらしい ひとたちが きました",
+      "paragraphs": [
+        "12{月|がつ}19{日|にち}、ヘリコプターが なんきょくの 「しょうわきち」に つきました。{日本|にほん}から あたらしい ひとたちが きました。",
+        "きちの ひとたちは 1{年|ねん} なんきょくに いました。みんな えがおで ハイタッチを しました。その{日|ひ}は、そらが とても きれいでした。"
+      ],
+      "vocab": [
+        {
+          "word": "なんきょく",
+          "meaning": {
+            "fr": "Antarctique",
+            "en": "Antarctica"
+          }
+        },
+        {
+          "word": "きち",
+          "meaning": {
+            "fr": "base",
+            "en": "base"
+          }
+        },
+        {
+          "word": "ヘリコプター",
+          "meaning": {
+            "fr": "hélicoptère",
+            "en": "helicopter"
+          }
+        },
+        {
+          "word": "あたらしい",
+          "meaning": {
+            "fr": "nouveau",
+            "en": "new"
+          }
+        },
+        {
+          "word": "えがお",
+          "meaning": {
+            "fr": "sourire",
+            "en": "smile"
+          }
+        },
+        {
+          "word": "そら",
+          "meaning": {
+            "fr": "ciel",
+            "en": "sky"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ヘリコプターは どこに つきましたか。",
+          "choices": [
+            "なんきょくの きち",
+            "{日本|にほん}の {山|やま}",
+            "とうきょうの えき"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "L'hélicoptère est arrivé à la base Shōwa, en Antarctique.",
+            "en": "The helicopter arrived at Syowa Station in Antarctica."
+          }
+        },
+        {
+          "question": "きちの ひとたちは なんきょくに どのぐらい いましたか。",
+          "choices": [
+            "1かげつ",
+            "1{年|ねん}",
+            "10{年|ねん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ils sont restés un an (1年) en Antarctique.",
+            "en": "They stayed in Antarctica for one year."
+          }
+        },
+        {
+          "question": "その{日|ひ}の そらは どうでしたか。",
+          "choices": [
+            "あめでした",
+            "ゆきでした",
+            "とても きれいでした"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ce jour-là, le ciel était très beau.",
+            "en": "The sky was very clear that day."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{南極|なんきょく}の {基地|きち}に {新|あたら}しい {観測隊|かんそくたい}が {着|つ}きました",
+      "paragraphs": [
+        "12{月|がつ}19{日|にち}の {朝|あさ}、{南極|なんきょく}の {昭和基地|しょうわきち}に ヘリコプターが {着|つ}きました。{乗|の}っていたのは、{日本|にほん}から {来|き}た 68{次|じ}の {観測隊|かんそくたい}の {人|ひと}たちです。ヘリコプターは、{基地|きち}から 16キロぐらい はなれた {船|ふね}「しらせ」から {飛|と}んで きました。",
+        "{基地|きち}では、1{年|ねん} {南極|なんきょく}で {働|はたら}いた 67{次|じ}の {人|ひと}たちが {待|ま}って いました。みんな {笑顔|えがお}で ハイタッチを して、{日本|にほん}から {持|も}って きた「{初荷|はつに}」も {渡|わた}しました。{空|そら}には {雲|くも}が ひとつも ありませんでした。"
+      ],
+      "vocab": [
+        {
+          "word": "{南極|なんきょく}",
+          "meaning": {
+            "fr": "Antarctique",
+            "en": "Antarctica"
+          }
+        },
+        {
+          "word": "{基地|きち}",
+          "meaning": {
+            "fr": "base",
+            "en": "base"
+          }
+        },
+        {
+          "word": "{観測隊|かんそくたい}",
+          "meaning": {
+            "fr": "expédition scientifique",
+            "en": "research expedition"
+          }
+        },
+        {
+          "word": "{船|ふね}",
+          "meaning": {
+            "fr": "bateau",
+            "en": "ship"
+          }
+        },
+        {
+          "word": "{笑顔|えがお}",
+          "meaning": {
+            "fr": "sourire",
+            "en": "smile"
+          }
+        },
+        {
+          "word": "{渡|わた}す",
+          "meaning": {
+            "fr": "remettre, donner",
+            "en": "to hand over"
+          }
+        },
+        {
+          "word": "{雲|くも}",
+          "meaning": {
+            "fr": "nuage",
+            "en": "cloud"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ヘリコプターは どこから {飛|と}んで きましたか。",
+          "choices": [
+            "{船|ふね}「しらせ」",
+            "{東京|とうきょう}の {空港|くうこう}",
+            "オーストラリアの {町|まち}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Elle venait du bateau Shirase, à environ 16 km de la base.",
+            "en": "It came from the ship Shirase, about 16 km from the base."
+          }
+        },
+        {
+          "question": "67{次|じ}の {人|ひと}たちは {南極|なんきょく}に どのぐらい いましたか。",
+          "choices": [
+            "1か{月|げつ}",
+            "1{年|ねん}",
+            "3{年|ねん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'équipe n°67 a travaillé un an en Antarctique.",
+            "en": "The 67th team worked in Antarctica for one year."
+          }
+        },
+        {
+          "question": "{基地|きち}で みんなは {何|なに}を しましたか。",
+          "choices": [
+            "{歌|うた}を {歌|うた}いました",
+            "ハイタッチを しました",
+            "{雪|ゆき}で {遊|あそ}びました"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ils se sont tapé dans les mains (high five) avec le sourire.",
+            "en": "They gave each other high fives with big smiles."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "68{次|じ}{南極|なんきょく}{観測隊|かんそくたい}、{昭和基地|しょうわきち}に{到着|とうちゃく}　ハイタッチで{出迎|でむか}え",
+      "paragraphs": [
+        "{国立極地研究所|こくりつきょくちけんきゅうじょ}によると、12{月|がつ}19{日|にち}、{南極|なんきょく}{観測船|かんそくせん}「しらせ」から{飛|と}び{立|た}ったヘリコプターの{第一便|だいいちびん}が、{昭和基地|しょうわきち}に{到着|とうちゃく}した。{現地|げんち}の{時間|じかん}で{朝|あさ}8{時|じ}7{分|ふん}、{日本|にほん}の{時間|じかん}では{午後|ごご}2{時|じ}7{分|ふん}だった。「しらせ」は11{月|がつ}11{日|にち}に{横須賀|よこすか}を{出発|しゅっぱつ}し、オーストラリアを{通|とお}って{南極|なんきょく}に{向|む}かっていた。",
+        "{基地|きち}では、{約|やく}1{年|ねん}{南極|なんきょく}で{暮|く}らしてきた67{次|じ}の{越冬隊|えっとうたい}が、{笑顔|えがお}で{新|あたら}しい{仲間|なかま}を{迎|むか}えた。68{次|じ}の{青山|あおやま}{隊長|たいちょう}たちは、{日本|にほん}から{持|も}ってきた「{初荷|はつに}」を{江尻|えじり}{越冬隊長|えっとうたいちょう}に{渡|わた}した。{江尻|えじり}さんは「{久|ひさ}しぶりに{文明|ぶんめい}の{音|おと}を{聞|き}いた」と{話|はな}した。これから2つの{隊|たい}は、{観測|かんそく}の{仕事|しごと}の{引|ひ}き{継|つ}ぎを{始|はじ}める。"
+      ],
+      "vocab": [
+        {
+          "word": "{到着|とうちゃく}する",
+          "meaning": {
+            "fr": "arriver",
+            "en": "to arrive"
+          }
+        },
+        {
+          "word": "{出迎|でむか}える",
+          "meaning": {
+            "fr": "accueillir",
+            "en": "to welcome, to greet"
+          }
+        },
+        {
+          "word": "{越冬隊|えっとうたい}",
+          "meaning": {
+            "fr": "équipe d'hivernage",
+            "en": "wintering team"
+          }
+        },
+        {
+          "word": "{隊長|たいちょう}",
+          "meaning": {
+            "fr": "chef d'équipe",
+            "en": "team leader"
+          }
+        },
+        {
+          "word": "{久|ひさ}しぶり",
+          "meaning": {
+            "fr": "après longtemps",
+            "en": "for the first time in a while"
+          }
+        },
+        {
+          "word": "{引|ひ}き{継|つ}ぎ",
+          "meaning": {
+            "fr": "passation",
+            "en": "handover"
+          }
+        },
+        {
+          "word": "{現地|げんち}",
+          "meaning": {
+            "fr": "sur place",
+            "en": "local, on site"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ヘリコプターが{着|つ}いたのは、{日本|にほん}の{時間|じかん}で{何時|なんじ}ごろか。",
+          "choices": [
+            "{午前|ごぜん}8{時|じ}ごろ",
+            "{午後|ごご}2{時|じ}ごろ",
+            "{夜|よる}10{時|じ}ごろ"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "8 h 07 sur place, soit 14 h 07 à l'heure du Japon.",
+            "en": "8:07 local time, which is 2:07 p.m. in Japan."
+          }
+        },
+        {
+          "question": "「{初荷|はつに}」を{受|う}け{取|と}ったのはだれか。",
+          "choices": [
+            "{青山|あおやま}{隊長|たいちょう}",
+            "「しらせ」の{艦長|かんちょう}",
+            "{江尻|えじり}{越冬隊長|えっとうたいちょう}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "C'est Ejiri, le chef de l'équipe d'hivernage, qui a reçu les premiers colis.",
+            "en": "Ejiri, the wintering team leader, received the first cargo."
+          }
+        },
+        {
+          "question": "これから2つの{隊|たい}は{何|なに}をするか。",
+          "choices": [
+            "{仕事|しごと}の{引|ひ}き{継|つ}ぎ",
+            "{日本|にほん}への{帰国|きこく}",
+            "{新|あたら}しい{船|ふね}の{建造|けんぞう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Les deux équipes vont faire la passation du travail d'observation.",
+            "en": "The two teams will hand over the observation work."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "「{久|ひさ}しぶりに{文明|ぶんめい}の{音|おと}」　68{次|じ}{南極|なんきょく}{観測隊|かんそくたい}が{昭和基地|しょうわきち}{入|い}り",
+      "paragraphs": [
+        "{第|だい}68{次|じ}{南極地域観測隊|なんきょくちいきかんそくたい}を{乗|の}せた{砕氷艦|さいひょうかん}「しらせ」から、ヘリコプターの{第一便|だいいちびん}が19{日|にち}、{昭和基地|しょうわきち}に{到着|とうちゃく}した。「しらせ」は{基地|きち}の{北西|ほくせい}{約|やく}16キロの{海|うみ}に{停泊|ていはく}しており、ヘリは{現地|げんち}{時間|じかん}の{午前|ごぜん}8{時|じ}1{分|ふん}に{出発|しゅっぱつ}、わずか6{分|ぷん}で{基地|きち}に{着|つ}いた。",
+        "{雲|くも}ひとつない{快晴|かいせい}のもと、{青山|あおやま}{隊長|たいちょう}と「しらせ」の{艦長|かんちょう}は、67{次|じ}{越冬隊|えっとうたい}の{江尻|えじり}{隊長|たいちょう}に{日本|にほん}からの「{初荷|はつに}」を{手渡|てわた}した。ほかの{越冬隊員|えっとうたいいん}たちも、{新|あら}たにやってきた{仲間|なかま}をハイタッチで{歓迎|かんげい}し、{抱|だ}き{合|あ}う{姿|すがた}も{見|み}られた。",
+        "{江尻|えじり}さんは「1{年|ねん}は{長|なが}いようで{短|みじか}かったが、{久|ひさ}しぶりに{文明|ぶんめい}の{音|おと}を{聞|き}いた」と{語|かた}った。「しらせ」は{燃料|ねんりょう}の{輸送|ゆそう}に{欠|か}かせない「{接岸|せつがん}」を{近|ちか}いうちに{目指|めざ}しており、これから{物資|ぶっし}の{輸送|ゆそう}や{観測|かんそく}が{本格化|ほんかくか}する。{夏|なつ}の{隊員|たいいん}は、3{月|がつ}{下旬|げじゅん}に{帰国|きこく}する{予定|よてい}だ。"
+      ],
+      "vocab": [
+        {
+          "word": "{砕氷艦|さいひょうかん}",
+          "meaning": {
+            "fr": "brise-glace",
+            "en": "icebreaker"
+          }
+        },
+        {
+          "word": "{停泊|ていはく}する",
+          "meaning": {
+            "fr": "être au mouillage",
+            "en": "to be anchored"
+          }
+        },
+        {
+          "word": "{快晴|かいせい}",
+          "meaning": {
+            "fr": "grand beau temps",
+            "en": "clear sky"
+          }
+        },
+        {
+          "word": "{歓迎|かんげい}する",
+          "meaning": {
+            "fr": "accueillir chaleureusement",
+            "en": "to welcome"
+          }
+        },
+        {
+          "word": "{物資|ぶっし}",
+          "meaning": {
+            "fr": "matériel, provisions",
+            "en": "supplies"
+          }
+        },
+        {
+          "word": "{本格化|ほんかくか}する",
+          "meaning": {
+            "fr": "passer à la vitesse supérieure",
+            "en": "to get into full swing"
+          }
+        },
+        {
+          "word": "{接岸|せつがん}",
+          "meaning": {
+            "fr": "accostage",
+            "en": "berthing alongside"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「しらせ」は{基地|きち}からどのくらい{離|はな}れたところに{停泊|ていはく}しているか。",
+          "choices": [
+            "{約|やく}6キロ",
+            "{約|やく}16キロ",
+            "{約|やく}60キロ"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le Shirase est au mouillage à environ 16 km au nord-ouest de la base.",
+            "en": "Shirase is anchored about 16 km northwest of the base."
+          }
+        },
+        {
+          "question": "{江尻|えじり}さんの{言葉|ことば}に{合|あ}うものはどれか。",
+          "choices": [
+            "1{年|ねん}はとても{長|なが}く{感|かん}じた",
+            "{久|ひさ}しぶりに{文明|ぶんめい}の{音|おと}を{聞|き}いた",
+            "{早|はや}く{日本|にほん}に{帰|かえ}りたい"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il a dit avoir « entendu les bruits de la civilisation après longtemps », et que l'année avait paru courte.",
+            "en": "He said he heard the sounds of civilization for the first time in a while, and that the year felt short."
+          }
+        },
+        {
+          "question": "「{接岸|せつがん}」は{何|なん}のために{必要|ひつよう}か。",
+          "choices": [
+            "{燃料|ねんりょう}を{運|はこ}ぶため",
+            "ヘリを{飛|と}ばすため",
+            "{写真|しゃしん}を{撮|と}るため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "L'accostage est indispensable pour transporter le carburant.",
+            "en": "Berthing is essential for delivering fuel."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "68次南極観測隊、昭和基地に到着　越冬隊「久しぶりに文明の音」",
+      "paragraphs": [
+        "第68次南極地域観測隊を乗せた{砕氷艦|さいひょうかん}「しらせ」から、ヘリコプターの第一便が19日午前8時7分（日本時間同日午後2時7分）、昭和基地に到着した。{国立極地研究所|こくりつきょくちけんきゅうじょ}が明らかにした。「しらせ」は基地の北西約16キロの海域に{停泊|ていはく}しており、11月11日に横須賀を{出港|しゅっこう}後、オーストラリア・フリーマントルを{経由|けいゆ}して南極へ向かっていた。",
+        "雲一つない{快晴|かいせい}の下、第一便には68次隊の青山隊長と「しらせ」の艦長が{搭乗|とうじょう}し、67次越冬隊の江尻隊長に日本から{携|たずさ}えた「{初荷|はつに}」を手渡した。約1年にわたり基地を守ってきた越冬隊員らは、新たな隊員をハイタッチで出迎え、抱き合って到着を喜ぶ場面も見られた。",
+        "江尻隊長は「1年は長いようで短かったが、久しぶりに文明の音を聞いた。来ていただけてありがたい」と{感無量|かんむりょう}の{面持|おもも}ちで語った。今後は67次隊から68次隊へ、観測・{設営|せつえい}業務の{引|ひ}き{継|つ}ぎが進められる。",
+        "「しらせ」は燃料輸送を可能にする「{接岸|せつがん}」を近日中に目指しており、約740トンに上る物資の輸送が{本格化|ほんかくか}する{見通|みとお}しだ。夏隊は来年2月中旬に基地を離れ、3月下旬に帰国する予定となっている。"
+      ],
+      "vocab": [
+        {
+          "word": "{携|たずさ}える",
+          "meaning": {
+            "fr": "emporter avec soi",
+            "en": "to carry, to bring along"
+          }
+        },
+        {
+          "word": "{感無量|かんむりょう}",
+          "meaning": {
+            "fr": "profondément ému",
+            "en": "deeply moved"
+          }
+        },
+        {
+          "word": "{面持|おもも}ち",
+          "meaning": {
+            "fr": "expression du visage",
+            "en": "look, expression"
+          }
+        },
+        {
+          "word": "{設営|せつえい}",
+          "meaning": {
+            "fr": "installation, aménagement",
+            "en": "setting up (facilities)"
+          }
+        },
+        {
+          "word": "{見通|みとお}し",
+          "meaning": {
+            "fr": "perspective, prévision",
+            "en": "outlook, prospect"
+          }
+        },
+        {
+          "word": "{経由|けいゆ}する",
+          "meaning": {
+            "fr": "passer par",
+            "en": "to go via"
+          }
+        },
+        {
+          "word": "{搭乗|とうじょう}する",
+          "meaning": {
+            "fr": "monter à bord",
+            "en": "to board"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "第一便が昭和基地に到着したのは日本時間で何時か。",
+          "choices": [
+            "午前8時7分",
+            "午後2時7分",
+            "午後8時1分"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "8 h 07 sur place correspond à 14 h 07 au Japon.",
+            "en": "8:07 a.m. local time is 2:07 p.m. Japan time."
+          }
+        },
+        {
+          "question": "江尻隊長の発言から読み取れることとして最も適切なものはどれか。",
+          "choices": [
+            "越冬生活に強い不満を抱いていた",
+            "新たな隊の到着を心から喜んでいる",
+            "帰国の延期を望んでいる"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "« Merci d'être venus » : il se réjouit sincèrement de l'arrivée de la nouvelle équipe.",
+            "en": "\"Thank you for coming\": he is truly glad the new team has arrived."
+          }
+        },
+        {
+          "question": "「接岸」が目指されている主な理由は何か。",
+          "choices": [
+            "燃料輸送を可能にするため",
+            "観光客を受け入れるため",
+            "艦の修理を行うため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "L'accostage permet de livrer le carburant à la base.",
+            "en": "Berthing makes it possible to deliver fuel to the base."
+          }
+        }
+      ]
+    }
+  }
+}

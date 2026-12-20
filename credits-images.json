@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-20",
+      "file": "cover.webp",
+      "credit": "Photo : Force maritime d'autodéfense du Japon (海上自衛隊) / CC BY 4.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:JS%22Shirase%22(AGB-5003)_01.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/JS%22Shirase%22%28AGB-5003%29_01.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "海上自衛隊 (Force maritime d'autodéfense du Japon)",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-19",
       "file": "cover.webp",
       "credit": "Photo : www.Pixel.la Free Stock Photos / CC0",
