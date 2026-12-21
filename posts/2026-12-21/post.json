@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-21",
+  "newsDate": "2026-12-20",
+  "category": "meteo",
+  "title": "Premiers flocons à Tokyo : la neige arrive deux semaines plus tôt que d'habitude !",
+  "summary": {
+    "fr": "Le 20 décembre en fin d'après-midi, l'agence météo japonaise a annoncé la première neige de la saison au centre de Tokyo. C'est 14 jours plus tôt que la moyenne et 13 jours plus tôt que l'an dernier, alors sortez les écharpes et attention aux trottoirs glissants !",
+    "en": "Late in the afternoon of December 20, Japan's weather agency announced the season's first snow in central Tokyo. It came 14 days earlier than average and 13 days earlier than last year, so grab your scarves and watch out for icy sidewalks!"
+  },
+  "sources": [
+    {
+      "name": "tenki.jp (Japan Weather Association), 20 décembre 2026 : 【速報】東京初雪 平年より14日早い",
+      "url": "https://tenki.jp/forecaster/deskpart/2026/12/20/41701.html"
+    },
+    {
+      "name": "Weathernews, 20 décembre 2026 : 東京で初雪 平年より14日早く、昨シーズンより13日早い観測",
+      "url": "https://weathernews.jp/news/202612/200221?tpid=202612200221"
+    },
+    {
+      "name": "Kyodo News, 21 décembre 2026 : Tokyo sees season's 1st snowfall",
+      "url": "https://english.kyodonews.net/articles/-/95113"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Une rue d'Akihabara à Tokyo, la nuit, avec de la neige sur le trottoir, des traces de pas et des passants vus de dos sous les lumières des magasins",
+      "caption": "Akihabara sous la neige, à Tokyo (photo de février 2024).",
+      "credit": "Photo : nagi usano / CC BY 2.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E3%81%AE%E7%A7%8B%E8%91%89%E5%8E%9F_Snow_in_Akihabara_(53511027468).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E9%9B%AA%E3%81%AE%E7%A7%8B%E8%91%89%E5%8E%9F_Snow_in_Akihabara_%2853511027468%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "nagi usano from Tokyo, Japan",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "とうきょうで ことし はじめての ゆきです",
+      "paragraphs": [
+        "12{月|がつ}{20日|はつか}の ゆうがた、とうきょうで ゆきが ふりました。ことし はじめての ゆきです。",
+        "いつもの {年|とし}より 2しゅうかん はやいです。とても さむい {日|ひ}でした。",
+        "あしたの あさ、みちが すべりやすいです。ゆっくり あるいて ください。"
+      ],
+      "vocab": [
+        {
+          "word": "ゆき",
+          "meaning": {
+            "fr": "neige",
+            "en": "snow"
+          }
+        },
+        {
+          "word": "ふる",
+          "meaning": {
+            "fr": "tomber (pluie, neige)",
+            "en": "to fall (rain, snow)"
+          }
+        },
+        {
+          "word": "はじめて",
+          "meaning": {
+            "fr": "pour la première fois",
+            "en": "for the first time"
+          }
+        },
+        {
+          "word": "ゆうがた",
+          "meaning": {
+            "fr": "fin d'après-midi",
+            "en": "early evening"
+          }
+        },
+        {
+          "word": "さむい",
+          "meaning": {
+            "fr": "froid",
+            "en": "cold"
+          }
+        },
+        {
+          "word": "みち",
+          "meaning": {
+            "fr": "rue, chemin",
+            "en": "road, street"
+          }
+        },
+        {
+          "word": "ゆっくり",
+          "meaning": {
+            "fr": "lentement",
+            "en": "slowly"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "ゆきは いつ ふりましたか。",
+          "choices": [
+            "12{月|がつ}{20日|はつか}の ゆうがた",
+            "12{月|がつ}{20日|はつか}の あさ",
+            "1{月|がつ}1{日|にち}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La neige est tombée le 20 décembre en fin d'après-midi.",
+            "en": "The snow fell on the evening of December 20."
+          }
+        },
+        {
+          "question": "いつもの {年|とし}より どうでしたか。",
+          "choices": [
+            "おそかったです",
+            "2しゅうかん はやかったです",
+            "おなじでした"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Elle est arrivée deux semaines plus tôt que d'habitude.",
+            "en": "It came two weeks earlier than usual."
+          }
+        },
+        {
+          "question": "あしたの あさ、みちは どうですか。",
+          "choices": [
+            "あついです",
+            "きれいです",
+            "すべりやすいです"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Les rues risquent d'être glissantes le lendemain matin.",
+            "en": "The streets may be slippery the next morning."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "{東京|とうきょう}で {初雪|はつゆき}　いつもより 2{週間|しゅうかん} {早|はや}い",
+      "paragraphs": [
+        "12{月|がつ}{20日|はつか}の {夕方|ゆうがた}、{気象庁|きしょうちょう}は「{東京|とうきょう}で {初雪|はつゆき}が {降|ふ}りました」と {発表|はっぴょう}しました。{初雪|はつゆき}は、その {冬|ふゆ}に はじめて {降|ふ}る {雪|ゆき}の ことです。",
+        "{今年|ことし}の {初雪|はつゆき}は、いつもの {年|とし}より {14日|じゅうよっか}、{去年|きょねん}より 13{日|にち} {早|はや}かったです。{昼|ひる}は {雨|あめ}でしたが、{夕方|ゆうがた}に {気温|きおん}が 2{度|ど}ぐらいまで {下|さ}がって、{雨|あめ}が {雪|ゆき}に {変|か}わりました。",
+        "{次|つぎ}の {日|ひ}の {朝|あさ}は、{道|みち}が {凍|こお}って すべりやすく なるかもしれません。{車|くるま}を {運転|うんてん}する {人|ひと}も、{歩|ある}く {人|ひと}も {気|き}を つけて ください。"
+      ],
+      "vocab": [
+        {
+          "word": "{初雪|はつゆき}",
+          "meaning": {
+            "fr": "première neige de l'hiver",
+            "en": "first snow of the season"
+          }
+        },
+        {
+          "word": "{発表|はっぴょう}する",
+          "meaning": {
+            "fr": "annoncer",
+            "en": "to announce"
+          }
+        },
+        {
+          "word": "{気温|きおん}",
+          "meaning": {
+            "fr": "température",
+            "en": "temperature"
+          }
+        },
+        {
+          "word": "{下|さ}がる",
+          "meaning": {
+            "fr": "baisser",
+            "en": "to go down"
+          }
+        },
+        {
+          "word": "{変|か}わる",
+          "meaning": {
+            "fr": "changer, se transformer",
+            "en": "to change"
+          }
+        },
+        {
+          "word": "{凍|こお}る",
+          "meaning": {
+            "fr": "geler",
+            "en": "to freeze"
+          }
+        },
+        {
+          "word": "{気|き}を つける",
+          "meaning": {
+            "fr": "faire attention",
+            "en": "to be careful"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "「{初雪|はつゆき}」は {何|なん}ですか。",
+          "choices": [
+            "{冬|ふゆ}に はじめて {降|ふ}る {雪|ゆき}",
+            "{一番|いちばん} たくさん {降|ふ}る {雪|ゆき}",
+            "{山|やま}の {上|うえ}の {雪|ゆき}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le hatsuyuki, c'est la première neige de l'hiver.",
+            "en": "Hatsuyuki is the first snow of the winter."
+          }
+        },
+        {
+          "question": "{今年|ことし}の {初雪|はつゆき}は {去年|きょねん}より どうでしたか。",
+          "choices": [
+            "13{日|にち} {遅|おそ}かった",
+            "13{日|にち} {早|はや}かった",
+            "{同|おな}じ {日|ひ}だった"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Elle est arrivée 13 jours plus tôt que l'an dernier.",
+            "en": "It came 13 days earlier than last year."
+          }
+        },
+        {
+          "question": "{昼|ひる}の {天気|てんき}は {何|なん}でしたか。",
+          "choices": [
+            "{晴|は}れ",
+            "{雪|ゆき}",
+            "{雨|あめ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il pleuvait en journée, puis la pluie s'est transformée en neige le soir.",
+            "en": "It rained during the day, then turned to snow in the evening."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "{東京都心|とうきょうとしん}で{初雪|はつゆき}を{観測|かんそく}　{平年|へいねん}より{14日|じゅうよっか}{早|はや}く",
+      "paragraphs": [
+        "{気象庁|きしょうちょう}は12{月|がつ}{20日|はつか}の{午後|ごご}5{時|じ}{半|はん}ごろ、{東京|とうきょう}の{都心|としん}で{初雪|はつゆき}を{観測|かんそく}したと{発表|はっぴょう}した。{平年|へいねん}より{14日|じゅうよっか}、{昨|さく}シーズンより13{日|にち}{早|はや}い。この{日|ひ}は{低気圧|ていきあつ}の{影響|えいきょう}で{関東|かんとう}は{朝|あさ}から{雨|あめ}だったが、{夕方|ゆうがた}になって{気温|きおん}が2{度|ど}{台|だい}まで{下|さ}がり、{雨|あめ}に{雪|ゆき}が{混|ま}じり{始|はじ}めた。{同|おな}じ{日|ひ}には、{水戸|みと}や{熊谷|くまがや}、{前橋|まえばし}でも{初雪|はつゆき}が{観測|かんそく}された。",
+        "ちなみに、{東京|とうきょう}で{一番|いちばん}{早|はや}い{初雪|はつゆき}は1900{年|ねん}の11{月|がつ}17{日|にち}、{一番|いちばん}{遅|おそ}いのは2007{年|ねん}の3{月|がつ}16{日|にち}だそうだ。{気象庁|きしょうちょう}は、21{日|にち}の{朝|あさ}にかけて{道路|どうろ}が{凍|こお}るおそれがあるとして、{車|くるま}の{運転|うんてん}や{歩|ある}くときに{注意|ちゅうい}するよう{呼|よ}びかけている。"
+      ],
+      "vocab": [
+        {
+          "word": "{観測|かんそく}する",
+          "meaning": {
+            "fr": "observer, mesurer",
+            "en": "to observe"
+          }
+        },
+        {
+          "word": "{平年|へいねん}",
+          "meaning": {
+            "fr": "moyenne des années",
+            "en": "normal year, average"
+          }
+        },
+        {
+          "word": "{低気圧|ていきあつ}",
+          "meaning": {
+            "fr": "dépression (météo)",
+            "en": "low-pressure system"
+          }
+        },
+        {
+          "word": "{影響|えいきょう}",
+          "meaning": {
+            "fr": "influence, effet",
+            "en": "influence, effect"
+          }
+        },
+        {
+          "word": "{混|ま}じる",
+          "meaning": {
+            "fr": "se mélanger",
+            "en": "to be mixed"
+          }
+        },
+        {
+          "word": "{呼|よ}びかける",
+          "meaning": {
+            "fr": "appeler à, inviter à",
+            "en": "to call on, to urge"
+          }
+        },
+        {
+          "word": "おそれがある",
+          "meaning": {
+            "fr": "risquer de",
+            "en": "there is a risk of"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{初雪|はつゆき}が{観測|かんそく}されたのは{何時|なんじ}ごろか。",
+          "choices": [
+            "{朝|あさ}9{時|じ}ごろ",
+            "{午後|ごご}5{時|じ}{半|はん}ごろ",
+            "{夜|よる}11{時|じ}ごろ"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "L'annonce est tombée vers 17 h 30.",
+            "en": "It was announced around 5:30 p.m."
+          }
+        },
+        {
+          "question": "{東京|とうきょう}で{一番|いちばん}{早|はや}い{初雪|はつゆき}はいつか。",
+          "choices": [
+            "1900{年|ねん}11{月|がつ}17{日|にち}",
+            "2007{年|ねん}3{月|がつ}16{日|にち}",
+            "2026{年|ねん}12{月|がつ}{20日|はつか}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le record de précocité date du 17 novembre 1900.",
+            "en": "The earliest first snow on record was November 17, 1900."
+          }
+        },
+        {
+          "question": "{気象庁|きしょうちょう}は{何|なに}に{注意|ちゅうい}するよう{呼|よ}びかけたか。",
+          "choices": [
+            "{強|つよ}い{日差|ひざ}し",
+            "{大|おお}きな{地震|じしん}",
+            "{道路|どうろ}の{凍結|とうけつ}"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "L'agence a appelé à la prudence à cause des routes verglacées.",
+            "en": "The agency warned about icy roads."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "{都心|としん}に{初雪|はつゆき}　{平年|へいねん}より2{週間|しゅうかん}{早|はや}く、12{月|がつ}の{積雪|せきせつ}なら22{年|ねん}ぶり",
+      "paragraphs": [
+        "{前線|ぜんせん}を{伴|ともな}う{低気圧|ていきあつ}が{本州|ほんしゅう}の{南|みなみ}を{進|すす}んだ{影響|えいきょう}で、{20日|はつか}の{関東甲信|かんとうこうしん}は{広|ひろ}い{範囲|はんい}で{雨|あめ}や{雪|ゆき}となった。{東京管区気象台|とうきょうかんくきしょうだい}は{同日|どうじつ}{夕方|ゆうがた}、{東京都心|とうきょうとしん}で{初雪|はつゆき}を{観測|かんそく}したと{発表|はっぴょう}した。{平年|へいねん}より{14日|じゅうよっか}、{昨冬|さくとう}より13{日|にち}{早|はや}い{初雪|はつゆき}だ。",
+        "{都心|としん}では{日中|にっちゅう}は{冷|つめ}たい{雨|あめ}が{降|ふ}り{続|つづ}いていたが、{夕方|ゆうがた}に{気温|きおん}が2{度|ど}{台|だい}まで{下|さ}がり、みぞれに{変|か}わった。{水戸|みと}、{熊谷|くまがや}、{前橋|まえばし}などでも{同|おな}じ{日|ひ}に{初雪|はつゆき}が{観測|かんそく}されている。",
+        "{気象庁|きしょうちょう}によると、{東京|とうきょう}23{区|く}でも{雪|ゆき}が{積|つ}もる{可能性|かのうせい}があり、{都心|としん}で12{月|がつ}に{積雪|せきせつ}が{記録|きろく}されれば2004{年|ねん}{以来|いらい}22{年|ねん}ぶりとなる。{同庁|どうちょう}は、{大雪|おおゆき}や{路面|ろめん}の{凍結|とうけつ}による{交通|こうつう}への{影響|えいきょう}に{注意|ちゅうい}するよう{呼|よ}びかけている。"
+      ],
+      "vocab": [
+        {
+          "word": "{伴|ともな}う",
+          "meaning": {
+            "fr": "s'accompagner de",
+            "en": "to accompany"
+          }
+        },
+        {
+          "word": "{範囲|はんい}",
+          "meaning": {
+            "fr": "zone, étendue",
+            "en": "range, area"
+          }
+        },
+        {
+          "word": "みぞれ",
+          "meaning": {
+            "fr": "neige fondue",
+            "en": "sleet"
+          }
+        },
+        {
+          "word": "{積雪|せきせつ}",
+          "meaning": {
+            "fr": "neige au sol",
+            "en": "snow cover"
+          }
+        },
+        {
+          "word": "～ぶり",
+          "meaning": {
+            "fr": "pour la première fois depuis…",
+            "en": "for the first time in (a period)"
+          }
+        },
+        {
+          "word": "{路面|ろめん}",
+          "meaning": {
+            "fr": "chaussée",
+            "en": "road surface"
+          }
+        },
+        {
+          "word": "{凍結|とうけつ}",
+          "meaning": {
+            "fr": "gel, verglas",
+            "en": "freezing, icing"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{初雪|はつゆき}の{原因|げんいん}となったのは{何|なに}か。",
+          "choices": [
+            "{台風|たいふう}",
+            "{本州|ほんしゅう}の{南|みなみ}を{進|すす}んだ{低気圧|ていきあつ}",
+            "{高気圧|こうきあつ}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est une dépression passée au sud de Honshū qui a apporté pluie et neige.",
+            "en": "A low-pressure system passing south of Honshu brought rain and snow."
+          }
+        },
+        {
+          "question": "{都心|としん}で12{月|がつ}に{積雪|せきせつ}が{記録|きろく}されると、{何年|なんねん}ぶりになるか。",
+          "choices": [
+            "2{年|ねん}ぶり",
+            "13{年|ねん}ぶり",
+            "22{年|ねん}ぶり"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Ce serait la première neige au sol en décembre depuis 2004, soit 22 ans.",
+            "en": "It would be the first December snow cover since 2004, 22 years ago."
+          }
+        },
+        {
+          "question": "{日中|にっちゅう}の{都心|としん}の{天気|てんき}として{正|ただ}しいものはどれか。",
+          "choices": [
+            "{冷|つめ}たい{雨|あめ}が{降|ふ}っていた",
+            "{一日中|いちにちじゅう}{晴|は}れていた",
+            "{朝|あさ}から{大雪|おおゆき}だった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "En journée, il tombait une pluie froide.",
+            "en": "During the day, a cold rain was falling."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "東京都心で初雪観測　平年より14日早く、交通への影響に警戒",
+      "paragraphs": [
+        "東京管区気象台は20日夕方、東京都心で初雪を観測したと発表した。平年より14日、昨冬より13日早い。前線を伴う低気圧が本州の南岸を{東進|とうしん}した影響で、関東甲信は朝から広い範囲で雨となり、都心でも夕方に気温が2度台まで下がったことで、雨に{霙|みぞれ}が混じり始めた。同日には水戸、熊谷、前橋でも初雪が観測された。",
+        "都心の初雪の観測史上最も早い記録は1900年11月17日、最も遅いのは2007年3月16日とされる。例年より早い初雪で、師走の都心に冬の便りが一足早く届いた{格好|かっこう}だ。",
+        "気象庁によると、21日にかけては東京23区でも{積雪|せきせつ}の{恐|おそ}れがあり、都心で12月に積雪が記録されれば2004年以来22年ぶりとなる。同庁は大雪や{路面|ろめん}の凍結による交通障害への警戒を呼びかけており、首都高速道路の一部区間では予防的な通行止めも実施された。"
+      ],
+      "vocab": [
+        {
+          "word": "{東進|とうしん}する",
+          "meaning": {
+            "fr": "progresser vers l'est",
+            "en": "to move eastward"
+          }
+        },
+        {
+          "word": "{観測史上|かんそくしじょう}",
+          "meaning": {
+            "fr": "depuis le début des relevés",
+            "en": "in recorded history"
+          }
+        },
+        {
+          "word": "{師走|しわす}",
+          "meaning": {
+            "fr": "décembre (mot ancien)",
+            "en": "December (traditional)"
+          }
+        },
+        {
+          "word": "{一足|ひとあし}{早|はや}く",
+          "meaning": {
+            "fr": "un peu en avance",
+            "en": "a little earlier"
+          }
+        },
+        {
+          "word": "{格好|かっこう}",
+          "meaning": {
+            "fr": "(tournure) ce qui revient à",
+            "en": "(expression) it amounts to"
+          }
+        },
+        {
+          "word": "{交通障害|こうつうしょうがい}",
+          "meaning": {
+            "fr": "perturbations de la circulation",
+            "en": "traffic disruption"
+          }
+        },
+        {
+          "word": "{予防的|よぼうてき}",
+          "meaning": {
+            "fr": "préventif",
+            "en": "precautionary"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "本文によると、都心の初雪は平年と比べてどうだったか。",
+          "choices": [
+            "14日遅かった",
+            "平年並みだった",
+            "14日早かった"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Elle est arrivée 14 jours plus tôt que la moyenne.",
+            "en": "It came 14 days earlier than average."
+          }
+        },
+        {
+          "question": "「師走の都心に冬の便りが一足早く届いた格好だ」の意味に最も近いものはどれか。",
+          "choices": [
+            "12月の東京に、例年より早く冬らしい知らせが来た",
+            "12月の東京に、手紙がたくさん届いた",
+            "12月の東京は、例年より暖かかった"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "La phrase veut dire que l'hiver s'est annoncé plus tôt que d'habitude à Tokyo en décembre.",
+            "en": "It means winter announced itself earlier than usual in Tokyo in December."
+          }
+        },
+        {
+          "question": "首都高速道路で行われた対策は何か。",
+          "choices": [
+            "料金の無料化",
+            "予防的な通行止め",
+            "速度制限の解除"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Certaines portions de l'autoroute urbaine ont été fermées par précaution.",
+            "en": "Some sections of the Metropolitan Expressway were closed as a precaution."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-21",
+      "file": "cover.webp",
+      "credit": "Photo : nagi usano / CC BY 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:%E9%9B%AA%E3%81%AE%E7%A7%8B%E8%91%89%E5%8E%9F_Snow_in_Akihabara_(53511027468).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/%E9%9B%AA%E3%81%AE%E7%A7%8B%E8%91%89%E5%8E%9F_Snow_in_Akihabara_%2853511027468%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "nagi usano from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-20",
       "file": "cover.webp",
       "credit": "Photo : Force maritime d'autodéfense du Japon (海上自衛隊) / CC BY 4.0",

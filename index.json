@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-21",
+      "title": "Premiers flocons à Tokyo : la neige arrive deux semaines plus tôt que d'habitude !",
+      "category": "meteo",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-20",
       "title": "Antarctique : après un an sur la glace, la base japonaise accueille les nouveaux en high five !",
       "category": "societe",
