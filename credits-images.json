@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-22",
+      "file": "cover.webp",
+      "credit": "Photo : Cesar I. Martins / CC BY 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Ueno_Zoo_-_Tokyo_-_Japan_(15244475353).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Polar_Bear_-_Ueno_Zoo_-_Tokyo_-_Japan_%2815244475353%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Cesar I. Martins from Jundiai, Brazil",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-21",
       "file": "cover.webp",
       "credit": "Photo : nagi usano / CC BY 2.0",

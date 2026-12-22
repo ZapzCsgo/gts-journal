@@ -1,0 +1,541 @@
+{
+  "date": "2026-12-22",
+  "newsDate": "2026-12-21",
+  "category": "societe",
+  "title": "Fubuki, l'ours polaire star de Nagoya, déménage au zoo d'Ueno à Tokyo !",
+  "summary": {
+    "fr": "Le 21 décembre, Fubuki, un ours polaire mâle de 5 ans, a quitté le zoo de Higashiyama à Nagoya pour rejoindre le zoo d'Ueno à Tokyo, dans l'espoir d'y fonder une famille. La veille, ses fans sont venus de loin pour lui dire au revoir, et les Tokyoïtes devront patienter un peu avant de le voir.",
+    "en": "On December 21, Fubuki, a 5-year-old male polar bear, left Higashiyama Zoo in Nagoya for Ueno Zoo in Tokyo, in the hope of starting a family there. The day before, fans came from far away to say goodbye, and Tokyo visitors will have to wait a little before seeing him."
+  },
+  "sources": [
+    {
+      "name": "CBC テレビ (TBS NEWS DIG), 21 décembre 2026 : ホッキョクグマ「フブキ」が繁殖目的で上野動物園へ",
+      "url": "https://newsdig.tbs.co.jp/articles/cbc/3172350"
+    },
+    {
+      "name": "Sankei, 4 décembre 2026 : 上野動物園にホッキョクグマ「フブキ」が入園へ 21日、名古屋・東山から",
+      "url": "https://sankei.com/article/20261204-BBZHGG2GBNF6HFC2QDPGKIKJ2E"
+    },
+    {
+      "name": "中京テレビ (NNN), 7 décembre 2026 : 東山動植物園からホッキョクグマが姿消す 最後の1頭「フブキ」が上野へ転出",
+      "url": "https://news.ntv.co.jp/n/ctv/category/life/ct1dcf761910924070ac0adcd32ef5c754"
+    }
+  ],
+  "images": [
+    {
+      "file": "cover.webp",
+      "alt": "Un ours polaire nage sous l'eau, vu de profil à travers la vitre d'un bassin turquoise, avec un rocher clair à droite",
+      "caption": "Un ours polaire dans le bassin du zoo d'Ueno (photo de 2014, ce n'est pas Fubuki).",
+      "credit": "Photo : Cesar I. Martins / CC BY 2.0",
+      "source": {
+        "url": "https://commons.wikimedia.org/wiki/File:Polar_Bear_-_Ueno_Zoo_-_Tokyo_-_Japan_(15244475353).jpg",
+        "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Polar_Bear_-_Ueno_Zoo_-_Tokyo_-_Japan_%2815244475353%29.jpg",
+        "origin": "Wikimedia Commons",
+        "author": "Cesar I. Martins from Jundiai, Brazil",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+      }
+    }
+  ],
+  "levels": {
+    "N5": {
+      "title": "ホッキョクグマの フブキが とうきょうへ",
+      "paragraphs": [
+        "ホッキョクグマの「フブキ」は 5さいの オスです。なごやの どうぶつえんに いました。",
+        "12{月|がつ}21{日|にち}に、とうきょうの うえの どうぶつえんへ ひっこしました。",
+        "20{日|はつか}は なごやで さいごの {日|ひ}でした。たくさんの {人|ひと}が フブキに あいに きました。うえのでは、まだ フブキを {見|み}る ことが できません。"
+      ],
+      "vocab": [
+        {
+          "word": "ホッキョクグマ",
+          "meaning": {
+            "fr": "ours polaire",
+            "en": "polar bear"
+          }
+        },
+        {
+          "word": "どうぶつえん",
+          "meaning": {
+            "fr": "zoo",
+            "en": "zoo"
+          }
+        },
+        {
+          "word": "ひっこす",
+          "meaning": {
+            "fr": "déménager",
+            "en": "to move (house)"
+          }
+        },
+        {
+          "word": "オス",
+          "meaning": {
+            "fr": "mâle (animal)",
+            "en": "male (animal)"
+          }
+        },
+        {
+          "word": "さいご",
+          "meaning": {
+            "fr": "dernier",
+            "en": "last"
+          }
+        },
+        {
+          "word": "あう",
+          "meaning": {
+            "fr": "rencontrer, voir quelqu'un",
+            "en": "to meet"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "フブキは なんさいですか。",
+          "choices": [
+            "3さい",
+            "5さい",
+            "10さい"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Fubuki a 5 ans.",
+            "en": "Fubuki is 5 years old."
+          }
+        },
+        {
+          "question": "フブキは どこへ ひっこしましたか。",
+          "choices": [
+            "なごや",
+            "あきた",
+            "とうきょう"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il a déménagé au zoo d'Ueno, à Tokyo.",
+            "en": "He moved to Ueno Zoo in Tokyo."
+          }
+        },
+        {
+          "question": "20{日|はつか}に なにが ありましたか。",
+          "choices": [
+            "たくさんの {人|ひと}が あいに きました",
+            "フブキが うまれました",
+            "どうぶつえんが やすみでした"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le 20, beaucoup de gens sont venus le voir une dernière fois.",
+            "en": "On the 20th, many people came to see him one last time."
+          }
+        }
+      ]
+    },
+    "N4": {
+      "title": "ホッキョクグマの「フブキ」、{名古屋|なごや}から {東京|とうきょう}へ {引|ひ}っ{越|こ}し",
+      "paragraphs": [
+        "{名古屋|なごや}の {東山動植物園|ひがしやまどうしょくぶつえん}に いた ホッキョクグマの「フブキ」が、12{月|がつ}21{日|にち}、{東京|とうきょう}の {上野動物園|うえのどうぶつえん}に {引|ひ}っ{越|こ}しました。フブキは 5{歳|さい}の オスです。",
+        "{上野|うえの}には メスの ホッキョクグマが 1{頭|とう}だけ います。{赤|あか}ちゃんが {生|う}まれるように、{日本|にほん}の {動物園|どうぶつえん}が {協力|きょうりょく}して いるのです。",
+        "{前|まえ}の {日|ひ}の 20{日|はつか}は、{名古屋|なごや}で フブキに {会|あ}える {最後|さいご}の {日|ひ}でした。{遠|とお}くから {来|き}た ファンも いて、「さびしいけど、{東京|とうきょう}に また {会|あ}いに {行|い}く」と {話|はな}して いました。{上野|うえの}で いつ {見|み}られるかは、まだ {決|き}まって いません。"
+      ],
+      "vocab": [
+        {
+          "word": "{引|ひ}っ{越|こ}す",
+          "meaning": {
+            "fr": "déménager",
+            "en": "to move (house)"
+          }
+        },
+        {
+          "word": "～{頭|とう}",
+          "meaning": {
+            "fr": "compteur des gros animaux",
+            "en": "counter for large animals"
+          }
+        },
+        {
+          "word": "{赤|あか}ちゃん",
+          "meaning": {
+            "fr": "bébé",
+            "en": "baby"
+          }
+        },
+        {
+          "word": "{協力|きょうりょく}する",
+          "meaning": {
+            "fr": "coopérer",
+            "en": "to cooperate"
+          }
+        },
+        {
+          "word": "{最後|さいご}",
+          "meaning": {
+            "fr": "dernier",
+            "en": "last"
+          }
+        },
+        {
+          "word": "さびしい",
+          "meaning": {
+            "fr": "triste, qui se sent seul",
+            "en": "lonely, sad"
+          }
+        },
+        {
+          "word": "{決|き}まる",
+          "meaning": {
+            "fr": "être décidé",
+            "en": "to be decided"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "フブキは どこから {来|き}ましたか。",
+          "choices": [
+            "{名古屋|なごや}の {東山動植物園|ひがしやまどうしょくぶつえん}",
+            "{大阪|おおさか}の {天王寺動物園|てんのうじどうぶつえん}",
+            "{北海道|ほっかいどう}の {旭山動物園|あさひやまどうぶつえん}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Fubuki vient du zoo de Higashiyama, à Nagoya.",
+            "en": "Fubuki comes from Higashiyama Zoo in Nagoya."
+          }
+        },
+        {
+          "question": "{上野|うえの}には ホッキョクグマが {何頭|なんとう} いましたか。",
+          "choices": [
+            "0{頭|とう}",
+            "メスが 1{頭|とう}",
+            "オスが 2{頭|とう}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Ueno n'avait plus qu'une femelle.",
+            "en": "Ueno had only one female."
+          }
+        },
+        {
+          "question": "{上野|うえの}で フブキに いつ {会|あ}えますか。",
+          "choices": [
+            "12{月|がつ}21{日|にち}から",
+            "1{月|がつ}1{日|ついたち}から",
+            "まだ {決|き}まって いない"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "La date n'est pas encore fixée.",
+            "en": "The date has not been decided yet."
+          }
+        }
+      ]
+    },
+    "N3": {
+      "title": "{人気者|にんきもの}のホッキョクグマ「フブキ」、{繁殖|はんしょく}のため{上野|うえの}へ",
+      "paragraphs": [
+        "{名古屋市|なごやし}の{東山動植物園|ひがしやまどうしょくぶつえん}で{暮|く}らしていたオスのホッキョクグマ「フブキ」（5{歳|さい}）が12{月|がつ}21{日|にち}、{東京|とうきょう}の{上野動物園|うえのどうぶつえん}へ{引|ひ}っ{越|こ}した。{日本動物園水族館協会|にほんどうぶつえんすいぞくかんきょうかい}の{計画|けいかく}に{基|もと}づくもので、{目的|もくてき}は{繁殖|はんしょく}だ。{上野|うえの}では、それまでいたオスが{大阪|おおさか}の{天王寺動物園|てんのうじどうぶつえん}へ{移|うつ}り、メス1{頭|とう}だけになっていた。",
+        "フブキは2020{年|ねん}に{秋田県|あきたけん}の{水族館|すいぞくかん}で{生|う}まれ、2023{年|ねん}から{名古屋|なごや}で{暮|く}らしてきた。{園|えん}の{人気投票|にんきとうひょう}では3{位|い}に{選|えら}ばれた{人気者|にんきもの}で、{最後|さいご}の{公開日|こうかいび}となった20{日|はつか}には{多|おお}くのファンが{別|わか}れを{惜|お}しんだ。{上野|うえの}ではしばらく{検疫|けんえき}を{行|おこな}うため、{公開日|こうかいび}はまだ{決|き}まっていない。"
+      ],
+      "vocab": [
+        {
+          "word": "{暮|く}らす",
+          "meaning": {
+            "fr": "vivre",
+            "en": "to live"
+          }
+        },
+        {
+          "word": "{基|もと}づく",
+          "meaning": {
+            "fr": "être fondé sur",
+            "en": "to be based on"
+          }
+        },
+        {
+          "word": "{繁殖|はんしょく}",
+          "meaning": {
+            "fr": "reproduction",
+            "en": "breeding"
+          }
+        },
+        {
+          "word": "{移|うつ}る",
+          "meaning": {
+            "fr": "partir, être transféré",
+            "en": "to move, to transfer"
+          }
+        },
+        {
+          "word": "{人気者|にんきもの}",
+          "meaning": {
+            "fr": "chouchou, star",
+            "en": "popular figure"
+          }
+        },
+        {
+          "word": "{別|わか}れを{惜|お}しむ",
+          "meaning": {
+            "fr": "avoir du mal à dire au revoir",
+            "en": "to be sad to say goodbye"
+          }
+        },
+        {
+          "word": "{検疫|けんえき}",
+          "meaning": {
+            "fr": "quarantaine sanitaire",
+            "en": "quarantine"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "フブキが{上野|うえの}へ{引|ひ}っ{越|こ}した{目的|もくてき}は{何|なん}か。",
+          "choices": [
+            "{繁殖|はんしょく}のため",
+            "{病気|びょうき}を{治|なお}すため",
+            "{展示|てんじ}を{休|やす}むため"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Le déménagement a pour but la reproduction.",
+            "en": "The move is for breeding."
+          }
+        },
+        {
+          "question": "フブキが{生|う}まれたのはどこか。",
+          "choices": [
+            "{名古屋|なごや}の{動物園|どうぶつえん}",
+            "{秋田県|あきたけん}の{水族館|すいぞくかん}",
+            "{東京|とうきょう}の{動物園|どうぶつえん}"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Il est né en 2020 dans un aquarium de la préfecture d'Akita.",
+            "en": "He was born in 2020 at an aquarium in Akita Prefecture."
+          }
+        },
+        {
+          "question": "{上野|うえの}での{公開日|こうかいび}がまだ{決|き}まっていないのはなぜか。",
+          "choices": [
+            "{雪|ゆき}が{多|おお}いから",
+            "フブキが{病気|びょうき}だから",
+            "しばらく{検疫|けんえき}を{行|おこな}うから"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il doit d'abord passer une période de quarantaine.",
+            "en": "He must first go through a quarantine period."
+          }
+        }
+      ]
+    },
+    "N2": {
+      "title": "ホッキョクグマ「フブキ」が{上野|うえの}に{到着|とうちゃく}　オスの{来園|らいえん}は{約|やく}11{年|ねん}ぶり",
+      "paragraphs": [
+        "{名古屋市|なごやし}の{東山動植物園|ひがしやまどうしょくぶつえん}で{飼育|しいく}されていたオスのホッキョクグマ「フブキ」（5{歳|さい}）が21{日|にち}、{東京都|とうきょうと}{台東区|たいとうく}の{恩賜上野動物園|おんしうえのどうぶつえん}に{移|うつ}った。{移動|いどう}は{日本動物園水族館協会|にほんどうぶつえんすいぞくかんきょうかい}の「ホッキョクグマ{管理計画|かんりけいかく}」に{基|もと}づくもので、{繁殖|はんしょく}を{目的|もくてき}としている。",
+        "{上野動物園|うえのどうぶつえん}では、2016{年|ねん}から{同居|どうきょ}させてきたオスとメスの{間|あいだ}に{子|こ}どもが{生|う}まれず、オスは11{月|がつ}に{大阪|おおさか}の{天王寺動物園|てんのうじどうぶつえん}へ{移|うつ}っていた。オスのホッキョクグマを{迎|むか}えるのは{約|やく}11{年|ねん}ぶりとなる。{国内|こくない}で{飼育|しいく}されているホッキョクグマは15{園館|えんかん}で28{頭|とう}にとどまっており、{各園|かくえん}が{協力|きょうりょく}して{個体|こたい}を{移|うつ}しながら、{新|あら}たなペアづくりを{進|すす}めている。",
+        "{好奇心|こうきしん}{旺盛|おうせい}な{性格|せいかく}のフブキは、{東山|ひがしやま}の{人気動物|にんきどうぶつ}ランキングで3{位|い}に{入|はい}るほどの{人気者|にんきもの}だった。{一般公開|いっぱんこうかい}の{最終日|さいしゅうび}となった20{日|はつか}には、{県外|けんがい}からも{多|おお}くのファンが{駆|か}けつけ、{別|わか}れを{惜|お}しんだ。{上野|うえの}ではしばらく{非公開|ひこうかい}のエリアで{検疫|けんえき}を{行|おこな}い、{公開日|こうかいび}は{決|き}まり{次第|しだい}{知|し}らせるという。"
+      ],
+      "vocab": [
+        {
+          "word": "{飼育|しいく}する",
+          "meaning": {
+            "fr": "élever (des animaux)",
+            "en": "to raise, to keep (animals)"
+          }
+        },
+        {
+          "word": "{管理計画|かんりけいかく}",
+          "meaning": {
+            "fr": "plan de gestion",
+            "en": "management plan"
+          }
+        },
+        {
+          "word": "～ぶり",
+          "meaning": {
+            "fr": "pour la première fois depuis…",
+            "en": "for the first time in (a period)"
+          }
+        },
+        {
+          "word": "{個体|こたい}",
+          "meaning": {
+            "fr": "individu (animal)",
+            "en": "individual (animal)"
+          }
+        },
+        {
+          "word": "{好奇心|こうきしん}{旺盛|おうせい}",
+          "meaning": {
+            "fr": "très curieux",
+            "en": "very curious"
+          }
+        },
+        {
+          "word": "{駆|か}けつける",
+          "meaning": {
+            "fr": "accourir",
+            "en": "to rush to"
+          }
+        },
+        {
+          "word": "～{次第|しだい}",
+          "meaning": {
+            "fr": "dès que…",
+            "en": "as soon as…"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "{上野動物園|うえのどうぶつえん}がオスのホッキョクグマを{迎|むか}えるのは{何年|なんねん}ぶりか。",
+          "choices": [
+            "{約|やく}5{年|ねん}ぶり",
+            "{約|やく}11{年|ねん}ぶり",
+            "{約|やく}20{年|ねん}ぶり"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "C'est la première arrivée d'un mâle depuis environ 11 ans.",
+            "en": "It is the first male arrival in about 11 years."
+          }
+        },
+        {
+          "question": "{国内|こくない}で{飼育|しいく}されているホッキョクグマについて{正|ただ}しいものはどれか。",
+          "choices": [
+            "15{園館|えんかん}で28{頭|とう}",
+            "17{園館|えんかん}で40{頭|とう}",
+            "28{園館|えんかん}で15{頭|とう}"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "Il y en a 28 dans 15 zoos et aquariums.",
+            "en": "There are 28 in 15 zoos and aquariums."
+          }
+        },
+        {
+          "question": "「{決|き}まり{次第|しだい}{知|し}らせる」の{意味|いみ}として{正|ただ}しいものはどれか。",
+          "choices": [
+            "{決|き}まる{前|まえ}に{知|し}らせる",
+            "{決|き}まっても{知|し}らせない",
+            "{決|き}まったらすぐに{知|し}らせる"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "« Shidai » signifie « dès que » : on l'annoncera dès que ce sera décidé.",
+            "en": "\"Shidai\" means \"as soon as\": it will be announced as soon as it is decided."
+          }
+        }
+      ]
+    },
+    "N1": {
+      "title": "ホッキョクグマ「フブキ」上野へ転出　繁殖見据え、東山からは姿消す",
+      "paragraphs": [
+        "名古屋市の東山動植物園で飼育されていた雄のホッキョクグマ「フブキ」（5歳）が21日、東京都台東区の恩賜上野動物園へ{転出|てんしゅつ}した。日本動物園水族館協会のホッキョクグマ管理計画に基づく移動で、{希少|きしょう}動物の繁殖を{見据|みす}えたものだ。輸送は東山の休園日に合わせて行われた。",
+        "フブキは2020年12月、秋田県の男鹿水族館GAOで誕生し、2023年3月、繁殖を目的とした{貸借|たいしゃく}契約「ブリーディングローン」により東山に来園した。好奇心旺盛な性格で人気を集め、同園の人気動物ベストテンでは3位に入った。一般公開最終日の20日には県外からもファンが{詰|つ}めかけ、別れを惜しんだ。今回の転出で同園のホッキョクグマはゼロとなり、新たな個体の受け入れは未定だという。",
+        "一方、上野動物園では2016年から同居させてきた雌雄のペアが繁殖に{至|いた}らず、雄は11月に大阪市の天王寺動物園へ移っていた。雄の来園は約11年ぶり。国内で飼育されるホッキョクグマは10月末時点で15園館28頭にとどまり、{個体群|こたいぐん}の維持が課題となっている。フブキは{当面|とうめん}、非公開エリアで検疫を受け、公開日は決まり次第発表される。"
+      ],
+      "vocab": [
+        {
+          "word": "{転出|てんしゅつ}する",
+          "meaning": {
+            "fr": "être transféré ailleurs",
+            "en": "to transfer out"
+          }
+        },
+        {
+          "word": "{希少|きしょう}",
+          "meaning": {
+            "fr": "rare",
+            "en": "rare"
+          }
+        },
+        {
+          "word": "{見据|みす}える",
+          "meaning": {
+            "fr": "avoir en vue",
+            "en": "to keep in view"
+          }
+        },
+        {
+          "word": "{貸借|たいしゃく}",
+          "meaning": {
+            "fr": "prêt et emprunt",
+            "en": "lending and borrowing"
+          }
+        },
+        {
+          "word": "{詰|つ}めかける",
+          "meaning": {
+            "fr": "affluer",
+            "en": "to throng"
+          }
+        },
+        {
+          "word": "{至|いた}る",
+          "meaning": {
+            "fr": "aboutir à",
+            "en": "to lead to, to reach"
+          }
+        },
+        {
+          "word": "{個体群|こたいぐん}",
+          "meaning": {
+            "fr": "population (d'une espèce)",
+            "en": "population (of a species)"
+          }
+        },
+        {
+          "word": "{当面|とうめん}",
+          "meaning": {
+            "fr": "pour le moment",
+            "en": "for the time being"
+          }
+        }
+      ],
+      "quiz": [
+        {
+          "question": "本文によると、フブキの輸送が行われたのはどんな日か。",
+          "choices": [
+            "上野の一般公開日",
+            "東山の休園日",
+            "フブキの誕生日"
+          ],
+          "answer": 1,
+          "explain": {
+            "fr": "Le transport a eu lieu un jour de fermeture du zoo de Higashiyama.",
+            "en": "The transfer took place on Higashiyama's closing day."
+          }
+        },
+        {
+          "question": "「ブリーディングローン」の説明として最も適切なものはどれか。",
+          "choices": [
+            "繁殖を目的とした動物の貸借契約",
+            "動物園の入園料の割引制度",
+            "動物を海外へ売却する契約"
+          ],
+          "answer": 0,
+          "explain": {
+            "fr": "C'est un contrat de prêt d'animaux en vue de la reproduction.",
+            "en": "It is an animal loan contract for breeding."
+          }
+        },
+        {
+          "question": "本文の内容と合っているものはどれか。",
+          "choices": [
+            "上野での公開日はすでに決まっている",
+            "東山は新たな個体の受け入れを決めた",
+            "国内の飼育数は10月末時点で28頭である"
+          ],
+          "answer": 2,
+          "explain": {
+            "fr": "Il y avait 28 ours polaires dans le pays fin octobre.",
+            "en": "There were 28 polar bears in Japan at the end of October."
+          }
+        }
+      ]
+    }
+  }
+}
