@@ -1,0 +1,554 @@
+{
+ "date": "2026-12-24",
+ "newsDate": "2026-12-23",
+ "category": "insolite",
+ "title": "Un Père Noël en palmes : à Tokyo, il nourrit 1 500 poissons sous l'eau !",
+ "summary": {
+  "fr": "À l'aquarium Sunshine d'Ikebukuro, un plongeur déguisé en Père Noël fait coucou aux visiteurs et distribue le repas à environ 1 500 poissons, si gourmands qu'ils le cachent complètement. À Osaka, l'aquarium Kaiyukan fait plonger son Père Noël depuis 1993, juste à côté des requins-baleines !",
+  "en": "At Sunshine Aquarium in Ikebukuro, a diver dressed as Santa waves to visitors and feeds about 1,500 fish, so hungry that they hide him completely. In Osaka, the Kaiyukan aquarium has had its own Santa diver since 1993, right next to the whale sharks!"
+ },
+ "sources": [
+  {
+   "name": "Sankei Shimbun, 23 décembre 2026 : サンタダイバー登場、約1500匹の魚たちに餌のプレゼント",
+   "url": "https://www.sankei.com/article/20261223-YJ4HQSJELROL7PWGN77LSNSELE/"
+  },
+  {
+   "name": "Sunshine City, communiqué du 24 novembre 2026 : 「サンシャイン水族館の冬休み」",
+   "url": "https://co.sunshinecity.co.jp/press-room/news-release/2026-11-24.html"
+  },
+  {
+   "name": "Aquarium Kaiyukan d'Osaka (海遊館) : 「サンタダイバー」が登場します",
+   "url": "https://www.kaiyukan.com/program/event/20820.html"
+  }
+ ],
+ "images": [
+  {
+   "file": "cover.webp",
+   "alt": "Un plongeur en combinaison bleue et palmes jaunes nage au milieu d'un banc de poissons et de raies, devant des enfants vus en silhouette derrière la vitre",
+   "caption": "Un plongeur de l'aquarium Sunshine en 2017, sans son costume de Père Noël (photo d'archives).",
+   "credit": "Photo : Motokoka / CC BY-SA 4.0",
+   "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Breeding_staff,_Sunshine_Aquarium.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Breeding_staff%2C_Sunshine_Aquarium.jpg",
+    "origin": "Wikimedia Commons",
+    "author": "Motokoka",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0"
+   }
+  }
+ ],
+ "levels": {
+  "N5": {
+   "title": "サンタさんが {水|みず}の {中|なか}に！",
+   "paragraphs": [
+    "とうきょうの すいぞくかんに、サンタさんが {来|き}ました。サンタさんは {水|みず}の {中|なか}を およいで、さかなに ごはんを あげます。",
+    "さかなは 1500ぴきぐらい います。{子|こ}どもたちは「わあ」と {大|おお}きい こえを {出|だ}しました。サンタさんは 12{月|がつ}25{日|にち}まで います。"
+   ],
+   "vocab": [
+    {
+     "word": "すいぞくかん",
+     "meaning": {
+      "fr": "aquarium (le lieu)",
+      "en": "aquarium"
+     }
+    },
+    {
+     "word": "サンタさん",
+     "meaning": {
+      "fr": "le Père Noël",
+      "en": "Santa Claus"
+     }
+    },
+    {
+     "word": "さかな",
+     "meaning": {
+      "fr": "poisson",
+      "en": "fish"
+     }
+    },
+    {
+     "word": "およぐ",
+     "meaning": {
+      "fr": "nager",
+      "en": "to swim"
+     }
+    },
+    {
+     "word": "あげる",
+     "meaning": {
+      "fr": "donner",
+      "en": "to give"
+     }
+    },
+    {
+     "word": "こえ",
+     "meaning": {
+      "fr": "voix",
+      "en": "voice"
+     }
+    },
+    {
+     "word": "～ぐらい",
+     "meaning": {
+      "fr": "environ, à peu près",
+      "en": "about, around"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "サンタさんは どこに いますか。",
+     "choices": [
+      "{山|やま}の {上|うえ}",
+      "{水|みず}の {中|なか}",
+      "{学校|がっこう}"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Le Père Noël nage dans l'eau, dans un aquarium de Tokyo.",
+      "en": "Santa is swimming in the water, at an aquarium in Tokyo."
+     }
+    },
+    {
+     "question": "サンタさんは さかなに なにを あげますか。",
+     "choices": [
+      "ごはん",
+      "{本|ほん}",
+      "かばん"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Il donne à manger aux poissons.",
+      "en": "He gives the fish food."
+     }
+    },
+    {
+     "question": "サンタさんは いつまで いますか。",
+     "choices": [
+      "12{月|がつ}15{日|にち}まで",
+      "1{月|がつ}11{日|にち}まで",
+      "12{月|がつ}25{日|にち}まで"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Il est là jusqu'au 25 décembre, le jour de Noël.",
+      "en": "He is there until December 25, Christmas Day."
+     }
+    }
+   ]
+  },
+  "N4": {
+   "title": "{水族館|すいぞくかん}のサンタさん、{魚|さかな}にえさをプレゼント",
+   "paragraphs": [
+    "{東京|とうきょう}の{池袋|いけぶくろ}にある「サンシャイン{水族館|すいぞくかん}」に、サンタクロースの{服|ふく}を{着|き}たダイバーがいます。サンタダイバーは{大|おお}きな{水槽|すいそう}の{中|なか}で、お{客|きゃく}さんに{手|て}を{振|ふ}ったり、{魚|さかな}にえさをやったりします。この{水槽|すいそう}では、45{種類|しゅるい}、1500{匹|ぴき}ぐらいの{魚|さかな}が{泳|およ}いでいます。",
+    "えさの{時間|じかん}が{始|はじ}まると、{魚|さかな}がたくさん{集|あつ}まって、ダイバーが{見|み}えなくなってしまいました。{子|こ}どもたちは{大|おお}きな{声|こえ}を{出|だ}して{喜|よろこ}んだり、{写真|しゃしん}を{撮|と}ったりしていました。ショーは1{日|にち}に1{回|かい}あって、12{月|がつ}25{日|にち}まで{見|み}ることができます。"
+   ],
+   "vocab": [
+    {
+     "word": "{水族館|すいぞくかん}",
+     "meaning": {
+      "fr": "aquarium (le lieu)",
+      "en": "aquarium"
+     }
+    },
+    {
+     "word": "{水槽|すいそう}",
+     "meaning": {
+      "fr": "bassin, aquarium (la cuve)",
+      "en": "water tank"
+     }
+    },
+    {
+     "word": "えさをやる",
+     "meaning": {
+      "fr": "donner à manger (à un animal)",
+      "en": "to feed (an animal)"
+     }
+    },
+    {
+     "word": "{手|て}を{振|ふ}る",
+     "meaning": {
+      "fr": "faire signe de la main",
+      "en": "to wave"
+     }
+    },
+    {
+     "word": "{種類|しゅるい}",
+     "meaning": {
+      "fr": "espèce, sorte",
+      "en": "kind, species"
+     }
+    },
+    {
+     "word": "{集|あつ}まる",
+     "meaning": {
+      "fr": "se rassembler",
+      "en": "to gather"
+     }
+    },
+    {
+     "word": "{喜|よろこ}ぶ",
+     "meaning": {
+      "fr": "être content, se réjouir",
+      "en": "to be delighted"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "サンタダイバーは{水槽|すいそう}の{中|なか}で{何|なに}をしますか。",
+     "choices": [
+      "{歌|うた}を{歌|うた}う",
+      "{水槽|すいそう}を{掃除|そうじ}する",
+      "{魚|さかな}にえさをやる"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Il fait signe aux visiteurs et donne à manger aux poissons.",
+      "en": "He waves to visitors and feeds the fish."
+     }
+    },
+    {
+     "question": "どうしてダイバーが{見|み}えなくなりましたか。",
+     "choices": [
+      "{魚|さかな}がたくさん{集|あつ}まったから",
+      "{電気|でんき}が{消|き}えたから",
+      "ダイバーが{帰|かえ}ったから"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Il y avait tellement de poissons autour de lui qu'on ne le voyait plus !",
+      "en": "So many fish gathered around him that he disappeared from view!"
+     }
+    },
+    {
+     "question": "ショーは1{日|にち}に{何回|なんかい}ありますか。",
+     "choices": [
+      "3{回|かい}",
+      "1{回|かい}",
+      "5{回|かい}"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Le spectacle a lieu une fois par jour.",
+      "en": "The show takes place once a day."
+     }
+    }
+   ]
+  },
+  "N3": {
+   "title": "{水中|すいちゅう}からメリークリスマス！サンタダイバーが{登場|とうじょう}",
+   "paragraphs": [
+    "{東京|とうきょう}・{池袋|いけぶくろ}のサンシャイン{水族館|すいぞくかん}で、サンタクロース{姿|すがた}のダイバーが{大|おお}きな{水槽|すいそう}に{登場|とうじょう}し、{客|きゃく}を{楽|たの}しませている。{水槽|すいそう}にはエイやウツボなど45{種類|しゅるい}、{約|やく}1500{匹|ぴき}の{魚|さかな}がいる。えさやりが{始|はじ}まると、ダイバーの{姿|すがた}が{見|み}えなくなるほど{魚|さかな}が{集|あつ}まり、{子|こ}どもたちから{歓声|かんせい}が{上|あ}がった。",
+    "ショーは1{日|にち}1{回|かい}、25{日|にち}まで{行|おこな}われる。24{日|か}と25{日|にち}は{営業|えいぎょう}{時間|じかん}が{夜|よる}8{時|じ}まで{延長|えんちょう}され、サンタはペンギンの{水槽|すいそう}にも{現|あらわ}れる{予定|よてい}だ。{大阪|おおさか}の{海遊館|かいゆうかん}でも、ジンベエザメのいる{水槽|すいそう}でサンタダイバーに{会|あ}うことができる。1993{年|ねん}に{始|はじ}まったこのイベントは、{今年|ことし}で34{年目|ねんめ}になるそうだ。"
+   ],
+   "vocab": [
+    {
+     "word": "{登場|とうじょう}する",
+     "meaning": {
+      "fr": "apparaître, entrer en scène",
+      "en": "to appear, to make an entrance"
+     }
+    },
+    {
+     "word": "{姿|すがた}",
+     "meaning": {
+      "fr": "silhouette, apparence",
+      "en": "figure, appearance"
+     }
+    },
+    {
+     "word": "エイ",
+     "meaning": {
+      "fr": "raie",
+      "en": "ray"
+     }
+    },
+    {
+     "word": "ウツボ",
+     "meaning": {
+      "fr": "murène",
+      "en": "moray eel"
+     }
+    },
+    {
+     "word": "{歓声|かんせい}が{上|あ}がる",
+     "meaning": {
+      "fr": "des cris de joie s'élèvent",
+      "en": "cheers go up"
+     }
+    },
+    {
+     "word": "{延長|えんちょう}する",
+     "meaning": {
+      "fr": "prolonger",
+      "en": "to extend"
+     }
+    },
+    {
+     "word": "{現|あらわ}れる",
+     "meaning": {
+      "fr": "apparaître",
+      "en": "to appear"
+     }
+    },
+    {
+     "word": "ジンベエザメ",
+     "meaning": {
+      "fr": "requin-baleine",
+      "en": "whale shark"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "サンシャイン{水族館|すいぞくかん}の{水槽|すいそう}には、{魚|さかな}がどのくらいいますか。",
+     "choices": [
+      "{約|やく}45{匹|ひき}",
+      "{約|やく}1500{匹|ぴき}",
+      "{約|やく}1993{匹|びき}"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Il y a environ 1 500 poissons, de 45 espèces.",
+      "en": "There are about 1,500 fish from 45 species."
+     }
+    },
+    {
+     "question": "24{日|か}と25{日|にち}は、いつもと{何|なに}が{違|ちが}いますか。",
+     "choices": [
+      "{夜|よる}8{時|じ}まで{開|あ}いている",
+      "{入場|にゅうじょう}が{無料|むりょう}になる",
+      "ショーが{中止|ちゅうし}になる"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Ces deux soirs, l'aquarium reste ouvert jusqu'à 20 h.",
+      "en": "On those two days, the aquarium stays open until 8 p.m."
+     }
+    },
+    {
+     "question": "{大阪|おおさか}の{海遊館|かいゆうかん}のサンタダイバーについて、{正|ただ}しいものはどれですか。",
+     "choices": [
+      "{今年|ことし}{初|はじ}めて{行|おこな}われた",
+      "ペンギンの{水槽|すいそう}に{現|あらわ}れる",
+      "1993{年|ねん}に{始|はじ}まった"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Le rendez-vous d'Osaka existe depuis 1993 : c'est la 34e année.",
+      "en": "The Osaka event began in 1993, and this is its 34th year."
+     }
+    }
+   ]
+  },
+  "N2": {
+   "title": "サンタダイバー、{魚|さかな}たちに{餌|えさ}の{贈|おく}り{物|もの}　{東京|とうきょう}・{池袋|いけぶくろ}の{水族館|すいぞくかん}",
+   "paragraphs": [
+    "クリスマスを{目前|もくぜん}に{控|ひか}え、{東京|とうきょう}・{池袋|いけぶくろ}のサンシャイン{水族館|すいぞくかん}では、サンタクロースに{扮|ふん}したダイバーが{大水槽|だいすいそう}「サンシャインラグーン」に{登場|とうじょう}している。ガラス{越|ご}しに{来館者|らいかんしゃ}へ{手|て}を{振|ふ}るほか、{魚|さかな}たちに{餌|えさ}を{与|あた}える{様子|ようす}を{披露|ひろう}し、{会場|かいじょう}を{沸|わ}かせている。",
+    "この{水槽|すいそう}では、エイやウツボなど45{種類|しゅるい}、{約|やく}1500{匹|ぴき}が{泳|およ}いでいる。{餌|えさ}やりが{始|はじ}まるや{否|いな}や{魚|さかな}が{群|むら}がり、ダイバーの{姿|すがた}が{隠|かく}れてしまうほどだった。{集|あつ}まった{子|こ}どもたちは{歓声|かんせい}を{上|あ}げ、{記念|きねん}{撮影|さつえい}を{楽|たの}しんでいた。{担当者|たんとうしゃ}は、{季節|きせつ}{限定|げんてい}の{演出|えんしゅつ}を{通|とお}して{生|い}き{物|もの}の{魅力|みりょく}を{知|し}ってほしいと{話|はな}している。",
+    "パフォーマンスは1{日|にち}1{回|かい}で、25{日|にち}まで。24、25{日|にち}の{両日|りょうじつ}は{営業|えいぎょう}{時間|じかん}を{午後|ごご}8{時|じ}まで{延長|えんちょう}し、「{天空|てんくう}のペンギン」{水槽|すいそう}にもサンタが{現|あらわ}れるほか、{人魚|にんぎょ}のショーも{行|おこな}われる。{一方|いっぽう}、{大阪|おおさか}の{海遊館|かいゆうかん}では1993{年|ねん}からサンタダイバーが{続|つづ}いており、34{年目|ねんめ}を{迎|むか}えた{今年|ことし}も{冬|ふゆ}の{恒例|こうれい}{行事|ぎょうじ}として{親|した}しまれている。"
+   ],
+   "vocab": [
+    {
+     "word": "{目前|もくぜん}に{控|ひか}える",
+     "meaning": {
+      "fr": "être à la veille de, approcher de",
+      "en": "to be just ahead of"
+     }
+    },
+    {
+     "word": "{扮|ふん}する",
+     "meaning": {
+      "fr": "se déguiser en",
+      "en": "to dress up as"
+     }
+    },
+    {
+     "word": "～{越|ご}しに",
+     "meaning": {
+      "fr": "à travers (une vitre...)",
+      "en": "through, across"
+     }
+    },
+    {
+     "word": "{披露|ひろう}する",
+     "meaning": {
+      "fr": "présenter au public",
+      "en": "to show, to perform"
+     }
+    },
+    {
+     "word": "～や{否|いな}や",
+     "meaning": {
+      "fr": "à peine... que",
+      "en": "as soon as"
+     }
+    },
+    {
+     "word": "{群|むら}がる",
+     "meaning": {
+      "fr": "s'agglutiner, affluer",
+      "en": "to swarm"
+     }
+    },
+    {
+     "word": "{魅力|みりょく}",
+     "meaning": {
+      "fr": "charme, attrait",
+      "en": "charm, appeal"
+     }
+    },
+    {
+     "word": "{恒例|こうれい}{行事|ぎょうじ}",
+     "meaning": {
+      "fr": "événement traditionnel annuel",
+      "en": "regular annual event"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "{餌|えさ}やりが{始|はじ}まると、どうなったか。",
+     "choices": [
+      "{魚|さかな}が{群|むら}がり、ダイバーが{見|み}えなくなるほどだった",
+      "{魚|さかな}が{驚|おどろ}いて{岩|いわ}に{隠|かく}れてしまった",
+      "{子|こ}どもたちが{静|しず}かになった"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Les poissons se sont jetés sur la nourriture au point de cacher le plongeur.",
+      "en": "The fish swarmed in so thickly that they hid the diver."
+     }
+    },
+    {
+     "question": "{担当者|たんとうしゃ}が{来館者|らいかんしゃ}に{望|のぞ}んでいることは{何|なに}か。",
+     "choices": [
+      "ダイバーの{仕事|しごと}に{応募|おうぼ}すること",
+      "{魚|さかな}の{餌|えさ}を{買|か}うこと",
+      "{生|い}き{物|もの}の{魅力|みりょく}を{知|し}ること"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Il souhaite que le public découvre le charme des animaux marins.",
+      "en": "They hope visitors will discover the appeal of the animals."
+     }
+    },
+    {
+     "question": "24、25{日|にち}に{予定|よてい}されていないものはどれか。",
+     "choices": [
+      "{人魚|にんぎょ}のショー",
+      "{開館|かいかん}{時間|じかん}の{短縮|たんしゅく}",
+      "ペンギンの{水槽|すいそう}へのサンタの{登場|とうじょう}"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "C'est le contraire : les horaires sont prolongés jusqu'à 20 h, pas raccourcis.",
+      "en": "It is the opposite: opening hours are extended to 8 p.m., not shortened."
+     }
+    }
+   ]
+  },
+  "N1": {
+   "title": "{聖夜|せいや}{控|ひか}え、{水中|すいちゅう}にサンタ{参上|さんじょう}　1500{匹|ぴき}に{餌|えさ}の「{贈|おく}り{物|もの}」　サンシャイン{水族館|すいぞくかん}",
+   "paragraphs": [
+    "クリスマスを{間近|まぢか}に{控|ひか}え、サンシャイン{水族館|すいぞくかん}（{東京都|とうきょうと}{豊島区|としまく}）の{大水槽|だいすいそう}「サンシャインラグーン」にサンタクロース{姿|すがた}のダイバーがお{目見|めみ}えし、{来館者|らいかんしゃ}に{手|て}を{振|ふ}ったり、{餌|えさ}やりを{実演|じつえん}したりして{館内|かんない}を{和|なご}ませている。",
+    "{同|どう}{水槽|すいそう}にはエイやウツボなど45{種類|しゅるい}、{約|やく}1500{匹|ぴき}が{暮|く}らす。23{日|にち}、ダイバーが{餌|えさ}を{差|さ}し{出|だ}すと、その{姿|すがた}を{覆|おお}い{隠|かく}さんばかりに{魚|さかな}が{群|むら}がり、{水槽|すいそう}の{前|まえ}に{集|あつ}まった{子|こ}どもたちから{歓声|かんせい}が{上|あ}がった。",
+    "イベント{企画|きかく}を{担当|たんとう}する{佐藤|さとう}さんは「この{時期|じき}だけの{特別|とくべつ}な{装飾|そうしょく}や{演出|えんしゅつ}とともに、{生|い}き{物|もの}たちの{魅力|みりょく}を{知|し}ってもらいたい」と{語|かた}り、{家族|かぞく}や{友人|ゆうじん}らとの{思|おも}い{出|で}づくりの{場|ば}としての{来館|らいかん}に{期待|きたい}を{寄|よ}せる。パフォーマンスは1{日|にち}1{回|かい}、25{日|にち}まで。24、25{日|にち}は{営業|えいぎょう}を{午後|ごご}8{時|じ}まで{延長|えんちょう}し、{人魚|にんぎょ}が{泳|およ}ぐ「クリスマスマーメイドショー」も{催|もよお}す。",
+    "サンタダイバーは{各地|かくち}の{水族館|すいぞくかん}で{見|み}られる{年|とし}の{瀬|せ}の{風物詩|ふうぶつし}だ。{大阪|おおさか}の{海遊館|かいゆうかん}では1993{年|ねん}の{初開催|はつかいさい}から{数|かぞ}えて34{年目|ねんめ}を{迎|むか}え、ジンベエザメが{悠然|ゆうぜん}と{泳|およ}ぐ「{太平洋|たいへいよう}」{水槽|すいそう}で、25{日|にち}まで1{日|にち}2{回|かい}、{来館者|らいかんしゃ}との{記念|きねん}{撮影|さつえい}などに{応|おう}じている。"
+   ],
+   "vocab": [
+    {
+     "word": "お{目見|めみ}えする",
+     "meaning": {
+      "fr": "faire son apparition",
+      "en": "to make an appearance"
+     }
+    },
+    {
+     "word": "{実演|じつえん}する",
+     "meaning": {
+      "fr": "faire une démonstration",
+      "en": "to demonstrate live"
+     }
+    },
+    {
+     "word": "{和|なご}ませる",
+     "meaning": {
+      "fr": "détendre, attendrir",
+      "en": "to soften the mood, to charm"
+     }
+    },
+    {
+     "word": "～んばかりに",
+     "meaning": {
+      "fr": "comme si on allait, presque au point de",
+      "en": "as if about to"
+     }
+    },
+    {
+     "word": "{催|もよお}す",
+     "meaning": {
+      "fr": "organiser (un événement)",
+      "en": "to hold (an event)"
+     }
+    },
+    {
+     "word": "{年|とし}の{瀬|せ}",
+     "meaning": {
+      "fr": "la fin de l'année",
+      "en": "the year's end"
+     }
+    },
+    {
+     "word": "{悠然|ゆうぜん}と",
+     "meaning": {
+      "fr": "avec calme et majesté",
+      "en": "calmly, serenely"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "「{覆|おお}い{隠|かく}さんばかりに」が{表|あらわ}す{様子|ようす}として{最|もっと}も{適切|てきせつ}なものはどれか。",
+     "choices": [
+      "{魚|さかな}がダイバーを{恐|おそ}れて{逃|に}げ{惑|まど}う{様子|ようす}",
+      "ダイバーが{岩陰|いわかげ}に{身|み}を{潜|ひそ}める{様子|ようす}",
+      "{魚|さかな}がダイバーの{姿|すがた}を{隠|かく}してしまいそうなほど{集|あつ}まる{様子|ようす}"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "« V-んばかりに » veut dire « presque au point de » : les poissons cachaient presque le plongeur.",
+      "en": "\"V-n bakari ni\" means \"almost to the point of\": the fish nearly hid the diver."
+     }
+    },
+    {
+     "question": "{佐藤|さとう}さんの{発言|はつげん}の{趣旨|しゅし}に{合|あ}うものはどれか。",
+     "choices": [
+      "{演出|えんしゅつ}とともに{生|い}き{物|もの}の{魅力|みりょく}に{触|ふ}れてほしい",
+      "{装飾|そうしょく}を{一年中|いちねんじゅう}{続|つづ}けていきたい",
+      "{記念|きねん}{撮影|さつえい}は{控|ひか}えてほしい"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Il veut faire découvrir les animaux grâce à cette mise en scène de saison.",
+      "en": "He wants people to discover the animals through the seasonal staging."
+     }
+    },
+    {
+     "question": "{海遊館|かいゆうかん}のサンタダイバーに{関|かん}する{記述|きじゅつ}として{正|ただ}しいものはどれか。",
+     "choices": [
+      "{今年|ことし}で20{年目|ねんめ}を{迎|むか}えた",
+      "25{日|にち}まで1{日|にち}2{回|かい}{行|おこな}われる",
+      "「サンシャインラグーン」で{実施|じっし}される"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "À Osaka, il plonge deux fois par jour jusqu'au 25 décembre.",
+      "en": "In Osaka, the diver appears twice a day until December 25."
+     }
+    }
+   ]
+  }
+ }
+}
