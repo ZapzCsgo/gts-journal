@@ -1,0 +1,565 @@
+{
+ "date": "2026-12-25",
+ "newsDate": "2026-12-24",
+ "category": "meteo",
+ "title": "Cadeau de Noël dans le ciel : une superlune un 24 décembre, du jamais vu au Japon depuis 1654 !",
+ "summary": {
+  "fr": "Le soir du 24 décembre, la pleine lune la plus proche de la Terre de toute l'année 2026 s'est levée sur le Japon, juste à temps pour éclairer la tournée du Père Noël. À l'heure japonaise, une superlune n'était pas tombée un 24 décembre depuis 1654, soit 372 ans !",
+  "en": "On the evening of December 24, the closest full moon of 2026 rose over Japan, just in time to light Santa's way. In Japan time, a supermoon had not fallen on Christmas Eve since 1654, 372 years ago!"
+ },
+ "sources": [
+  {
+   "name": "Kyodo News (47NEWS), 24 décembre 2026 : 東京の空にスーパームーン　クリスマスイブ",
+   "url": "https://www.47news.jp/15429355.html"
+  },
+  {
+   "name": "Observatoire astronomique national du Japon (国立天文台) : 2026年で地球から最も近い満月",
+   "url": "https://www.nao.ac.jp/astro/sky/2026/12-topics04.html"
+  },
+  {
+   "name": "Asahi Shimbun, 24 décembre 2026 : イブの夜にスーパームーン、372年ぶり",
+   "url": "https://www.asahi.com/articles/ASVDS1TZ3VDSULLI00CM.html"
+  },
+  {
+   "name": "Chunichi Shimbun, 24 décembre 2026 : クリスマスイブの夜空に「スーパームーン」",
+   "url": "https://chunichi.co.jp/article/1357920"
+  }
+ ],
+ "images": [
+  {
+   "file": "cover.webp",
+   "alt": "La Tour de Tokyo illuminée se dresse la nuit au-dessus des immeubles, tandis que la pleine lune brille à gauche sous des nuages épars",
+   "caption": "La pleine lune et la Tour de Tokyo, en août 2024 (photo d'archives).",
+   "credit": "Photo : Joi Ito / CC BY 2.0",
+   "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_and_Full_Moon.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Tokyo_Tower_and_Full_Moon.jpg",
+    "origin": "Wikimedia Commons",
+    "author": "Joi Ito",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  }
+ ],
+ "levels": {
+  "N5": {
+   "title": "クリスマスの {大|おお}きい {月|つき}",
+   "paragraphs": [
+    "12{月|がつ}24{日|か}の よる、{日本|にほん}で {大|おお}きい {月|つき}が {見|み}えました。{名前|なまえ}は「スーパームーン」です。",
+    "この {日|ひ}の {月|つき}は、{今年|ことし}の まんげつの {中|なか}で、いちばん ちきゅうに ちかいです。とうきょうの {人|ひと}は、{月|つき}の しゃしんを とりました。"
+   ],
+   "vocab": [
+    {
+     "word": "{月|つき}",
+     "meaning": {
+      "fr": "lune",
+      "en": "moon"
+     }
+    },
+    {
+     "word": "よる",
+     "meaning": {
+      "fr": "nuit, soir",
+      "en": "night"
+     }
+    },
+    {
+     "word": "まんげつ",
+     "meaning": {
+      "fr": "pleine lune",
+      "en": "full moon"
+     }
+    },
+    {
+     "word": "ちきゅう",
+     "meaning": {
+      "fr": "la Terre",
+      "en": "the Earth"
+     }
+    },
+    {
+     "word": "ちかい",
+     "meaning": {
+      "fr": "proche",
+      "en": "near, close"
+     }
+    },
+    {
+     "word": "いちばん",
+     "meaning": {
+      "fr": "le plus, numéro un",
+      "en": "the most, number one"
+     }
+    },
+    {
+     "word": "しゃしんを とる",
+     "meaning": {
+      "fr": "prendre une photo",
+      "en": "to take a photo"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "いつ {大|おお}きい {月|つき}が {見|み}えましたか。",
+     "choices": [
+      "12{月|がつ}24{日|か}の よる",
+      "12{月|がつ}31{日|にち}の よる",
+      "1{月|がつ}1{日|ついたち}の あさ"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "C'était le soir du 24 décembre, la veille de Noël.",
+      "en": "It was the night of December 24, Christmas Eve."
+     }
+    },
+    {
+     "question": "この {日|ひ}の {月|つき}は どうですか。",
+     "choices": [
+      "とても {小|ちい}さいです",
+      "ちきゅうから とおいです",
+      "ちきゅうに ちかいです"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Cette pleine lune est la plus proche de la Terre de toute l'année.",
+      "en": "This full moon is the closest to the Earth this year."
+     }
+    },
+    {
+     "question": "とうきょうの {人|ひと}は {何|なに}を しましたか。",
+     "choices": [
+      "ケーキを つくりました",
+      "{月|つき}の しゃしんを とりました",
+      "{山|やま}に のぼりました"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Les gens ont pris la lune en photo.",
+      "en": "People took photos of the moon."
+     }
+    }
+   ]
+  },
+  "N4": {
+   "title": "クリスマスイブに、{今年|ことし}いちばん{大|おお}きな{満月|まんげつ}",
+   "paragraphs": [
+    "12{月|がつ}24{日|か}の{夜|よる}、{日本|にほん}のいろいろな{所|ところ}で「スーパームーン」が{見|み}えました。{月|つき}がいつもより{地球|ちきゅう}に{近|ちか}いので、{満月|まんげつ}が{大|おお}きく{見|み}えるのです。この{日|ひ}の{月|つき}は、{今年|ことし}の{満月|まんげつ}の{中|なか}でいちばん{地球|ちきゅう}に{近|ちか}かったそうです。",
+    "{東京|とうきょう}の{葛西臨海公園|かさいりんかいこうえん}の{近|ちか}くでは、{大|おお}きな{観覧車|かんらんしゃ}と{月|つき}がいっしょに{見|み}えました。{写真|しゃしん}を{撮|と}っている{人|ひと}もいました。{新聞|しんぶん}によると、クリスマスイブのスーパームーンは、{日本|にほん}では372{年|ねん}ぶりです。{来年|らいねん}は1{月|がつ}22{日|にち}に{見|み}ることができます。"
+   ],
+   "vocab": [
+    {
+     "word": "{満月|まんげつ}",
+     "meaning": {
+      "fr": "pleine lune",
+      "en": "full moon"
+     }
+    },
+    {
+     "word": "{地球|ちきゅう}",
+     "meaning": {
+      "fr": "la Terre",
+      "en": "the Earth"
+     }
+    },
+    {
+     "word": "いつもより",
+     "meaning": {
+      "fr": "plus que d'habitude",
+      "en": "more than usual"
+     }
+    },
+    {
+     "word": "{観覧車|かんらんしゃ}",
+     "meaning": {
+      "fr": "grande roue",
+      "en": "Ferris wheel"
+     }
+    },
+    {
+     "word": "{写真|しゃしん}を{撮|と}る",
+     "meaning": {
+      "fr": "prendre une photo",
+      "en": "to take a photo"
+     }
+    },
+    {
+     "word": "～によると",
+     "meaning": {
+      "fr": "d'après, selon",
+      "en": "according to"
+     }
+    },
+    {
+     "word": "～{年|ねん}ぶり",
+     "meaning": {
+      "fr": "pour la première fois depuis ... ans",
+      "en": "for the first time in ... years"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "どうして{満月|まんげつ}が{大|おお}きく{見|み}えましたか。",
+     "choices": [
+      "{空|そら}がとても{明|あか}るかったから",
+      "{月|つき}がいつもより{地球|ちきゅう}に{近|ちか}かったから",
+      "{観覧車|かんらんしゃ}に{乗|の}ったから"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "La lune était plus proche de la Terre que d'habitude.",
+      "en": "The moon was closer to the Earth than usual."
+     }
+    },
+    {
+     "question": "{葛西臨海公園|かさいりんかいこうえん}の{近|ちか}くでは、{月|つき}と{何|なに}がいっしょに{見|み}えましたか。",
+     "choices": [
+      "{大|おお}きな{観覧車|かんらんしゃ}",
+      "{古|ふる}いお{寺|てら}",
+      "{長|なが}い{橋|はし}"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "On voyait la lune et la grande roue ensemble.",
+      "en": "The moon and the big Ferris wheel could be seen together."
+     }
+    },
+    {
+     "question": "{来年|らいねん}のスーパームーンはいつですか。",
+     "choices": [
+      "5{月|がつ}31{日|にち}",
+      "12{月|がつ}24{日|か}",
+      "1{月|がつ}22{日|にち}"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Prochain rendez-vous le 22 janvier 2027.",
+      "en": "The next one is on January 22, 2027."
+     }
+    }
+   ]
+  },
+  "N3": {
+   "title": "クリスマスイブの{空|そら}にスーパームーン、372{年|ねん}ぶり",
+   "paragraphs": [
+    "クリスマスイブの24{日|か}{夜|よる}、{各地|かくち}で「スーパームーン」が{見|み}られた。{月|つき}は{地球|ちきゅう}の{周|まわ}りを{楕円形|だえんけい}に{回|まわ}っているため、{地球|ちきゅう}との{距離|きょり}はいつも{同|おな}じではない。{国立天文台|こくりつてんもんだい}によると、24{日|か}の{満月|まんげつ}は{地球|ちきゅう}から{約|やく}35{万|まん}7000キロで、{今年|ことし}の{満月|まんげつ}の{中|なか}で{最|もっと}も{近|ちか}かった。{最|もっと}も{遠|とお}かった5{月|がつ}31{日|にち}の{満月|まんげつ}と{比|くら}べると、{直径|ちょっけい}が{約|やく}14％{大|おお}きく{見|み}えるという。",
+    "{東京|とうきょう}の{葛西臨海公園|かさいりんかいこうえん}の{周辺|しゅうへん}では、{大観覧車|だいかんらんしゃ}と{月|つき}が{並|なら}ぶ{景色|けしき}を{撮影|さつえい}する{人|ひと}の{姿|すがた}があった。{新聞|しんぶん}によると、クリスマスイブのスーパームーンは、{日本|にほん}{時間|じかん}で{考|かんが}えると1654{年|ねん}{以来|いらい}、372{年|ねん}ぶりだそうだ。ただし、{空|そら}に{二|ふた}つの{月|つき}を{並|なら}べて{比|くら}べることはできないので、{見|み}ただけで{大|おお}きさの{違|ちが}いに{気|き}づくのは{難|むずか}しいらしい。"
+   ],
+   "vocab": [
+    {
+     "word": "{各地|かくち}",
+     "meaning": {
+      "fr": "un peu partout, diverses régions",
+      "en": "various places"
+     }
+    },
+    {
+     "word": "{楕円形|だえんけい}",
+     "meaning": {
+      "fr": "forme ovale, ellipse",
+      "en": "oval, ellipse"
+     }
+    },
+    {
+     "word": "{距離|きょり}",
+     "meaning": {
+      "fr": "distance",
+      "en": "distance"
+     }
+    },
+    {
+     "word": "{最|もっと}も",
+     "meaning": {
+      "fr": "le plus",
+      "en": "the most"
+     }
+    },
+    {
+     "word": "{直径|ちょっけい}",
+     "meaning": {
+      "fr": "diamètre",
+      "en": "diameter"
+     }
+    },
+    {
+     "word": "{撮影|さつえい}する",
+     "meaning": {
+      "fr": "photographier, filmer",
+      "en": "to photograph, to film"
+     }
+    },
+    {
+     "word": "～{以来|いらい}",
+     "meaning": {
+      "fr": "depuis",
+      "en": "since"
+     }
+    },
+    {
+     "word": "{気|き}づく",
+     "meaning": {
+      "fr": "remarquer",
+      "en": "to notice"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "{月|つき}と{地球|ちきゅう}の{距離|きょり}が{変|か}わるのはなぜですか。",
+     "choices": [
+      "{月|つき}が{少|すこ}しずつ{大|おお}きくなっているから",
+      "{冬|ふゆ}は{空気|くうき}がきれいだから",
+      "{月|つき}が{楕円形|だえんけい}に{回|まわ}っているから"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "La lune tourne autour de la Terre sur une ellipse, donc la distance change.",
+      "en": "The moon travels around the Earth in an ellipse, so the distance changes."
+     }
+    },
+    {
+     "question": "{今年|ことし}、{地球|ちきゅう}から{最|もっと}も{遠|とお}かった{満月|まんげつ}はいつでしたか。",
+     "choices": [
+      "5{月|がつ}31{日|にち}",
+      "1{月|がつ}22{日|にち}",
+      "12{月|がつ}24{日|か}"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "La pleine lune la plus lointaine de l'année était celle du 31 mai.",
+      "en": "The most distant full moon of the year was on May 31."
+     }
+    },
+    {
+     "question": "{本文|ほんぶん}の{内容|ないよう}と{合|あ}っているものはどれですか。",
+     "choices": [
+      "スーパームーンは{東京|とうきょう}でしか{見|み}られなかった",
+      "{見|み}ただけでは{大|おお}きさの{違|ちが}いがわかりにくい",
+      "24{日|か}の{月|つき}はいつもの{満月|まんげつ}の2{倍|ばい}の{大|おお}きさだった"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Sans deux lunes côte à côte pour comparer, difficile de voir la différence !",
+      "en": "Without two moons side by side, the difference is hard to spot!"
+     }
+    }
+   ]
+  },
+  "N2": {
+   "title": "イブの{夜空|よぞら}に{今年|ことし}{最大|さいだい}の{満月|まんげつ}　{日本|にほん}では372{年|ねん}ぶり",
+   "paragraphs": [
+    "クリスマスイブの24{日|か}、{今年|ことし}{最|もっと}も{地球|ちきゅう}に{近|ちか}い{満月|まんげつ}、いわゆる「スーパームーン」が{各地|かくち}の{夜空|よぞら}を{照|て}らした。{東京|とうきょう}・{葛西臨海公園|かさいりんかいこうえん}の{周辺|しゅうへん}では{月|つき}と{大観覧車|だいかんらんしゃ}の{共演|きょうえん}が{見|み}られ、{撮影|さつえい}していた{人|ひと}は、{観覧車|かんらんしゃ}に{乗|の}っている{人|ひと}たちもこの{天体|てんたい}ショーを{楽|たの}しんでいるに{違|ちが}いないと{話|はな}していた。{名古屋港|なごやこう}の{近|ちか}くでも、{雲|くも}の{中|なか}から{現|あらわ}れた{月|つき}が{観覧車|かんらんしゃ}と{重|かさ}なるように{昇|のぼ}っていった。",
+    "{月|つき}の{軌道|きどう}は{楕円形|だえんけい}であるため、{地球|ちきゅう}との{距離|きょり}は{絶|た}えず{変化|へんか}している。{国立天文台|こくりつてんもんだい}によれば、{月|つき}は24{日|か}{午前|ごぜん}10{時|じ}28{分|ぷん}に{満月|まんげつ}となり、{約|やく}7{時間後|じかんご}の{午後|ごご}5{時|じ}31{分|ぷん}に{地球|ちきゅう}に{最|もっと}も{近|ちか}い{点|てん}を{通過|つうか}した。5{月|がつ}31{日|にち}の{最|もっと}も{遠|とお}い{満月|まんげつ}に{比|くら}べ、{見|み}かけの{直径|ちょっけい}は{約|やく}14％、{面積|めんせき}は{約|やく}30％{大|おお}きい。とはいえ、{二|ふた}つの{月|つき}を{並|なら}べて{見比|みくら}べるわけにはいかないため、{眺|なが}めただけで{違|ちが}いに{気|き}づくのは{難|むずか}しいという。",
+    "{朝日新聞|あさひしんぶん}によると、イブのスーパームーンは{日本|にほん}{時間|じかん}では1654{年|ねん}{以来|いらい}、372{年|ねん}ぶりとなる。{英|えい}BBCなどは「1787{年|ねん}{以来|いらい}、239{年|ねん}ぶり」と{伝|つた}えたが、その{時|とき}の{満月|まんげつ}は{日本|にほん}{時間|じかん}では25{日|にち}{午前|ごぜん}0{時|じ}14{分|ぷん}で、わずか14{分|ぷん}の{差|さ}で{日付|ひづけ}が{変|か}わっていた。{時差|じさ}{次第|しだい}で「{何年|なんねん}ぶり」かが{変|か}わってしまうのも、{天文|てんもん}{現象|げんしょう}ならではの{面白|おもしろ}さだろう。"
+   ],
+   "vocab": [
+    {
+     "word": "いわゆる",
+     "meaning": {
+      "fr": "ce qu'on appelle",
+      "en": "so-called"
+     }
+    },
+    {
+     "word": "{共演|きょうえん}",
+     "meaning": {
+      "fr": "duo, apparition côte à côte",
+      "en": "co-starring, appearing together"
+     }
+    },
+    {
+     "word": "{軌道|きどう}",
+     "meaning": {
+      "fr": "orbite",
+      "en": "orbit"
+     }
+    },
+    {
+     "word": "{絶|た}えず",
+     "meaning": {
+      "fr": "sans cesse",
+      "en": "constantly"
+     }
+    },
+    {
+     "word": "{見|み}かけの",
+     "meaning": {
+      "fr": "apparent",
+      "en": "apparent"
+     }
+    },
+    {
+     "word": "～わけにはいかない",
+     "meaning": {
+      "fr": "on ne peut pas",
+      "en": "cannot (very well) do"
+     }
+    },
+    {
+     "word": "～{次第|しだい}で",
+     "meaning": {
+      "fr": "selon, en fonction de",
+      "en": "depending on"
+     }
+    },
+    {
+     "word": "～ならではの",
+     "meaning": {
+      "fr": "propre à, que seul ... peut offrir",
+      "en": "unique to"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "24{日|か}の{午後|ごご}5{時|じ}31{分|ぷん}に{何|なに}が{起|お}きたか。",
+     "choices": [
+      "{月|つき}が{地球|ちきゅう}に{最|もっと}も{近|ちか}い{点|てん}を{通過|つうか}した",
+      "{月|つき}がちょうど{満月|まんげつ}になった",
+      "{月|つき}が{雲|くも}に{隠|かく}れて{見|み}えなくなった"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "La pleine lune a eu lieu à 10 h 28 ; à 17 h 31, la lune passait au plus près de la Terre.",
+      "en": "The full moon was at 10:28 a.m.; at 5:31 p.m. the moon was at its closest point to the Earth."
+     }
+    },
+    {
+     "question": "BBCなどと{朝日新聞|あさひしんぶん}で「{何年|なんねん}ぶり」が{違|ちが}うのはなぜか。",
+     "choices": [
+      "{月|つき}の{大|おお}きさの{測|はか}り{方|かた}が{違|ちが}うから",
+      "BBCが{別|べつ}の{年|とし}の{写真|しゃしん}を{使|つか}ったから",
+      "{時差|じさ}のため、1787{年|ねん}の{満月|まんげつ}が{日本|にほん}では25{日|にち}だったから"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "En 1787, la pleine lune est tombée à 0 h 14 le 25 décembre, heure du Japon : raté de 14 minutes !",
+      "en": "In 1787 the full moon fell at 12:14 a.m. on December 25 in Japan time, missing Christmas Eve by 14 minutes!"
+     }
+    },
+    {
+     "question": "{本文|ほんぶん}によると、{大|おお}きさの{違|ちが}いに{気|き}づきにくいのはなぜか。",
+     "choices": [
+      "{月|つき}の{面積|めんせき}がほとんど{変|か}わらないから",
+      "{二|ふた}つの{満月|まんげつ}を{並|なら}べて{比|くら}べられないから",
+      "{街|まち}の{明|あ}かりが{強|つよ}すぎるから"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "On ne peut pas mettre deux pleines lunes côte à côte dans le ciel pour les comparer.",
+      "en": "You cannot put two full moons side by side in the sky to compare them."
+     }
+    }
+   ]
+  },
+  "N1": {
+   "title": "{聖夜|せいや}{照|て}らす{今年|ことし}{最大|さいだい}の{満月|まんげつ}　イブのスーパームーン、{日本|にほん}{時間|じかん}では372{年|ねん}ぶり",
+   "paragraphs": [
+    "2026{年|ねん}で{最|もっと}も{地球|ちきゅう}に{近|ちか}い{満月|まんげつ}、いわゆる「スーパームーン」が24{日|か}{夜|よる}、クリスマスイブの{空|そら}に{昇|のぼ}った。{東京|とうきょう}・{葛西臨海公園|かさいりんかいこうえん}の{周辺|しゅうへん}では、{月|つき}と{大観覧車|だいかんらんしゃ}が{鮮|あざ}やかな{対比|たいひ}を{見|み}せ、その{光景|こうけい}を{写真|しゃしん}に{収|おさ}める{人|ひと}の{姿|すがた}が{見|み}られた。",
+    "{国立天文台|こくりつてんもんだい}によると、{月|つき}は{同日|どうじつ}{午前|ごぜん}10{時|じ}28{分|ぷん}に{満|み}ち、{午後|ごご}5{時|じ}31{分|ぷん}に{軌道上|きどうじょう}で{地球|ちきゅう}に{最|もっと}も{近|ちか}づく「{近地点|きんちてん}」を{通過|つうか}した。{満月|まんげつ}の{瞬間|しゅんかん}の{距離|きょり}は{約|やく}35{万|まん}7000キロで、{最遠|さいえん}だった5{月|がつ}31{日|にち}の{満月|まんげつ}を{視直径|しちょっけい}で{約|やく}14％、{面積|めんせき}で{約|やく}30％{上回|うわまわ}る。もっとも、{夜空|よぞら}に{二|ふた}つの{月|つき}を{並|なら}べて{見比|みくら}べるすべはなく、{同|どう}{天文台|てんもんだい}は、{眺|なが}めただけで{差|さ}に{気|き}づくのは{難|むずか}しいとしている。",
+    "{珍|めずら}しさの{度合|どあ}いをめぐっては、{報道|ほうどう}に{食|く}い{違|ちが}いも{生|しょう}じた。{英|えい}BBCなどは1787{年|ねん}{以来|いらい}239{年|ねん}ぶりとしたが、{朝日新聞|あさひしんぶん}が{天文|てんもん}データに{当|あ}たったところ、この{時|とき}の{満月|まんげつ}は{日本|にほん}{時間|じかん}では25{日|にち}{午前|ごぜん}0{時|じ}14{分|ぷん}にずれ{込|こ}んでいた。{日本|にほん}{時間|じかん}に{即|そく}して{遡|さかのぼ}れば、{前回|ぜんかい}は{江戸|えど}{時代|じだい}{前期|ぜんき}の1654{年|ねん}12{月|がつ}24{日|か}に{行|い}き{着|つ}き、{実|じつ}に372{年|ねん}ぶりの{巡|めぐ}り{合|あ}わせとなる。",
+    "「スーパームーン」は{天文学|てんもんがく}の{正式|せいしき}な{用語|ようご}ではなく、{通称|つうしょう}にすぎない。それでも、{名古屋港|なごやこう}の{近|ちか}くで{雲|くも}の{中|なか}から{姿|すがた}を{現|あらわ}した{月|つき}が{観覧車|かんらんしゃ}に{重|かさ}なりつつ{昇|のぼ}るなど、{各地|かくち}で{人々|ひとびと}の{目|め}を{楽|たの}しませた。{来年|らいねん}のスーパームーンは1{月|がつ}22{日|にち}と、{早|はや}くもひと{月|つき}{足|た}らずで{巡|めぐ}ってくる。"
+   ],
+   "vocab": [
+    {
+     "word": "{聖夜|せいや}",
+     "meaning": {
+      "fr": "la sainte nuit, la nuit de Noël",
+      "en": "Holy Night, Christmas night"
+     }
+    },
+    {
+     "word": "{対比|たいひ}",
+     "meaning": {
+      "fr": "contraste",
+      "en": "contrast"
+     }
+    },
+    {
+     "word": "{視直径|しちょっけい}",
+     "meaning": {
+      "fr": "diamètre apparent",
+      "en": "apparent diameter"
+     }
+    },
+    {
+     "word": "～すべはない",
+     "meaning": {
+      "fr": "il n'y a aucun moyen de",
+      "en": "there is no way to"
+     }
+    },
+    {
+     "word": "{食|く}い{違|ちが}い",
+     "meaning": {
+      "fr": "divergence, désaccord",
+      "en": "discrepancy"
+     }
+    },
+    {
+     "word": "～に{即|そく}して",
+     "meaning": {
+      "fr": "en se conformant à, selon",
+      "en": "in line with, based on"
+     }
+    },
+    {
+     "word": "{巡|めぐ}り{合|あ}わせ",
+     "meaning": {
+      "fr": "coïncidence, hasard du calendrier",
+      "en": "twist of fate, coincidence"
+     }
+    },
+    {
+     "word": "～{足|た}らず",
+     "meaning": {
+      "fr": "à peine, un peu moins de",
+      "en": "just under"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "「{食|く}い{違|ちが}い」が{指|さ}す{内容|ないよう}として{最|もっと}も{適切|てきせつ}なものはどれか。",
+     "choices": [
+      "{満月|まんげつ}までの{距離|きょり}の{測定値|そくていち}が{異|こと}なっていたこと",
+      "イブのスーパームーンが{何年|なんねん}ぶりかの{説明|せつめい}が{異|こと}なっていたこと",
+      "スーパームーンを{見|み}られる{地域|ちいき}の{予報|よほう}が{外|はず}れたこと"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "239 ans pour la BBC, 372 ans pour l'Asahi : c'est le nombre d'années qui diverge.",
+      "en": "239 years according to the BBC, 372 according to the Asahi: the number of years differs."
+     }
+    },
+    {
+     "question": "{国立天文台|こくりつてんもんだい}の{説明|せつめい}に{合|あ}うものはどれか。",
+     "choices": [
+      "{数値|すうち}の{上|うえ}では{差|さ}があるが、{見|み}ただけでは{気|き}づきにくい",
+      "{面積|めんせき}の{差|さ}は{約|やく}14％にとどまる",
+      "{近地点|きんちてん}を{通過|つうか}した{後|あと}に{満月|まんげつ}となった"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Les chiffres montrent un vrai écart (14 % en diamètre, 30 % en surface), mais l'œil peine à le voir.",
+      "en": "The figures show a real gap (14% in diameter, 30% in area), but it is hard to see with the eye."
+     }
+    },
+    {
+     "question": "{本文|ほんぶん}の{内容|ないよう}と{合致|がっち}しないものはどれか。",
+     "choices": [
+      "スーパームーンという{呼|よ}び{名|な}は{通称|つうしょう}である",
+      "1787{年|ねん}の{満月|まんげつ}は{日本|にほん}{時間|じかん}では25{日|にち}だった",
+      "{次|つぎ}のスーパームーンは372{年後|ねんご}まで{見|み}られない"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Pas besoin d'attendre 372 ans : la superlune de 2027 a lieu dès le 22 janvier. C'est la date du 24 décembre qui est rare.",
+      "en": "No need to wait 372 years: the 2027 supermoon is on January 22. It is the Christmas Eve date that is rare."
+     }
+    }
+   ]
+  }
+ }
+}
