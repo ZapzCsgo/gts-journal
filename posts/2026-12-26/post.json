@@ -1,0 +1,580 @@
+{
+ "date": "2026-12-26",
+ "newsDate": "2026-12-25",
+ "category": "tech",
+ "title": "La télé a 100 ans, et la première chose à l'écran était un katakana : « イ » !",
+ "summary": {
+  "fr": "Le 25 décembre 1926, à Hamamatsu, Kenjirō Takayanagi affichait le katakana « イ » sur un tube cathodique, une première mondiale. Cent ans plus tard, jour pour jour, le musée des sciences de la ville a refait l'expérience devant le public !",
+  "en": "On December 25, 1926, in Hamamatsu, Kenjiro Takayanagi displayed the katakana \"イ\" on a cathode-ray tube, a world first. Exactly one hundred years later, the city's science museum repeated the experiment for visitors!"
+ },
+ "sources": [
+  {
+   "name": "Asahi Shimbun, 25 décembre 2026 : ブラウン管に電子画像、世界初の成功から100年 浜松でイベント",
+   "url": "https://www.asahi.com/articles/ASVDS4C9CVDSUTPB004M.html"
+  },
+  {
+   "name": "Daiichi-TV (NTV News), 25 décembre 2026 : 「イ」の字を映しだす事に成功して、12月25日でちょうど100年",
+   "url": "https://news.ntv.co.jp/n/sdt/category/society/sdf922ee8cfd744924ab9c04e82553a364"
+  },
+  {
+   "name": "TV Shizuoka, 25 décembre 2026 : テレビ誕生100年 発祥の地は浜松",
+   "url": "https://www.sut-tv.com/news/single/index.php?id=40617"
+  },
+  {
+   "name": "Chunichi Shimbun, 25 décembre 2026 : 浜松出身の高柳健次郎がテレビ受像成功から100年",
+   "url": "https://www.chunichi.co.jp/article/1357967"
+  },
+  {
+   "name": "Nippon.com : 高柳健次郎、「テレビジョンの父」",
+   "url": "https://www.nippon.com/ja/japan-topics/b07235/"
+  },
+  {
+   "name": "Ville de Hamamatsu, décembre 2026 : 【市長からのメッセージ】テレビ100年",
+   "url": "https://www.city.hamamatsu.shizuoka.jp/koho2/pr/kouhou_all/2612/5regular-01.html"
+  }
+ ],
+ "images": [
+  {
+   "file": "cover.webp",
+   "alt": "Vitrine de musée avec la reconstitution du téléviseur de Takayanagi : un écran rond affiche le katakana « イ » en lignes bleutées, à côté d'un appareil noir posé sur un meuble en bois et d'un panneau lumineux portant le même « イ »",
+   "caption": "Reconstitution du téléviseur de Takayanagi au musée de la radiodiffusion de la NHK, à Tokyo, en 2011 (photo d'archives).",
+   "credit": "Photo : Yusuke Kawasaki / CC BY 2.0",
+   "source": {
+    "url": "https://commons.wikimedia.org/wiki/File:Takayanagi_TV_shows_%22%E3%82%A4%22_(5400440452).jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Takayanagi_TV_shows_%22%E3%82%A4%22_%285400440452%29.jpg",
+    "origin": "Wikimedia Commons",
+    "author": "Yusuke Kawasaki",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0"
+   }
+  }
+ ],
+ "levels": {
+  "N5": {
+   "title": "テレビの はじめての もじは「イ」",
+   "paragraphs": [
+    "テレビは 100さいに なりました。100{年|ねん}{前|まえ}の 12{月|がつ}25{日|にち}、{日本人|にほんじん}の たかやなぎさんは、カタカナの「イ」を テレビに {出|だ}しました。",
+    "{今年|ことし}の 12{月|がつ}25{日|にち}、はままつの {子|こ}どもたちは、{古|ふる}い テレビで「イ」を {見|み}ました。「イ」は「いろは」の はじめの もじです。"
+   ],
+   "vocab": [
+    {
+     "word": "テレビ",
+     "meaning": {
+      "fr": "télévision",
+      "en": "television"
+     }
+    },
+    {
+     "word": "～さい",
+     "meaning": {
+      "fr": "... ans (âge)",
+      "en": "... years old"
+     }
+    },
+    {
+     "word": "～{年|ねん}{前|まえ}",
+     "meaning": {
+      "fr": "il y a ... ans",
+      "en": "... years ago"
+     }
+    },
+    {
+     "word": "もじ",
+     "meaning": {
+      "fr": "lettre, caractère",
+      "en": "letter, character"
+     }
+    },
+    {
+     "word": "はじめての",
+     "meaning": {
+      "fr": "premier, tout premier",
+      "en": "first, very first"
+     }
+    },
+    {
+     "word": "{古|ふる}い",
+     "meaning": {
+      "fr": "vieux, ancien",
+      "en": "old"
+     }
+    },
+    {
+     "word": "{子|こ}どもたち",
+     "meaning": {
+      "fr": "les enfants",
+      "en": "children"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "テレビは {何|なん}さいに なりましたか。",
+     "choices": [
+      "10さい",
+      "50さい",
+      "100さい"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "La télévision a eu 100 ans le 25 décembre 2026.",
+      "en": "Television turned 100 on December 25, 2026."
+     }
+    },
+    {
+     "question": "たかやなぎさんは {何|なに}を テレビに {出|だ}しましたか。",
+     "choices": [
+      "ねこの しゃしん",
+      "カタカナの「イ」",
+      "{山|やま}の え"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "La toute première image était le katakana « イ ».",
+      "en": "The very first image was the katakana \"イ\"."
+     }
+    },
+    {
+     "question": "はままつの {子|こ}どもたちは、{何|なに}で「イ」を {見|み}ましたか。",
+     "choices": [
+      "{古|ふる}い テレビ",
+      "{新|あたら}しい {本|ほん}",
+      "{学校|がっこう}の ノート"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Les enfants ont vu le « イ » sur un téléviseur à l'ancienne.",
+      "en": "The children saw the \"イ\" on an old-style television."
+     }
+    }
+   ]
+  },
+  "N4": {
+   "title": "テレビが{生|う}まれて100{年|ねん}、{最初|さいしょ}の{文字|もじ}は「イ」",
+   "paragraphs": [
+    "100{年|ねん}{前|まえ}の12{月|がつ}25{日|にち}、{静岡県|しずおかけん}{浜松市|はままつし}の{学校|がっこう}で、{高柳健次郎|たかやなぎけんじろう}さんがテレビの{実験|じっけん}に{成功|せいこう}しました。{丸|まる}い{画面|がめん}に、カタカナの「イ」が{出|で}たのです。どうして「イ」だったのでしょうか。{昔|むかし}の{人|ひと}は{文字|もじ}を「いろはにほへと」の{順番|じゅんばん}で{習|なら}っていて、「イ」がその{最初|さいしょ}の{文字|もじ}だったからです。",
+    "{今年|ことし}の12{月|がつ}25{日|にち}、{浜松科学館|はままつかがくかん}で、100{年|ねん}{前|まえ}と{同|おな}じような{実験|じっけん}を{見|み}ることができました。「イ」の{字|じ}をカメラで{撮|と}ると、{画面|がめん}に「イ」が{出|で}てきます。「テレビが{浜松|はままつ}で{生|う}まれたことを{知|し}らなかったので、すごいと{思|おも}った」と{話|はな}す{子|こ}どももいました。"
+   ],
+   "vocab": [
+    {
+     "word": "{実験|じっけん}",
+     "meaning": {
+      "fr": "expérience (scientifique)",
+      "en": "experiment"
+     }
+    },
+    {
+     "word": "{成功|せいこう}する",
+     "meaning": {
+      "fr": "réussir",
+      "en": "to succeed"
+     }
+    },
+    {
+     "word": "{画面|がめん}",
+     "meaning": {
+      "fr": "écran",
+      "en": "screen"
+     }
+    },
+    {
+     "word": "{文字|もじ}",
+     "meaning": {
+      "fr": "lettre, caractère",
+      "en": "letter, character"
+     }
+    },
+    {
+     "word": "{最初|さいしょ}",
+     "meaning": {
+      "fr": "premier, début",
+      "en": "first, beginning"
+     }
+    },
+    {
+     "word": "{順番|じゅんばん}",
+     "meaning": {
+      "fr": "ordre, tour",
+      "en": "order, turn"
+     }
+    },
+    {
+     "word": "{生|う}まれる",
+     "meaning": {
+      "fr": "naître",
+      "en": "to be born"
+     }
+    },
+    {
+     "word": "{科学館|かがくかん}",
+     "meaning": {
+      "fr": "musée des sciences",
+      "en": "science museum"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "{高柳|たかやなぎ}さんは{何|なに}に{成功|せいこう}しましたか。",
+     "choices": [
+      "テレビの{実験|じっけん}",
+      "{新|あたら}しいカメラの{店|みせ}",
+      "{科学館|かがくかん}の{工事|こうじ}"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Il a réussi une expérience de télévision, à Hamamatsu.",
+      "en": "He succeeded in a television experiment in Hamamatsu."
+     }
+    },
+    {
+     "question": "どうして「イ」を{使|つか}いましたか。",
+     "choices": [
+      "{高柳|たかやなぎ}さんの{名前|なまえ}の{字|じ}だから",
+      "{一番|いちばん}{難|むずか}しい{字|じ}だから",
+      "「いろは」の{最初|さいしょ}の{字|じ}だから"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "« I » est la première lettre de l'ancien ordre « i-ro-ha », un peu comme notre A.",
+      "en": "\"I\" is the first letter in the old \"i-ro-ha\" order, a bit like our A."
+     }
+    },
+    {
+     "question": "{今年|ことし}の12{月|がつ}25{日|にち}、{浜松科学館|はままつかがくかん}で{何|なに}ができましたか。",
+     "choices": [
+      "{古|ふる}いテレビを{買|か}うこと",
+      "100{年|ねん}{前|まえ}と{同|おな}じような{実験|じっけん}を{見|み}ること",
+      "テレビの{仕事|しごと}をすること"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Le musée des sciences a refait l'expérience d'il y a 100 ans devant le public.",
+      "en": "The science museum repeated the experiment from 100 years ago for visitors."
+     }
+    }
+   ]
+  },
+  "N3": {
+   "title": "テレビ{誕生|たんじょう}から100{年|ねん}　{浜松|はままつ}で「イ」の{字|じ}が{再|ふたた}び{映|うつ}る",
+   "paragraphs": [
+    "1926{年|ねん}12{月|がつ}25{日|にち}、{静岡県|しずおかけん}{浜松市|はままつし}の{浜松高等工業学校|はままつこうとうこうぎょうがっこう}で、{高柳健次郎|たかやなぎけんじろう}{博士|はかせ}がブラウン{管|かん}に「イ」の{字|じ}を{映|うつ}すことに{世界|せかい}で{初|はじ}めて{成功|せいこう}した。「イ」が{選|えら}ばれたのは、「いろは{順|じゅん}」の{最初|さいしょ}の{文字|もじ}だったからだ。{撮影|さつえい}には{非常|ひじょう}に{強|つよ}い{光|ひかり}が{必要|ひつよう}だったため、{紙|かみ}ではなく、{熱|ねつ}に{強|つよ}い「{雲母|うんも}」という{鉱物|こうぶつ}の{板|いた}に{墨|すみ}で{字|じ}を{書|か}いたという。",
+    "ちょうど100{年|ねん}になる{今年|ことし}の12{月|がつ}25{日|にち}、{浜松科学館|はままつかがくかん}でこの{実験|じっけん}を{再現|さいげん}するイベントが{始|はじ}まった。{使|つか}われたのは、{高柳|たかやなぎ}{博士|はかせ}の{図面|ずめん}をもとに{作|つく}られた{機械|きかい}だ。{古|ふる}くなって{動|うご}かなくなっていたが、{地元|じもと}の{会社|かいしゃ}の{社員|しゃいん}たちの{協力|きょうりょく}で{修理|しゅうり}され、また{映|うつ}るようになった。{親子|おやこ}で{来|き}た{人|ひと}たちは、レンズの{前|まえ}に{手|て}を{出|だ}したり、スマホで{撮影|さつえい}したりしながら、テレビの{仕組|しく}みを{学|まな}んでいた。"
+   ],
+   "vocab": [
+    {
+     "word": "{誕生|たんじょう}",
+     "meaning": {
+      "fr": "naissance",
+      "en": "birth"
+     }
+    },
+    {
+     "word": "ブラウン{管|かん}",
+     "meaning": {
+      "fr": "tube cathodique",
+      "en": "cathode-ray tube"
+     }
+    },
+    {
+     "word": "{映|うつ}す",
+     "meaning": {
+      "fr": "projeter, afficher (une image)",
+      "en": "to show, to project (an image)"
+     }
+    },
+    {
+     "word": "{熱|ねつ}に{強|つよ}い",
+     "meaning": {
+      "fr": "résistant à la chaleur",
+      "en": "heat-resistant"
+     }
+    },
+    {
+     "word": "{墨|すみ}",
+     "meaning": {
+      "fr": "encre de Chine",
+      "en": "ink"
+     }
+    },
+    {
+     "word": "{再現|さいげん}する",
+     "meaning": {
+      "fr": "reproduire, recréer",
+      "en": "to reproduce, to recreate"
+     }
+    },
+    {
+     "word": "{修理|しゅうり}する",
+     "meaning": {
+      "fr": "réparer",
+      "en": "to repair"
+     }
+    },
+    {
+     "word": "{仕組|しく}み",
+     "meaning": {
+      "fr": "mécanisme, fonctionnement",
+      "en": "mechanism, how it works"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "「イ」の{字|じ}を{紙|かみ}に{書|か}かなかったのはなぜですか。",
+     "choices": [
+      "{紙|かみ}の{値段|ねだん}が{高|たか}かったから",
+      "{強|つよ}い{光|ひかり}の{熱|ねつ}に{耐|た}えるものが{必要|ひつよう}だったから",
+      "{紙|かみ}には{墨|すみ}で{書|か}けないから"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Il fallait un éclairage très puissant, donc un support qui résiste à la chaleur : une plaque de mica.",
+      "en": "Very strong lighting was needed, so the letter had to be on something heat-resistant: a sheet of mica."
+     }
+    },
+    {
+     "question": "イベントで{使|つか}われた{機械|きかい}について、{正|ただ}しいものはどれですか。",
+     "choices": [
+      "100{年|ねん}{前|まえ}からずっと{動|うご}いている",
+      "{今年|ことし}{初|はじ}めて{作|つく}られた",
+      "{動|うご}かなくなっていたが、{修理|しゅうり}された"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "La machine, construite d'après les plans de Takayanagi, était en panne : elle a été réparée.",
+      "en": "The machine, built from Takayanagi's drawings, had stopped working and was repaired."
+     }
+    },
+    {
+     "question": "{来|き}た{人|ひと}たちは{何|なに}をしていましたか。",
+     "choices": [
+      "レンズの{前|まえ}に{手|て}を{出|だ}していた",
+      "{機械|きかい}を{修理|しゅうり}していた",
+      "{雲母|うんも}の{板|いた}に{字|じ}を{書|か}いていた"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Les familles passaient la main devant l'objectif et prenaient des photos.",
+      "en": "Families put their hands in front of the lens and took photos."
+     }
+    }
+   ]
+  },
+  "N2": {
+   "title": "「イ」の{字|じ}から100{年|ねん}　テレビ{発祥|はっしょう}の{地|ち}・{浜松|はままつ}で{受像|じゅぞう}{実験|じっけん}を{再現|さいげん}",
+   "paragraphs": [
+    "「テレビの{父|ちち}」と{呼|よ}ばれる{高柳健次郎|たかやなぎけんじろう}{博士|はかせ}が、{世界|せかい}で{初|はじ}めてブラウン{管|かん}に「イ」の{字|じ}を{映|うつ}し{出|だ}してから、12{月|がつ}25{日|にち}で100{年|ねん}を{迎|むか}えた。{地元|じもと}の{浜松科学館|はままつかがくかん}では{同日|どうじつ}から3{日間|かかん}にわたり、{当時|とうじ}の{実験|じっけん}を{再現|さいげん}する{催|もよお}しが{開|ひら}かれている。{丸|まる}いブラウン{管|かん}に「イ」が{浮|う}かび{上|あ}がる{様子|ようす}を、{親子連|おやこづ}れなどが{見守|みまも}った。",
+    "{高柳|たかやなぎ}{博士|はかせ}は{当時|とうじ}、{現在|げんざい}の{静岡大学|しずおかだいがく}{工学部|こうがくぶ}にあたる{学校|がっこう}で{助教授|じょきょうじゅ}を{務|つと}めていた。{機械|きかい}で{映像|えいぞう}を{表示|ひょうじ}する{方式|ほうしき}では{細|こま}かい{画像|がぞう}は{映|うつ}せないと{考|かんが}え、{電子|でんし}を{使|つか}った{方式|ほうしき}に{挑|いど}んだのである。もっとも、{撮影|さつえい}する{側|がわ}には{穴|あな}の{開|あ}いた{円盤|えんばん}を{回|まわ}す{機械式|きかいしき}の{装置|そうち}を{用|もち}いざるを{得|え}なかった。{画面|がめん}の{直径|ちょっけい}は{約|やく}13センチ、{画像|がぞう}を{作|つく}る{走査線|そうさせん}はわずか40{本|ぽん}だったが、{今日|こんにち}のディスプレーにつながる{大|おお}きな{一歩|いっぽ}となった。",
+    "{今回|こんかい}{使|つか}われた{再現機|さいげんき}は、1985{年|ねん}のつくば{科学|かがく}{万博|ばんぱく}に{際|さい}して{作|つく}られたものだ。{老朽化|ろうきゅうか}で{動|うご}かなくなっていたが、{地元|じもと}{企業|きぎょう}「{浜松|はままつ}ホトニクス」の{社員|しゃいん}や{元|もと}{社員|しゃいん}の{協力|きょうりょく}のもとで{修理|しゅうり}された。{一方|いっぽう}、{静岡大学|しずおかだいがく}では、{手|て}をかざすだけで{立体|りったい}{映像|えいぞう}を{動|うご}かせる{装置|そうち}の{開発|かいはつ}が{進|すす}んでいる。「10{年|ねん}{先|さき}、20{年|ねん}{先|さき}を{目指|めざ}せ」という{博士|はかせ}の{言葉|ことば}は、100{年|ねん}を{経|へ}た{今|いま}もなお{生|い}き{続|つづ}けているようだ。"
+   ],
+   "vocab": [
+    {
+     "word": "{発祥|はっしょう}の{地|ち}",
+     "meaning": {
+      "fr": "lieu d'origine, berceau",
+      "en": "birthplace"
+     }
+    },
+    {
+     "word": "{浮|う}かび{上|あ}がる",
+     "meaning": {
+      "fr": "apparaître, se dessiner",
+      "en": "to emerge, to appear"
+     }
+    },
+    {
+     "word": "～にわたり",
+     "meaning": {
+      "fr": "sur (une durée), pendant",
+      "en": "over (a period)"
+     }
+    },
+    {
+     "word": "～ざるを{得|え}ない",
+     "meaning": {
+      "fr": "être bien obligé de",
+      "en": "to have no choice but to"
+     }
+    },
+    {
+     "word": "{走査線|そうさせん}",
+     "meaning": {
+      "fr": "ligne de balayage",
+      "en": "scanning line"
+     }
+    },
+    {
+     "word": "{老朽化|ろうきゅうか}",
+     "meaning": {
+      "fr": "vétusté, usure du temps",
+      "en": "aging, deterioration"
+     }
+    },
+    {
+     "word": "{手|て}をかざす",
+     "meaning": {
+      "fr": "tendre la main au-dessus ou devant",
+      "en": "to hold one's hand over"
+     }
+    },
+    {
+     "word": "～を{経|へ}て",
+     "meaning": {
+      "fr": "après, au terme de",
+      "en": "after, by way of"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "{高柳|たかやなぎ}{博士|はかせ}が{電子|でんし}を{使|つか}う{方式|ほうしき}に{挑|いど}んだのはなぜか。",
+     "choices": [
+      "{機械|きかい}で{表示|ひょうじ}する{方式|ほうしき}では{細|こま}かい{画像|がぞう}が{映|うつ}せないと{考|かんが}えたから",
+      "{円盤|えんばん}を{作|つく}る{材料|ざいりょう}が{手|て}に{入|はい}らなかったから",
+      "{万博|ばんぱく}に{出品|しゅっぴん}するよう{頼|たの}まれたから"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Il pensait que l'affichage mécanique ne donnerait jamais une image assez fine.",
+      "en": "He believed a mechanical display could never produce a detailed enough image."
+     }
+    },
+    {
+     "question": "1926{年|ねん}の{実験|じっけん}について、{本文|ほんぶん}の{内容|ないよう}と{合|あ}っているものはどれか。",
+     "choices": [
+      "{撮影|さつえい}も{表示|ひょうじ}もすべて{電子式|でんししき}だった",
+      "{撮影|さつえい}する{側|がわ}は{機械式|きかいしき}の{装置|そうち}だった",
+      "{画面|がめん}の{直径|ちょっけい}は40センチだった"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Côté caméra, un disque percé qui tourne ; côté écran, l'électronique. Le chiffre 40, ce sont les lignes.",
+      "en": "The camera side used a spinning disc with holes; the screen side was electronic. The number 40 refers to the lines."
+     }
+    },
+    {
+     "question": "{再現機|さいげんき}についての{説明|せつめい}として{正|ただ}しいものはどれか。",
+     "choices": [
+      "1926{年|ねん}の{実験|じっけん}で{実際|じっさい}に{使|つか}われた",
+      "{静岡大学|しずおかだいがく}が{今年|ことし}{新|あたら}しく{開発|かいはつ}した",
+      "1985{年|ねん}の{万博|ばんぱく}の{際|さい}に{作|つく}られ、{今回|こんかい}{修理|しゅうり}された"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Elle date de l'exposition scientifique de Tsukuba, en 1985, et a été remise en état pour le centenaire.",
+      "en": "It dates from the 1985 Tsukuba science expo and was restored for the centenary."
+     }
+    }
+   ]
+  },
+  "N1": {
+   "title": "ブラウン{管|かん}に「イ」、{電子式|でんししき}テレビ100{年|ねん}　{浜松|はままつ}で{受像|じゅぞう}{実験|じっけん}を{再現|さいげん}",
+   "paragraphs": [
+    "{浜松市|はままつし}{出身|しゅっしん}の{工学者|こうがくしゃ}、{高柳健次郎|たかやなぎけんじろう}（1899～1990{年|ねん}）が{世界|せかい}に{先駆|さきが}けてブラウン{管|かん}に「イ」の{字|じ}を{映|うつ}し{出|だ}してから、25{日|にち}で100{年|ねん}の{節目|ふしめ}を{迎|むか}えた。{同市|どうし}の{浜松科学館|はままつかがくかん}では27{日|にち}まで、{高柳|たかやなぎ}の{図面|ずめん}に{基|もと}づく{再現機|さいげんき}を{用|もち}いた{受像|じゅぞう}{実験|じっけん}が{公開|こうかい}され、{初日|しょにち}から{親子連|おやこづ}れらが{往時|おうじ}の{技術|ぎじゅつ}に{見入|みい}った。",
+    "{実験|じっけん}が{成功|せいこう}した1926{年|ねん}12{月|がつ}25{日|にち}は、{折|おり}しも{元号|げんごう}が{大正|たいしょう}から{昭和|しょうわ}へと{改|あらた}まった{日|ひ}に{当|あ}たる。{浜松高等工業学校|はままつこうとうこうぎょうがっこう}（{現|げん}・{静岡大学|しずおかだいがく}{工学部|こうがくぶ}）の{助教授|じょきょうじゅ}だった{高柳|たかやなぎ}は、{機械式|きかいしき}の{表示|ひょうじ}では{精細|せいさい}な{画像|がぞう}は{望|のぞ}めないと{見切|みき}りをつけ、{電子式|でんししき}に{活路|かつろ}を{求|もと}めた。{送像|そうぞう}{側|がわ}こそ{穴|あな}を{開|あ}けた「ニポー{円板|えんばん}」を{回|まわ}す{機械式|きかいしき}にとどまったものの、{強烈|きょうれつ}な{照明|しょうめい}に{耐|た}える{雲母板|うんもばん}に{墨|すみ}で{記|しる}した「いろは」の{一字目|いちじめ}は、{走査線|そうさせん}40{本|ぽん}の{画面|がめん}に{確|たし}かに{像|ぞう}を{結|むす}んだ。{自著|じちょ}では、この{時|とき}を「{生涯|しょうがい}{最大|さいだい}の{感激|かんげき}の{瞬間|しゅんかん}」と{振|ふ}り{返|かえ}っている。",
+    "{再現機|さいげんき}は1985{年|ねん}のつくば{科学|かがく}{万博|ばんぱく}の{折|おり}に{製作|せいさく}されたもので、{老朽化|ろうきゅうか}により{長|なが}らく{映|うつ}らなくなっていたのを、{浜松|はままつ}ホトニクスの{社員|しゃいん}や{元|もと}{社員|しゃいん}の{手|て}を{借|か}りてよみがえらせた。{高柳|たかやなぎ}の{業績|ぎょうせき}は2009{年|ねん}、{米国|べいこく}に{本部|ほんぶ}を{置|お}く{電気|でんき}・{電子|でんし}{分野|ぶんや}の{学会|がっかい}IEEEから「マイルストーン」に{認定|にんてい}されている。{静岡大学|しずおかだいがく}の{青木徹|あおきとおる}{教授|きょうじゅ}は、{高柳|たかやなぎ}なくして{今|いま}のテレビはあり{得|え}なかったのではないかとの{見方|みかた}を{示|しめ}す。",
+    "{発祥|はっしょう}の{地|ち}では、{次代|じだい}の{映像|えいぞう}{技術|ぎじゅつ}を{模索|もさく}する{動|うご}きも{続|つづ}く。{同大|どうだい}の{加瀬裕貴|かせひろき}{助教|じょきょう}らは、{手|て}をかざすだけで{立体|りったい}{映像|えいぞう}を{自在|じざい}に{操|あやつ}れる{装置|そうち}を{開発|かいはつ}し、{手術|しゅじゅつ}の{支援|しえん}など{医療|いりょう}{現場|げんば}での{活用|かつよう}を{見据|みす}える。「10{年|ねん}{先|さき}、20{年|ねん}{先|さき}を{目指|めざ}せ」。{高柳|たかやなぎ}が{遺|のこ}した{言葉|ことば}は、1{世紀|せいき}を{経|へ}てなお{色|いろ}あせていない。"
+   ],
+   "vocab": [
+    {
+     "word": "～に{先駆|さきが}けて",
+     "meaning": {
+      "fr": "avant tout le monde, en pionnier",
+      "en": "ahead of, pioneering"
+     }
+    },
+    {
+     "word": "{節目|ふしめ}",
+     "meaning": {
+      "fr": "étape marquante, cap",
+      "en": "milestone, turning point"
+     }
+    },
+    {
+     "word": "{折|おり}しも",
+     "meaning": {
+      "fr": "justement à ce moment-là",
+      "en": "just at that moment"
+     }
+    },
+    {
+     "word": "{見切|みき}りをつける",
+     "meaning": {
+      "fr": "renoncer à, faire une croix sur",
+      "en": "to give up on"
+     }
+    },
+    {
+     "word": "{活路|かつろ}を{求|もと}める",
+     "meaning": {
+      "fr": "chercher une issue",
+      "en": "to seek a way forward"
+     }
+    },
+    {
+     "word": "{像|ぞう}を{結|むす}ぶ",
+     "meaning": {
+      "fr": "former une image nette",
+      "en": "to form an image"
+     }
+    },
+    {
+     "word": "～なくして",
+     "meaning": {
+      "fr": "sans ...",
+      "en": "without ..."
+     }
+    },
+    {
+     "word": "{色|いろ}あせる",
+     "meaning": {
+      "fr": "se faner, perdre son éclat",
+      "en": "to fade"
+     }
+    }
+   ],
+   "quiz": [
+    {
+     "question": "「{見切|みき}りをつけ」とあるが、{高柳|たかやなぎ}は{何|なに}をどう{判断|はんだん}したのか。",
+     "choices": [
+      "{電子式|でんししき}の{表示|ひょうじ}は{費用|ひよう}がかかりすぎると{判断|はんだん}した",
+      "{浜松|はままつ}では{研究|けんきゅう}を{続|つづ}けられないと{判断|はんだん}した",
+      "{機械式|きかいしき}の{表示|ひょうじ}では{精細|せいさい}な{画像|がぞう}は{得|え}られないと{判断|はんだん}した"
+     ],
+     "answer": 2,
+     "explain": {
+      "fr": "Il a tiré un trait sur l'affichage mécanique, incapable selon lui de donner une image fine.",
+      "en": "He gave up on mechanical display, which he judged unable to produce a fine image."
+     }
+    },
+    {
+     "question": "1926{年|ねん}の{実験|じっけん}に{関|かん}する{記述|きじゅつ}として{適切|てきせつ}なものはどれか。",
+     "choices": [
+      "{送像|そうぞう}は{機械式|きかいしき}、{受像|じゅぞう}はブラウン{管|かん}という{組|く}み{合|あ}わせだった",
+      "{成功|せいこう}したのは{昭和|しょうわ}に{改元|かいげん}された{翌年|よくとし}だった",
+      "{被写体|ひしゃたい}の「イ」は{紙|かみ}に{印刷|いんさつ}されたものだった"
+     ],
+     "answer": 0,
+     "explain": {
+      "fr": "Un disque de Nipkow pour l'envoi, un tube cathodique pour la réception, le jour même où commençait l'ère Shōwa.",
+      "en": "A Nipkow disc for sending and a cathode-ray tube for receiving, on the very day the Showa era began."
+     }
+    },
+    {
+     "question": "{本文|ほんぶん}の{内容|ないよう}と{合致|がっち}しないものはどれか。",
+     "choices": [
+      "{高柳|たかやなぎ}の{業績|ぎょうせき}は{国際的|こくさいてき}な{学会|がっかい}からも{認|みと}められている",
+      "{再現機|さいげんき}は{製作|せいさく}{以来|いらい}、{一度|いちど}も{故障|こしょう}せずに{動|うご}いてきた",
+      "{静岡大学|しずおかだいがく}では{立体|りったい}{映像|えいぞう}を{操作|そうさ}する{装置|そうち}が{開発|かいはつ}されている"
+     ],
+     "answer": 1,
+     "explain": {
+      "fr": "Au contraire : la réplique de 1985 ne marchait plus, il a fallu la réparer pour le centenaire.",
+      "en": "On the contrary: the 1985 replica no longer worked and had to be repaired for the centenary."
+     }
+    }
+   ]
+  }
+ }
+}

@@ -2,6 +2,18 @@
   "_note": "Registre des photos du Journal : une entrée par image non créée par nous (origine, auteur, licence). Le plus récent en premier. Ajouter en tête, ne jamais supprimer.",
   "images": [
     {
+      "date": "2026-12-26",
+      "file": "cover.webp",
+      "credit": "Photo : Yusuke Kawasaki / CC BY 2.0",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Takayanagi_TV_shows_%22%E3%82%A4%22_(5400440452).jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Takayanagi_TV_shows_%22%E3%82%A4%22_%285400440452%29.jpg",
+      "origin": "Wikimedia Commons",
+      "author": "Yusuke Kawasaki",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "recadrage 16:9, redimensionnement, conversion WebP"
+    },
+    {
       "date": "2026-12-25",
       "file": "cover.webp",
       "credit": "Photo : Joi Ito / CC BY 2.0",

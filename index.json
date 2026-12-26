@@ -1,6 +1,12 @@
 {
   "posts": [
     {
+      "date": "2026-12-26",
+      "title": "La télé a 100 ans, et la première chose à l'écran était un katakana : « イ » !",
+      "category": "tech",
+      "cover": "cover.webp"
+    },
+    {
       "date": "2026-12-25",
       "title": "Cadeau de Noël dans le ciel : une superlune un 24 décembre, du jamais vu au Japon depuis 1654 !",
       "category": "meteo",
