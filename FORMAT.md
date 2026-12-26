@@ -24,6 +24,7 @@
   "newsDate": "2026-10-28",
   "category": "culture",
   "title": "Titre accrocheur en français",
+  "titleEn": "English title (facultatif : title et h1 des pages /en et /ja, sinon le titre français sert de repli)",
   "summary": { "fr": "Résumé en 2 phrases.", "en": "2-sentence summary." },
   "sources": [{ "name": "NHK News Web Easy", "url": "https://..." }],
   "images": [
